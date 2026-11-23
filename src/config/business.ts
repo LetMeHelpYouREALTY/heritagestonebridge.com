@@ -114,11 +114,31 @@ export const postalAddress = {
 
 export const areaServed = [
   {
-    "@type": "PostalCode",
-    name: "89138",
-    addressLocality: "Las Vegas",
-    addressRegion: "NV",
-    addressCountry: "US",
+    "@type": "Place",
+    name: "Heritage at Stonebridge",
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Las Vegas",
+      addressRegion: "NV",
+      postalCode: "89138",
+      addressCountry: "US",
+    },
+    containedInPlace: {
+      "@type": "Place",
+      name: "Summerlin West",
+      containedInPlace: { "@type": "City", name: "Las Vegas" },
+    },
+  },
+  {
+    "@type": "Place",
+    name: "Las Vegas, NV 89138",
+    address: {
+      "@type": "PostalAddress",
+      postalCode: "89138",
+      addressLocality: "Las Vegas",
+      addressRegion: "NV",
+      addressCountry: "US",
+    },
   },
   {
     "@type": "Place",
@@ -126,10 +146,7 @@ export const areaServed = [
     containedInPlace: {
       "@type": "City",
       name: "Las Vegas",
-      containedInPlace: {
-        "@type": "State",
-        name: "Nevada",
-      },
+      containedInPlace: { "@type": "State", name: "Nevada" },
     },
   },
 ] as const;
