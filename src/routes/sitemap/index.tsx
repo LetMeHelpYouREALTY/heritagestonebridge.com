@@ -81,7 +81,7 @@ export default component$(() => {
           <ul class="space-y-2">
             <li><a href="/55-plus-communities-red-rock-canyon/" class="text-blue-600 hover:text-blue-800">55+ Communities Red Rock Canyon</a></li>
             <li><a href="/active-adult-communities/" class="text-blue-600 hover:text-blue-800">Active Adult Communities</a></li>
-            <li><a href="/luxury-homes/" class="text-blue-600 hover:text-blue-800">Luxury Homes</a></li>
+            <li><a href="/luxury-homes/" class="text-blue-600 hover:text-blue-800">Premium Homes</a></li>
             <li><a href="/gated-communities/" class="text-blue-600 hover:text-blue-800">Gated Communities</a></li>
             <li><a href="/golf-course-homes/" class="text-blue-600 hover:text-blue-800">Golf Course Homes</a></li>
             <li><a href="/mountain-view-homes/" class="text-blue-600 hover:text-blue-800">Mountain View Homes</a></li>
@@ -94,7 +94,7 @@ export default component$(() => {
             <li><a href="/blog/" class="text-blue-600 hover:text-blue-800">AI-Powered Blog</a></li>
             <li><a href="/market-analysis/" class="text-blue-600 hover:text-blue-800">Market Analysis</a></li>
             <li><a href="/neighborhood-insights/" class="text-blue-600 hover:text-blue-800">Neighborhood Insights</a></li>
-            <li><a href="/luxury-living-guide/" class="text-blue-600 hover:text-blue-800">Luxury Living Guide</a></li>
+            <li><a href="/luxury-living-guide/" class="text-blue-600 hover:text-blue-800">Premium Living Guide</a></li>
             <li><a href="/community-comparison/" class="text-blue-600 hover:text-blue-800">Community Comparison</a></li>
             <li><a href="/market-reports/" class="text-blue-600 hover:text-blue-800">Market Reports</a></li>
             <li><a href="/community-guides/" class="text-blue-600 hover:text-blue-800">Community Guides</a></li>

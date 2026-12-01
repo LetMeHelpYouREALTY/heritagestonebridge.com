@@ -15,10 +15,12 @@ import { community } from "~/config/community";
  * places stay the same entities (@id) so the graph does not drift.
  *
  * Google, October 2026: LocalBusiness rich results need name and address.
- * RealEstateAgent is the Business Profile at Suite B. The ApartmentComplex
- * node is the HOA clubhouse at Suite A. Do not emit aggregateRating.
- * FAQ rich results were removed in May 2026, so this template does not add
- * FAQPage. Visible Q&A pages keep their own matching FAQ script.
+ * RealEstateAgent is the Business Profile at Suite B. The community node is
+ * GatedResidenceCommunity (Heritage at Stonebridge / Suite A clubhouse), not
+ * ApartmentComplex — this is a guard-gated 55+ single-story home community.
+ * Do not emit aggregateRating. FAQ rich results were removed in May 2026, so
+ * this template does not add FAQPage. Visible Q&A pages keep their own matching
+ * FAQ script.
  */
 
 const ORIGIN = "https://heritagestonebridge.com";
@@ -166,7 +168,7 @@ function personNode() {
 
 function communityNode() {
   return {
-    "@type": "ApartmentComplex",
+    "@type": "GatedResidenceCommunity",
     "@id": COMMUNITY_ID,
     name: "Heritage at Stonebridge",
     url: "https://www.heritageatstonebridge.org/",
@@ -182,7 +184,16 @@ function communityNode() {
       postalCode: "89138",
       addressCountry: "US",
     },
-    numberOfAccommodationUnits: community.homes,
+    /**
+     * Unit count is native on ApartmentComplex only. Keep the 421-home fact
+     * via additionalProperty so GatedResidenceCommunity stays the accurate type.
+     */
+    additionalProperty: {
+      "@type": "PropertyValue",
+      name: "Homes",
+      value: community.homes,
+    },
+    tourBookingPage: `${ORIGIN}/contact/`,
     containedInPlace: { "@id": SUMMERLIN_ID },
     amenityFeature: [
       { "@type": "LocationFeatureSpecification", name: "Staffed gate", value: true },

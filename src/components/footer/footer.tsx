@@ -191,7 +191,7 @@ export const Footer = component$(() => {
                   data-topic="luxury-homes"
                   rel="related"
                 >
-                  Luxury Homes
+                  Premium Homes
                 </a>
               </li>
               <li>
@@ -396,7 +396,7 @@ export const Footer = component$(() => {
               </li>
               <li>
                 <a href="https://heritagestonebridge.com/luxury-living-guide/" class="hover:text-hsb-accent-light">
-                  Luxury Living Guide
+                  Premium Living Guide
                 </a>
               </li>
               <li>
