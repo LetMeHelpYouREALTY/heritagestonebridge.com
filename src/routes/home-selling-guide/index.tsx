@@ -63,7 +63,7 @@ const sellingFaqs = [
   {
     question: "How long does it typically take to sell a home in Las Vegas?",
     answer:
-      "The time to sell varies based on market conditions, pricing, and property condition. With proper pricing and marketing, most homes in Las Vegas sell within 30-60 days.",
+      "Time on market depends on price, condition, and season. In October 2026, 72.4% of existing single-family homes in Southern Nevada sold within 60 days (Las Vegas REALTORS®, Nov. 6, 2026). Dr. Jan Duffy pulls current numbers for homes like yours before setting a price.",
   },
   {
     question: "What marketing strategies do you use to sell homes?",
