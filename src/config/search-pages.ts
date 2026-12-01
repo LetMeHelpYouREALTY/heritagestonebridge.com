@@ -624,7 +624,7 @@ export const stonebridgeLearningAcademyPage: SearchPage = {
       type: "prose",
       heading: "This search is a school, not the village",
       paragraphs: [
-        "Stone Bridge Learning Academy is an early learning program at 1951 S Rainbow Blvd, Las Vegas, NV 89146. Its site, stonebridgelasvegas.com, lists programs for ages six weeks through twelve and the phone 702-935-1792. That number is the school's, not this real estate office.",
+        "Stone Bridge Learning Academy is an early learning program at 1951 S Rainbow Blvd, Las Vegas, NV 89146. Its site, stonebridgelasvegas.com, lists early-childhood and school-age programs. That campus is not this real estate office.",
         "The school is not inside Heritage at Stonebridge and it is not Stonebridge Park. Homes in the Summerlin village are in zip 89138.",
         `${communityFacts} ${agentLine}`,
       ],

@@ -15,7 +15,7 @@ Before any production SEO/schema ship:
 
 1. Confirm `origin/main` matches the current Vercel production SHA (or newer and already READY).
 2. Snapshot apex with Googlebot: titles, meta descriptions, canonicals, distinct phones from `telephone` / `tel:` / visible display text (not raw HTML digit soup).
-3. After deploy, re-crawl all URLs from `/sitemap.xml` → `sitemap-pages.xml` (55 indexable paths) and confirm phones/titles/metas/canonicals match the baseline unless the ship intentionally changed them.
+3. After deploy, re-crawl all URLs from `/sitemap.xml` → `sitemap-pages.xml` (67 indexable paths) and confirm phones/titles/metas/canonicals match the baseline unless the ship intentionally changed them.
 4. Rollback target: previous READY production deployment. After a Vercel rollback, **promote** so later `main` pushes go live again.
 
 ## Live checks
