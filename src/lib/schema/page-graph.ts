@@ -15,9 +15,9 @@ import { community } from "~/config/community";
  * places stay the same entities (@id) so the graph does not drift.
  *
  * Google, October 2026: LocalBusiness rich results need name and address.
- * RealEstateAgent is the Business Profile at Suite B. The ResidenceCommunity
- * node is Heritage at Stonebridge (HOA clubhouse at Suite A). Do not emit
- * aggregateRating.
+ * RealEstateAgent is the Business Profile at Suite B. The
+ * GatedResidenceCommunity node is Heritage at Stonebridge (HOA clubhouse at
+ * Suite A). Do not emit aggregateRating.
  * FAQ rich results were removed in May 2026, so this template does not add
  * FAQPage. Visible Q&A pages keep their own matching FAQ script.
  */
@@ -167,8 +167,8 @@ function personNode() {
 
 function communityNode() {
   return {
-    // ResidenceCommunity fits a 55+ HOA of single-story homes; ApartmentComplex does not.
-    "@type": "ResidenceCommunity",
+    // GatedResidenceCommunity fits this guard-gated 55+ HOA; ApartmentComplex does not.
+    "@type": "GatedResidenceCommunity",
     "@id": COMMUNITY_ID,
     name: "Heritage at Stonebridge",
     url: "https://www.heritageatstonebridge.org/",
