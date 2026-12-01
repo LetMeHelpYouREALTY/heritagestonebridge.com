@@ -36,7 +36,7 @@ export const RealScoutStickyWidget = component$<RealScoutStickyWidgetProps>(
 
     return (
       <div
-        class={`fixed bottom-6 right-4 z-30 hidden w-72 transition-all duration-500 md:block ${
+        class={`fixed bottom-6 left-4 z-30 hidden w-72 transition-all duration-500 md:block ${
           isVisible.value ? "opacity-100 translate-y-0" : "pointer-events-none translate-y-4 opacity-0"
         }`}
       >
