@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Golf Course Homes Las Vegas | Luxury Golf Living - Dr. Jan Duffy",
+  title: "Golf Course Homes Las Vegas | Fairway Views & Resort Amenities - Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover luxury golf course homes in Las Vegas with stunning fairway views and resort amenities. Expert guidance for golf communities in Summerlin, Henderson, and Red Rock Canyon.",
+      content: "Find golf course homes in Las Vegas with fairway views and resort amenities in Summerlin, Henderson, and Red Rock Canyon. Call Dr. Jan Duffy at (702) 789-6561.",
     },
     {
       name: "robots",
@@ -18,11 +18,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Golf Course Homes Las Vegas | Luxury Golf Living",
+      content: "Golf Course Homes Las Vegas | Fairway Views & Resort Amenities",
     },
     {
       property: "og:description",
-      content: "Discover luxury golf course homes in Las Vegas with stunning fairway views and resort amenities.",
+      content: "Find golf course homes in Las Vegas with fairway views and resort amenities in Summerlin, Henderson, and Red Rock Canyon.",
     },
     {
       property: "og:type",
@@ -38,11 +38,11 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Golf Course Homes Las Vegas | Luxury Golf Living",
+      content: "Golf Course Homes Las Vegas | Fairway Views & Resort Amenities",
     },
     {
       name: "twitter:description",
-      content: "Discover luxury golf course homes in Las Vegas with stunning fairway views and resort amenities.",
+      content: "Find golf course homes in Las Vegas with fairway views and resort amenities in Summerlin, Henderson, and Red Rock Canyon.",
     },
   ],
 };
@@ -55,7 +55,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Golf Course Homes"
-        lede="Live the ultimate golf lifestyle with stunning fairway views and resort amenities"
+        lede="Fairway views and resort amenities across Summerlin and Henderson. Call (702) 789-6561."
       />
       <OfficeListingsBelowHero />
       <CommunityFacts />
@@ -71,7 +71,7 @@ export default component$(() => {
       <RealScoutStickyWidget
         agentEncodedId="QWdlbnQtMjI1MDUw"
         title="Golf Course Homes"
-        subtitle="Call 702-789-6561"
+        subtitle="Call (702) 789-6561"
         priceMin="600000"
         priceMax="3000000"
       />

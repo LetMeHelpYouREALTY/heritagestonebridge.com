@@ -111,7 +111,7 @@ export default component$(() => {
                 <div class="text-sm text-green-600 font-semibold mb-2">COMMUNITY SPOTLIGHT</div>
                 <h3 class="font-display text-xl text-hsb-dark mb-3">
                   
-                    Red Rock Canyon Luxury Living Guide
+                    Red Rock Canyon Premium Living Guide
                   
                 </h3>
                 <p class="text-hsb-muted mb-4">

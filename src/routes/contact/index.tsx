@@ -242,8 +242,8 @@ export default component$(() => {
               <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span class="text-xl">💎</span>
               </div>
-              <h3 class="text-lg font-semibold text-hsb-dark mb-2">Luxury Properties</h3>
-              <p class="text-hsb-muted text-sm">High-end homes</p>
+              <h3 class="text-lg font-semibold text-hsb-dark mb-2">Premium Homes</h3>
+              <p class="text-hsb-muted text-sm">Summerlin West and 89138</p>
             </div>
             <div class="text-center p-6 bg-orange-50 rounded-lg">
               <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">

@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Luxury Living Guide Las Vegas | Premium 55+ Communities - Dr. Jan Duffy",
+  title: "Premium Living Guide Las Vegas | 55+ Communities - Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover luxury living in Las Vegas 55+ communities. Expert guide to premium amenities, gated communities, and upscale active adult living in Summerlin and Henderson.",
+      content: "Guide to premium 55+ living in Las Vegas: clubhouse amenities, staffed-gate communities, and active adult options in Summerlin and Henderson. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -18,11 +18,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Luxury Living Guide Las Vegas | Premium 55+ Communities",
+      content: "Premium Living Guide Las Vegas | 55+ Communities",
     },
     {
       property: "og:description",
-      content: "Discover luxury living in Las Vegas 55+ communities with premium amenities and gated communities.",
+      content: "Guide to premium 55+ living in Las Vegas with clubhouse amenities and staffed-gate communities in Summerlin and Henderson.",
     },
     {
       property: "og:type",
@@ -38,11 +38,11 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Luxury Living Guide Las Vegas | Premium 55+ Communities",
+      content: "Premium Living Guide Las Vegas | 55+ Communities",
     },
     {
       name: "twitter:description",
-      content: "Discover luxury living in Las Vegas 55+ communities with premium amenities and gated communities.",
+      content: "Guide to premium 55+ living in Las Vegas with clubhouse amenities and staffed-gate communities in Summerlin and Henderson.",
     },
   ],
 };
@@ -54,8 +54,8 @@ export default component$(() => {
     <>
       {/* Hero Section */}
       <InteriorHero
-        title="Luxury Living Guide"
-        lede="Discover premium 55+ communities and upscale active adult living"
+        title="Premium Living Guide"
+        lede="55+ communities with clubhouse amenities in Summerlin and Henderson. Call (702) 789-6561."
       />
       <OfficeListingsBelowHero />
       <CommunityFacts />
@@ -66,8 +66,8 @@ export default component$(() => {
       {/* RealScout Sticky Widget */}
       <RealScoutStickyWidget
         agentEncodedId="QWdlbnQtMjI1MDUw"
-        title="Luxury Living Guide"
-        subtitle="Call 702-789-6561"
+        title="Premium Living Guide"
+        subtitle="Call (702) 789-6561"
         priceMin="600000"
         priceMax="3000000"
       />

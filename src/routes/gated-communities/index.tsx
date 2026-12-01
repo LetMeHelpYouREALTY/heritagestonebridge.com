@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Gated Communities Las Vegas | Secure Luxury Living - Dr. Jan Duffy",
+  title: "Gated Communities Las Vegas | Staffed-Gate Premium Homes - Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Explore premier gated communities in Las Vegas offering security, privacy, and luxury amenities. Expert guidance for luxury neighborhoods in Summerlin, Henderson, and Red Rock Canyon.",
+      content: "Explore gated communities in Las Vegas with staffed gates, clubhouse amenities, and premium finishes. Guidance for Summerlin, Henderson, and Red Rock Canyon. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -18,11 +18,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Gated Communities Las Vegas | Secure Luxury Living",
+      content: "Gated Communities Las Vegas | Staffed-Gate Premium Homes",
     },
     {
       property: "og:description",
-      content: "Explore premier gated communities in Las Vegas offering security, privacy, and luxury amenities.",
+      content: "Explore gated communities in Las Vegas with staffed gates, clubhouse amenities, and premium finishes in Summerlin, Henderson, and Red Rock Canyon.",
     },
     {
       property: "og:type",
@@ -38,11 +38,11 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Gated Communities Las Vegas | Secure Luxury Living",
+      content: "Gated Communities Las Vegas | Staffed-Gate Premium Homes",
     },
     {
       name: "twitter:description",
-      content: "Explore premier gated communities in Las Vegas offering security, privacy, and luxury amenities.",
+      content: "Explore gated communities in Las Vegas with staffed gates, clubhouse amenities, and premium finishes in Summerlin, Henderson, and Red Rock Canyon.",
     },
   ],
 };
@@ -55,7 +55,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Gated Communities"
-        lede="Experience secure luxury living with privacy and premium amenities"
+        lede="Staffed-gate communities with clubhouse amenities and premium finishes. Call (702) 789-6561."
       />
       <OfficeListingsBelowHero />
       <CommunityFacts />
@@ -71,7 +71,7 @@ export default component$(() => {
       <RealScoutStickyWidget
         agentEncodedId="QWdlbnQtMjI1MDUw"
         title="Gated Communities"
-        subtitle="Call 702-789-6561"
+        subtitle="Call (702) 789-6561"
         priceMin="500000"
         priceMax="2000000"
       />

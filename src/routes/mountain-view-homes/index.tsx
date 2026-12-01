@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Mountain View Homes Las Vegas | Scenic Luxury Living - Dr. Jan Duffy",
+  title: "Mountain View Homes Las Vegas | Red Rock & Spring Mountains - Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover stunning mountain view homes in Las Vegas with breathtaking vistas of Red Rock Canyon and Spring Mountains. Expert guidance for scenic properties in Summerlin, Henderson, and Northwest Las Vegas.",
+      content: "Find mountain view homes in Las Vegas with Red Rock Canyon and Spring Mountains vistas. Premium listings in Summerlin, Henderson, and Northwest Las Vegas. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -18,11 +18,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Mountain View Homes Las Vegas | Scenic Luxury Living",
+      content: "Mountain View Homes Las Vegas | Red Rock & Spring Mountains",
     },
     {
       property: "og:description",
-      content: "Discover stunning mountain view homes in Las Vegas with breathtaking vistas of Red Rock Canyon and Spring Mountains.",
+      content: "Find mountain view homes in Las Vegas with Red Rock Canyon and Spring Mountains vistas in Summerlin, Henderson, and Northwest Las Vegas.",
     },
     {
       property: "og:type",
@@ -38,11 +38,11 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Mountain View Homes Las Vegas | Scenic Luxury Living",
+      content: "Mountain View Homes Las Vegas | Red Rock & Spring Mountains",
     },
     {
       name: "twitter:description",
-      content: "Discover stunning mountain view homes in Las Vegas with breathtaking vistas of Red Rock Canyon and Spring Mountains.",
+      content: "Find mountain view homes in Las Vegas with Red Rock Canyon and Spring Mountains vistas in Summerlin, Henderson, and Northwest Las Vegas.",
     },
   ],
 };
@@ -55,7 +55,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Mountain View Homes"
-        lede="Wake up to breathtaking mountain vistas and natural beauty every day"
+        lede="Red Rock and Spring Mountains views across Summerlin West. Call (702) 789-6561 to tour."
       />
       <OfficeListingsBelowHero />
       <CommunityFacts />
@@ -71,7 +71,7 @@ export default component$(() => {
       <RealScoutStickyWidget
         agentEncodedId="QWdlbnQtMjI1MDUw"
         title="Mountain View Homes"
-        subtitle="Call 702-789-6561"
+        subtitle="Call (702) 789-6561"
         priceMin="500000"
         priceMax="2500000"
       />

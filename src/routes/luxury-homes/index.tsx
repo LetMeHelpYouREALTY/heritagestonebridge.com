@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Luxury Homes Las Vegas | Premium Real Estate - Dr. Jan Duffy",
+  title: "Premium Homes Las Vegas | Heritage at Stonebridge - Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover luxury homes in Las Vegas featuring premium amenities, stunning designs, and sought-after locations. Expert guidance for high-end real estate in Summerlin, Henderson, and Red Rock Canyon.",
+      content: "Browse premium homes in Las Vegas with high-end finishes and resort amenities in Summerlin, Henderson, and Red Rock Canyon. Dr. Jan Duffy at (702) 789-6561.",
     },
     {
       name: "robots",
@@ -18,11 +18,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Luxury Homes Las Vegas | Premium Real Estate",
+      content: "Premium Homes Las Vegas | Heritage at Stonebridge",
     },
     {
       property: "og:description",
-      content: "Discover luxury homes in Las Vegas featuring premium amenities and sought-after locations.",
+      content: "Browse premium homes in Las Vegas with high-end finishes and resort amenities in Summerlin, Henderson, and Red Rock Canyon.",
     },
     {
       property: "og:type",
@@ -38,11 +38,11 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Luxury Homes Las Vegas | Premium Real Estate",
+      content: "Premium Homes Las Vegas | Heritage at Stonebridge",
     },
     {
       name: "twitter:description",
-      content: "Discover luxury homes in Las Vegas featuring premium amenities and sought-after locations.",
+      content: "Browse premium homes in Las Vegas with high-end finishes and resort amenities in Summerlin, Henderson, and Red Rock Canyon.",
     },
   ],
 };
@@ -54,8 +54,8 @@ export default component$(() => {
     <>
       {/* Hero Section */}
       <InteriorHero
-        title="Luxury Homes"
-        lede="Discover premium real estate with premium amenities and stunning designs"
+        title="Premium Homes"
+        lede="High-end finishes and resort amenities in Summerlin West. Call (702) 789-6561."
       />
       <OfficeListingsBelowHero />
       <CommunityFacts />
@@ -70,8 +70,8 @@ export default component$(() => {
       {/* RealScout Sticky Widget */}
       <RealScoutStickyWidget
         agentEncodedId="QWdlbnQtMjI1MDUw"
-        title="Luxury Homes"
-        subtitle="Call 702-789-6561"
+        title="Premium Homes"
+        subtitle="Call (702) 789-6561"
         priceMin="800000"
         priceMax="5000000"
       />

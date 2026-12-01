@@ -11,7 +11,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Premier 55+ Communities Near Red Rock Canyon Las Vegas"
-        lede="Discover luxury active adult living at Heritage at Stonebridge, Summerlin's well-known 55+ community. Experience resort-style amenities, gated security, and breathtaking Red Rock Canyon views."
+        lede="Heritage at Stonebridge: 421 guard-gated 55+ homes in Summerlin West with clubhouse amenities and Red Rock Canyon views. Call (702) 789-6561."
       />
       <OfficeListingsBelowHero />
 
@@ -24,9 +24,9 @@ export default component$(() => {
                 Why Heritage at Stonebridge is Las Vegas's Top-Rated 55+ Community
               </h2>
               <p class="text-lg text-hsb-text mb-6">
-                Heritage at Stonebridge represents the pinnacle of luxury 55+ living in Las Vegas.
-                As one of the most sought-after active adult communities near Red Rock Canyon, our
-                gated community offers an unparalleled lifestyle for discerning homeowners.
+                Heritage at Stonebridge is Lennar's guard-gated 55+ community in Summerlin West
+                (89138), near Red Rock Canyon. Residents get clubhouse amenities, pickleball, pools,
+                and a staffed gate for visitor check-in.
               </p>
               <div class="space-y-4">
                 <div class="flex items-start">
@@ -40,7 +40,7 @@ export default component$(() => {
                     </svg>
                   </div>
                   <div>
-                    <h3 class="font-semibold text-hsb-dark">421 Luxury Homes</h3>
+                    <h3 class="font-semibold text-hsb-dark">421 Lennar Homes</h3>
                     <p class="text-hsb-muted">
                       Three distinct collections: Cromwell, Stirling, and Evander
                     </p>
@@ -57,9 +57,9 @@ export default component$(() => {
                     </svg>
                   </div>
                   <div>
-                    <h3 class="font-semibold text-hsb-dark">Gated Security</h3>
+                    <h3 class="font-semibold text-hsb-dark">Staffed Gate</h3>
                     <p class="text-hsb-muted">
-                      24/7 security with controlled access and professional monitoring
+                      Visitors check in at the gatehouse; access is not a shared code
                     </p>
                   </div>
                 </div>
@@ -85,14 +85,14 @@ export default component$(() => {
             <div class="relative">
               <img
                 src="/images/heritage-stonebridge-community-overview.webp"
-                alt="Heritage at Stonebridge 55+ community overview showing luxury homes and amenities"
+                alt="Heritage at Stonebridge 55+ community overview in Summerlin West Las Vegas"
                 class="w-full h-96 object-cover rounded-xl shadow-2xl"
                 loading="lazy"
               />
               <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent rounded-xl"></div>
               <div class="absolute bottom-6 left-6 text-white">
-                <h3 class="text-xl font-bold">Luxury Living Awaits</h3>
-                <p class="text-sm">Experience the finest in active adult community living</p>
+                <h3 class="text-xl font-bold">Tour Heritage at Stonebridge</h3>
+                <p class="text-sm">Call (702) 789-6561 for current resale inventory</p>
               </div>
             </div>
           </div>

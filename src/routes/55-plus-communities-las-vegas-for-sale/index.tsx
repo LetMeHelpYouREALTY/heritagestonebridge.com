@@ -153,7 +153,7 @@ export default component$(() => {
                 <li>• Highest-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-indigo-600 mb-4">Luxury Estates Available</div>
-              <a href="/summerlin-homes/" class="text-indigo-600 hover:text-indigo-800 font-semibold">View Luxury Homes →</a>
+              <a href="/summerlin-homes/" class="text-indigo-600 hover:text-indigo-800 font-semibold">View Summerlin Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
