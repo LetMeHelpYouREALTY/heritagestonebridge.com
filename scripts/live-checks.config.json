@@ -1,0 +1,9 @@
+{
+  "site": "https://heritagestonebridge.com/",
+  "sitemap": "/sitemap.xml",
+  "allowedPhones": [
+    "702-789-6561",
+    "725-204-7908"
+  ],
+  "requiredPhone": "702-789-6561"
+}
