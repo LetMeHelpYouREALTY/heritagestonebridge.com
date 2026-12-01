@@ -11,7 +11,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Premier 55+ Communities Near Red Rock Canyon Las Vegas"
-        lede="Discover luxury active adult living at Heritage at Stonebridge, Summerlin's most prestigious 55+ community. Experience resort-style amenities, gated security, and breathtaking Red Rock Canyon views."
+        lede="Discover luxury active adult living at Heritage at Stonebridge, Summerlin's well-known 55+ community. Experience resort-style amenities, gated security, and breathtaking Red Rock Canyon views."
       />
       <OfficeListingsBelowHero />
 
@@ -933,7 +933,7 @@ export default component$(() => {
           </h2>
           <p class="text-xl text-hsb-sand mb-8 max-w-3xl mx-auto">
             Join the waitlist for Heritage at Stonebridge and be among the first to experience
-            Summerlin's most prestigious active adult community. Limited homes available.
+            Summerlin's well-known active adult community. Limited homes available.
           </p>
 
           <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">

@@ -143,10 +143,10 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
-              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and exclusive amenities</p>
+              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and premium amenities</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Custom luxury homes</li>
-                <li>• Exclusive golf course</li>
+                <li>• Golf course</li>
                 <li>• Mountain views</li>
                 <li>• Private amenities</li>
                 <li>• Elite social scene</li>
@@ -175,7 +175,7 @@ export default component$(() => {
               <h3 class="font-display text-xl text-hsb-dark mb-3">Del Webb Communities</h3>
               <p class="text-hsb-muted mb-4">Multiple Del Webb communities with homes available across Las Vegas</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Established reputation</li>
+                <li>• Long track record</li>
                 <li>• Quality construction</li>
                 <li>• Active lifestyle focus</li>
                 <li>• Social activities</li>
@@ -188,13 +188,13 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Exclusive golf course community with luxury homes and private membership</p>
+              <p class="text-hsb-muted mb-4">Gated golf course community with luxury homes and private membership</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Private golf course</li>
                 <li>• Country club membership</li>
                 <li>• Luxury amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive events</li>
+                <li>• Member events</li>
                 <li>• Concierge services</li>
               </ul>
               <div class="text-lg font-bold text-indigo-600 mb-4">Golf Course Homes Available</div>

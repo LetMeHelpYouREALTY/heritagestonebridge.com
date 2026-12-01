@@ -324,7 +324,7 @@ export default component$(() => {
               </div>
               <ul class="space-y-2 text-hsb-muted">
                 <li>• Boulder City historic properties</li>
-                <li>• Established Summerlin neighborhoods</li>
+                <li>• Long-standing Summerlin neighborhoods</li>
                 <li>• Golf course communities</li>
                 <li>• Mountain view properties</li>
               </ul>

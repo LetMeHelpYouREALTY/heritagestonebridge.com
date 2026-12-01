@@ -90,7 +90,7 @@ export default component$(() => {
             </div>
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Premium Amenities</h3>
-              <p class="text-hsb-muted">Private golf courses, spa facilities, gourmet dining, wine cellars, theaters, and exclusive social spaces</p>
+              <p class="text-hsb-muted">Private golf courses, spa facilities, gourmet dining, wine cellars, theaters, and limited social spaces</p>
             </div>
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Custom Homes</h3>
@@ -106,17 +106,17 @@ export default component$(() => {
           <div class="text-center mb-12">
             <h2 class="font-display text-3xl text-hsb-dark mb-4">Premier Luxury Retirement Communities</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Discover Las Vegas's most exclusive active adult communities offering unparalleled luxury and service.
+              Discover Las Vegas's most limited active adult communities offering unparalleled luxury and service.
             </p>
           </div>
           
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
-              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates, exclusive golf course access, and mountain views.</p>
+              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates, limited golf course access, and mountain views.</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Custom luxury homes</li>
-                <li>• Exclusive golf course</li>
+                <li>• Golf course</li>
                 <li>• Private concierge services</li>
                 <li>• Mountain views</li>
                 <li>• Elite social scene</li>
@@ -143,13 +143,13 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Exclusive golf course community with luxury homes and private country club membership.</p>
+              <p class="text-hsb-muted mb-4">Gated golf course community with luxury homes and private country club membership.</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Private golf course</li>
                 <li>• Country club membership</li>
                 <li>• Luxury amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive events</li>
+                <li>• Member events</li>
                 <li>• Concierge services</li>
               </ul>
               <div class="text-lg font-bold text-gold-600 mb-4">$800,000 - $3,000,000+</div>
@@ -179,7 +179,7 @@ export default component$(() => {
                 <li>• Golf course access</li>
                 <li>• Private amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• High-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-gold-600 mb-4">$700,000 - $2,500,000+</div>
@@ -194,7 +194,7 @@ export default component$(() => {
                 <li>• Custom estates</li>
                 <li>• Mountain views</li>
                 <li>• Private amenities</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• Luxury finishes</li>
               </ul>
               <div class="text-lg font-bold text-gold-600 mb-4">$800,000 - $3,000,000+</div>
@@ -269,7 +269,7 @@ export default component$(() => {
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold text-white mb-4">Ready to Experience Luxury Retirement Living?</h2>
           <p class="text-lg text-gold-100 mb-8 max-w-2xl mx-auto">
-            Let Dr. Jan Duffy help you discover Las Vegas's most exclusive luxury retirement communities with premium amenities and concierge services.
+            Let Dr. Jan Duffy help you discover Las Vegas's most limited luxury retirement communities with premium amenities and concierge services.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-gold-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gold-100 transition-colors shadow-lg inline-block text-center">

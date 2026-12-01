@@ -90,7 +90,7 @@ export default component$(() => {
             </div>
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Communities</h3>
-              <p class="text-hsb-muted">Older communities like Sun City Summerlin with proven amenities and established social scenes</p>
+              <p class="text-hsb-muted">Older communities like Sun City Summerlin with proven amenities and active social calendars</p>
             </div>
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Luxury Options</h3>
@@ -128,7 +128,7 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Summerlin</h3>
-              <p class="text-hsb-muted mb-4">Established premier 55+ community with golf courses and mature amenities</p>
+              <p class="text-hsb-muted mb-4">Long-running 55+ community with golf courses and mature amenities</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Multiple golf courses</li>
                 <li>• Recreation centers</li>
@@ -143,10 +143,10 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
-              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and exclusive golf course access</p>
+              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and limited golf course access</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Custom luxury homes</li>
-                <li>• Exclusive golf course</li>
+                <li>• Golf course</li>
                 <li>• Mountain views</li>
                 <li>• Private amenities</li>
                 <li>• Elite social scene</li>
@@ -175,7 +175,7 @@ export default component$(() => {
               <h3 class="font-display text-xl text-hsb-dark mb-3">Del Webb Communities</h3>
               <p class="text-hsb-muted mb-4">Multiple Del Webb communities with quality construction and active lifestyle focus</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Established reputation</li>
+                <li>• Long track record</li>
                 <li>• Quality construction</li>
                 <li>• Active lifestyle focus</li>
                 <li>• Social activities</li>
@@ -188,13 +188,13 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Exclusive golf course community with luxury homes and private membership</p>
+              <p class="text-hsb-muted mb-4">Gated golf course community with luxury homes and private membership</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Private golf course</li>
                 <li>• Country club membership</li>
                 <li>• Luxury amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive events</li>
+                <li>• Member events</li>
                 <li>• Concierge services</li>
               </ul>
               <div class="text-lg font-bold text-emerald-600 mb-4">$800,000 - $3,000,000+</div>

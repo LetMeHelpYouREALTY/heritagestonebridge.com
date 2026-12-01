@@ -55,7 +55,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Gated Communities"
-        lede="Experience secure luxury living with privacy and exclusive amenities"
+        lede="Experience secure luxury living with privacy and premium amenities"
       />
       <OfficeListingsBelowHero />
       <CommunityFacts />

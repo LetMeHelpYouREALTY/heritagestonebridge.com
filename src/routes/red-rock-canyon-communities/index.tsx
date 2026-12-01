@@ -161,7 +161,7 @@ export default component$(() => {
                   <span>195,819 acres</span>
                 </div>
                 <div class="flex justify-between">
-                  <span class="font-semibold">Established:</span>
+                  <span class="font-semibold">Long-standing:</span>
                   <span>1990</span>
                 </div>
                 <div class="flex justify-between">
@@ -205,13 +205,13 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
-              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and exclusive golf course access.</p>
+              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and limited golf course access.</p>
               <a href="/summerlin-homes/" class="text-red-600 hover:text-red-800 font-semibold">View Ridges Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Golf course community with luxury homes and exclusive country club membership.</p>
+              <p class="text-hsb-muted mb-4">Golf course community with luxury homes and limited country club membership.</p>
               <a href="/summerlin-homes/" class="text-red-600 hover:text-red-800 font-semibold">View Country Club Homes →</a>
             </div>
             

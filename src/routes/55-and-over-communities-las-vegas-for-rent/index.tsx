@@ -86,7 +86,7 @@ export default component$(() => {
           <div class="grid md:grid-cols-3 gap-8 mb-12">
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Rental Availability</h3>
-              <p class="text-hsb-muted">Limited but available rental homes in established 55+ communities with owner-occupied properties</p>
+              <p class="text-hsb-muted">Limited but available rental homes in existing 55+ communities with owner-occupied properties</p>
             </div>
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Amenity Access</h3>
@@ -155,13 +155,13 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Exclusive golf course community with limited rental opportunities</p>
+              <p class="text-hsb-muted mb-4">Gated golf course community with limited rental opportunities</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Private golf course</li>
                 <li>• Country club membership</li>
                 <li>• Luxury amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive events</li>
+                <li>• Member events</li>
                 <li>• Limited rental availability</li>
               </ul>
               <div class="text-lg font-bold text-teal-600 mb-4">$4,000 - $8,000/month</div>
@@ -175,7 +175,7 @@ export default component$(() => {
                 <li>• Golf course access</li>
                 <li>• Private amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• High-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-teal-600 mb-4">$3,000 - $7,000/month</div>
@@ -189,7 +189,7 @@ export default component$(() => {
                 <li>• Custom estates</li>
                 <li>• Mountain views</li>
                 <li>• Private amenities</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• Luxury finishes</li>
               </ul>
               <div class="text-lg font-bold text-teal-600 mb-4">$3,500 - $8,000/month</div>

@@ -157,7 +157,7 @@ export default component$(() => {
               </div>
               <div class="grid md:grid-cols-2 gap-8">
                 <div>
-                  <p class="text-hsb-muted mb-4">Established premier 55+ community with mature amenities, golf courses, and vibrant social scene.</p>
+                  <p class="text-hsb-muted mb-4">Long-running 55+ community with mature amenities, golf courses, and vibrant social scene.</p>
                   <ul class="space-y-2 text-hsb-muted mb-4">
                     <li>• Multiple golf courses</li>
                     <li>• Recreation centers and pools</li>
@@ -171,7 +171,7 @@ export default component$(() => {
                 <div class="bg-hsb-sand p-6 rounded-lg">
                   <h4 class="text-lg font-bold text-hsb-dark mb-3">Why It's #2</h4>
                   <ul class="space-y-2 text-hsb-text">
-                    <li>✓ Established reputation</li>
+                    <li>✓ Long track record</li>
                     <li>✓ Multiple golf courses</li>
                     <li>✓ Extensive amenities</li>
                     <li>✓ Active social scene</li>
@@ -193,10 +193,10 @@ export default component$(() => {
               </div>
               <div class="grid md:grid-cols-2 gap-8">
                 <div>
-                  <p class="text-hsb-muted mb-4">Ultra-luxury 55+ community with custom estates, exclusive golf course access, and mountain views.</p>
+                  <p class="text-hsb-muted mb-4">Ultra-luxury 55+ community with custom estates, limited golf course access, and mountain views.</p>
                   <ul class="space-y-2 text-hsb-muted mb-4">
                     <li>• Custom luxury homes</li>
-                    <li>• Exclusive golf course</li>
+                    <li>• Golf course</li>
                     <li>• Mountain views</li>
                     <li>• Private amenities</li>
                     <li>• Elite social scene</li>
@@ -208,7 +208,7 @@ export default component$(() => {
                   <h4 class="text-lg font-bold text-hsb-dark mb-3">Why It's #3</h4>
                   <ul class="space-y-2 text-hsb-text">
                     <li>✓ Ultra-luxury positioning</li>
-                    <li>✓ Exclusive golf access</li>
+                    <li>✓ Limited golf access</li>
                     <li>✓ Custom home options</li>
                     <li>✓ Stunning mountain views</li>
                     <li>✓ Elite amenities</li>
@@ -261,7 +261,7 @@ export default component$(() => {
                 <tr>
                   <td class="px-6 py-4 font-semibold text-hsb-dark">The Ridges</td>
                   <td class="px-6 py-4 text-hsb-muted">$1,000,000+</td>
-                  <td class="px-6 py-4 text-hsb-muted">Exclusive golf, luxury amenities</td>
+                  <td class="px-6 py-4 text-hsb-muted">Limited golf, luxury amenities</td>
                   <td class="px-6 py-4 text-hsb-muted">Summerlin</td>
                   <td class="px-6 py-4 text-hsb-muted">Luxury buyers</td>
                 </tr>

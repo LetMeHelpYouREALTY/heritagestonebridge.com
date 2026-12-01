@@ -10,7 +10,7 @@ export const head: DocumentHead = {
   meta: [
     {
       name: "description",
-      content: "Discover luxury homes in Las Vegas featuring premium amenities, stunning designs, and exclusive locations. Expert guidance for high-end real estate in Summerlin, Henderson, and Red Rock Canyon.",
+      content: "Discover luxury homes in Las Vegas featuring premium amenities, stunning designs, and sought-after locations. Expert guidance for high-end real estate in Summerlin, Henderson, and Red Rock Canyon.",
     },
     {
       name: "robots",
@@ -22,7 +22,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:description",
-      content: "Discover luxury homes in Las Vegas featuring premium amenities and exclusive locations.",
+      content: "Discover luxury homes in Las Vegas featuring premium amenities and sought-after locations.",
     },
     {
       property: "og:type",
@@ -42,7 +42,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:description",
-      content: "Discover luxury homes in Las Vegas featuring premium amenities and exclusive locations.",
+      content: "Discover luxury homes in Las Vegas featuring premium amenities and sought-after locations.",
     },
   ],
 };
@@ -55,7 +55,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Luxury Homes"
-        lede="Discover premium real estate with exclusive amenities and stunning designs"
+        lede="Discover premium real estate with premium amenities and stunning designs"
       />
       <OfficeListingsBelowHero />
       <CommunityFacts />

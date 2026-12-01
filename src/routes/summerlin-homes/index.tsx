@@ -79,7 +79,7 @@ export default component$(() => {
           <div class="text-center mb-12">
             <h2 class="font-display text-3xl text-hsb-dark mb-4">Why Choose Summerlin?</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Summerlin is Las Vegas's most prestigious master-planned community, offering luxury homes, championship golf courses, and resort-style amenities in a beautiful desert setting.
+              Summerlin is Las Vegas's well-known master-planned community, offering luxury homes, championship golf courses, and resort-style amenities in a beautiful desert setting.
             </p>
           </div>
           
@@ -211,7 +211,7 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
-              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and exclusive golf course access.</p>
+              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and limited golf course access.</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -222,7 +222,7 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Golf course community with luxury homes and exclusive country club membership.</p>
+              <p class="text-hsb-muted mb-4">Golf course community with luxury homes and limited country club membership.</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">

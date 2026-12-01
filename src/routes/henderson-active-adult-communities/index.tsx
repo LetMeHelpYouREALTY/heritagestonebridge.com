@@ -127,13 +127,13 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">MacDonald Ranch</h3>
-              <p class="text-hsb-muted mb-4">Luxury golf course community with custom homes and exclusive amenities</p>
+              <p class="text-hsb-muted mb-4">Luxury golf course community with custom homes and premium amenities</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Custom luxury homes</li>
                 <li>• Golf course access</li>
                 <li>• Private amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• High-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-blue-600 mb-4">$700,000 - $2,500,000+</div>
@@ -148,7 +148,7 @@ export default component$(() => {
                 <li>• Custom estates</li>
                 <li>• Mountain views</li>
                 <li>• Private amenities</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• Luxury finishes</li>
               </ul>
               <div class="text-lg font-bold text-blue-600 mb-4">$800,000 - $3,000,000+</div>

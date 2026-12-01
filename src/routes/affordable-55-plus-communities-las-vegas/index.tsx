@@ -140,7 +140,7 @@ export default component$(() => {
               <p class="text-hsb-muted mb-4">$350,000+ — resale homes with mature amenities</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Mature landscaping</li>
-                <li>• Established amenities</li>
+                <li>• Long-standing amenities</li>
                 <li>• Active social scene</li>
                 <li>• Proven track record</li>
               </ul>

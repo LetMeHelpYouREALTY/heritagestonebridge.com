@@ -9,7 +9,7 @@ export const head: DocumentHead = {
   meta: [
     {
       name: "description",
-      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in established 55+ communities with golf courses and mature amenities. Call (702) 789-6561.",
+      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in existing 55+ communities with golf courses and mature amenities. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -37,7 +37,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:description",
-      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in established 55+ communities with golf courses and mature amenities.",
+      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in existing 55+ communities with golf courses and mature amenities.",
     },
     {
       property: "og:type",
@@ -57,7 +57,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:description",
-      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in established 55+ communities with golf courses and mature amenities.",
+      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in existing 55+ communities with golf courses and mature amenities.",
     },
   ],
 };
@@ -69,7 +69,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Sun City Del Webb Real Estate"
-        lede="Expert guidance on established 55+ communities with golf courses, mature amenities, and proven track records"
+        lede="Expert guidance on existing 55+ communities with golf courses, mature amenities, and proven track records"
       />
       <OfficeListingsBelowHero />
 
@@ -77,7 +77,7 @@ export default component$(() => {
       <section class="py-16 bg-white">
         <div class="max-w-7xl mx-auto px-4">
           <div class="text-center mb-12">
-            <h2 class="font-display text-3xl text-hsb-dark mb-4">Why Choose Established Sun City & Del Webb Communities?</h2>
+            <h2 class="font-display text-3xl text-hsb-dark mb-4">Why Choose Long-standing Sun City & Del Webb Communities?</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
               As Las Vegas's leading 55+ community expert, I've helped hundreds of active adults discover the benefits of communities with proven amenities and strong resale markets.
             </p>
@@ -90,7 +90,7 @@ export default component$(() => {
             </div>
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Championship Golf</h3>
-              <p class="text-hsb-muted">Multiple golf courses with established memberships and tournament-quality facilities</p>
+              <p class="text-hsb-muted">Multiple golf courses with long-standing memberships and tournament-quality facilities</p>
             </div>
             <div class="bg-white p-6 rounded-lg shadow-lg text-center">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Mature Amenities</h3>
@@ -106,14 +106,14 @@ export default component$(() => {
           <div class="text-center mb-12">
             <h2 class="font-display text-3xl text-hsb-dark mb-4">Premier Sun City & Del Webb Communities</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Explore Las Vegas's finest established 55+ communities, each offering unique amenities and lifestyle options for discerning active adults.
+              Explore Las Vegas's finest existing 55+ communities, each offering unique amenities and lifestyle options for discerning active adults.
             </p>
           </div>
           
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Summerlin</h3>
-              <p class="text-hsb-muted mb-4">Premier established 55+ community with multiple golf courses and mature amenities</p>
+              <p class="text-hsb-muted mb-4">Premier long-standing 55+ community with multiple golf courses and mature amenities</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Multiple championship golf courses</li>
                 <li>• Recreation centers and pools</li>
@@ -156,13 +156,13 @@ export default component$(() => {
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City MacDonald Ranch</h3>
-              <p class="text-hsb-muted mb-4">Luxury golf course community with custom homes and exclusive amenities</p>
+              <p class="text-hsb-muted mb-4">Luxury golf course community with custom homes and premium amenities</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Custom luxury homes</li>
                 <li>• Golf course access</li>
                 <li>• Private amenities</li>
                 <li>• Mountain views</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• High-end finishes</li>
               </ul>
               <div class="text-lg font-bold text-purple-600 mb-4">$700,000 - $2,500,000+</div>
@@ -177,7 +177,7 @@ export default component$(() => {
                 <li>• Custom estates</li>
                 <li>• Mountain views</li>
                 <li>• Private amenities</li>
-                <li>• Exclusive location</li>
+                <li>• Prime location</li>
                 <li>• Luxury finishes</li>
               </ul>
               <div class="text-lg font-bold text-purple-600 mb-4">$800,000 - $3,000,000+</div>
@@ -218,7 +218,7 @@ export default component$(() => {
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
                   <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
-                  Established, older communities with proven track records
+                  Long-standing, older communities with proven track records
                 </li>
                 <li class="flex items-center">
                   <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
@@ -226,7 +226,7 @@ export default component$(() => {
                 </li>
                 <li class="flex items-center">
                   <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
-                  Mature landscaping and established amenities
+                  Mature landscaping and long-standing amenities
                 </li>
                 <li class="flex items-center">
                   <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
@@ -267,7 +267,7 @@ export default component$(() => {
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold text-white mb-4">Ready to Find Your Perfect Sun City or Del Webb Community?</h2>
           <p class="text-lg text-purple-100 mb-8 max-w-2xl mx-auto">
-            As Las Vegas's premier 55+ community specialist, I'll help you choose between established Sun City communities and newer Del Webb developments.
+            As Las Vegas's premier 55+ community specialist, I'll help you choose between long-standing Sun City communities and newer Del Webb developments.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-purple-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-purple-100 transition-colors shadow-lg inline-block text-center">
