@@ -7,7 +7,7 @@ const links = [
   { href: "https://heritagestonebridge.com/", label: "Home" },
   { href: "https://heritagestonebridge.com/buy-heritage-at-stonebridge/", label: "Buy" },
   { href: "https://heritagestonebridge.com/sell-heritage-at-stonebridge/", label: "Sell" },
-  { href: "https://heritagestonebridge.com/new-listing-heritage-at-stonebridge/", label: "New listing" },
+  { href: "https://heritagestonebridge.com/new-listing-heritage-at-stonebridge/", label: "Just sold" },
 ] as const;
 
 export default component$(() => {

@@ -1,7 +1,10 @@
 /**
- * Featured Heritage resale: 894 Heritage Bend Drive.
- * Facts from GLVAR via the RealScout listing, checked October 8, 2026.
- * Open-house times are from that listing record (MLS 2825123).
+ * Featured Heritage resale: 894 Heritage Bend Drive (Dr. Jan Duffy's listing).
+ * Listing facts from GLVAR via the RealScout listing, checked October 8, 2026.
+ * Sale facts from LVR/GLVAR IDX (MLS 2825123), checked December 2, 2026:
+ * under contract October 24, closed November 20, 2026 at $510,000.
+ * When the next Heritage listing goes live, set status back to "For Sale",
+ * fill openHouses, and clear the sold fields.
  */
 const PHOTO_BASE =
   "https://d1buiexcd5gara.cloudfront.net/property_photos/glvartrestle/001/192/632/982";
@@ -11,9 +14,14 @@ const photoAlt =
 
 export const featuredListing = {
   path: "/new-listing-heritage-at-stonebridge/",
-  status: "For Sale",
+  status: "Sold" as "For Sale" | "Sold",
   priceDisplay: "$539,888",
   price: 539888,
+  soldPrice: 510000,
+  soldPriceDisplay: "$510,000",
+  contractDate: "2026-10-24",
+  soldDate: "2026-11-20",
+  soldDateDisplay: "November 20, 2026",
   plan: "Lennar Claremont",
   beds: 2,
   baths: 2,
@@ -22,7 +30,7 @@ export const featuredListing = {
   yearBuilt: 2025,
   mlsNumber: "2825123",
   listDate: "2026-10-06",
-  checkedOn: "October 8, 2026",
+  checkedOn: "December 2, 2026",
   sourceName: "Greater Las Vegas Association of Realtors (GLVAR)",
   listingBrokerage: "Berkshire Hathaway HomeServices Nevada Properties",
   realscoutUrl:
@@ -60,27 +68,19 @@ export const featuredListing = {
       alt: photoAlt,
     },
   ],
-  openHouses: [
-    {
-      label: "Saturday, October 24, 2026",
-      time: "12:00–2:00 p.m.",
-      start: "2026-10-24T12:00:00-07:00",
-      end: "2026-10-24T14:00:00-07:00",
-    },
-    {
-      label: "Sunday, October 25, 2026",
-      time: "10:00 a.m.–12:00 p.m.",
-      start: "2026-10-25T10:00:00-07:00",
-      end: "2026-10-25T12:00:00-07:00",
-    },
-  ],
+  openHouses: [] as ReadonlyArray<{
+    label: string;
+    time: string;
+    start: string;
+    end: string;
+  }>,
 } as const;
 
 export const featuredListingFaqs = [
   {
-    question: "When is the open house at 894 Heritage Bend Drive?",
+    question: "Did 894 Heritage Bend Drive sell?",
     answer:
-      "Open houses are Saturday, October 24, 2026, from 12:00–2:00 p.m. and Sunday, October 25, 2026, from 10:00 a.m.–12:00 p.m. Call or text (702) 789-6561 for a private showing.",
+      "Yes. It went under contract on October 24, 2026, 18 days after it was listed, and closed on November 20, 2026 at $510,000. MLS 2825123. Call or text (702) 789-6561 to see what a Heritage home like yours could sell for.",
   },
   {
     question: "What are the association fees for 894 Heritage Bend Drive?",
@@ -90,6 +90,6 @@ export const featuredListingFaqs = [
   {
     question: "What floor plan is 894 Heritage Bend Drive?",
     answer:
-      "It is the Lennar Claremont plan: one story, 2 bedrooms, 2 baths, and 1,234 square feet on a 5,227 square foot lot, built in 2025. MLS 2825123. List price $539,888 as of October 8, 2026.",
+      "It is the Lennar Claremont plan: one story, 2 bedrooms, 2 baths, and 1,234 square feet on a 5,227 square foot lot, built in 2025. MLS 2825123. It listed at $539,888 on October 6, 2026 and sold for $510,000.",
   },
 ] as const;

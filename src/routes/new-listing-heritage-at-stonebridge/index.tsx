@@ -6,6 +6,7 @@ import { faqJsonLd } from "~/config/community";
 import { featuredListing, featuredListingFaqs } from "~/config/featured-listing";
 
 const listing = featuredListing;
+const sold = listing.status === "Sold";
 const faqScript = faqJsonLd(featuredListingFaqs);
 const placeAddress = {
   "@type": "PostalAddress",
@@ -34,11 +35,15 @@ const listingScript = JSON.stringify({
         unitCode: "FTK",
       },
       address: placeAddress,
-      offers: {
-        "@type": "Offer",
-        price: listing.price,
-        priceCurrency: "USD",
-      },
+      ...(sold
+        ? {}
+        : {
+            offers: {
+              "@type": "Offer",
+              price: listing.price,
+              priceCurrency: "USD",
+            },
+          }),
     },
     ...listing.openHouses.map((openHouse) => ({
       "@type": "Event",
@@ -125,7 +130,15 @@ export default component$(() => {
             <h1 class="mt-4 font-display text-4xl leading-tight sm:text-5xl">
               {listing.street}, {listing.city}, {listing.region} {listing.postalCode}
             </h1>
-            <p class="mt-4 font-display text-4xl">{listing.priceDisplay}</p>
+            <p class="mt-4 font-display text-4xl">
+              {sold ? `Sold for ${listing.soldPriceDisplay}` : listing.priceDisplay}
+            </p>
+            {sold ? (
+              <p class="mt-2 text-lg text-hsb-sand">
+                Listed at {listing.priceDisplay} on October 6, 2026. Under contract October 24.
+                Closed <time dateTime={listing.soldDate}>{listing.soldDateDisplay}</time>.
+              </p>
+            ) : null}
             <ul class="mt-4 text-lg text-hsb-sand">
               {listing.openHouses.map((openHouse) => (
                 <li key={openHouse.start}>
@@ -135,6 +148,14 @@ export default component$(() => {
             </ul>
             <p class="mt-4 max-w-2xl text-lg text-hsb-sand">{listing.summary}</p>
             <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              {sold ? (
+                <a
+                  href="/sell-heritage-at-stonebridge/"
+                  class="rounded-full bg-white px-6 py-3 text-center font-medium text-hsb-dark hover:bg-hsb-sand"
+                >
+                  Price my Heritage home
+                </a>
+              ) : null}
               <a
                 href={business.telephoneHref}
                 class="rounded-full bg-hsb-primary px-6 py-3 text-center font-medium text-white hover:bg-hsb-primary-dark"
@@ -198,6 +219,33 @@ export default component$(() => {
             </li>
           </ul>
 
+          {sold ? (
+            <section class="mt-12 rounded-3xl bg-hsb-cream p-8" aria-labelledby="next-step">
+              <h2 id="next-step" class="font-display text-3xl text-hsb-dark">
+                This home sold. Here is what to do next.
+              </h2>
+              <ul class="mt-4 space-y-3 text-lg text-hsb-text">
+                <li>
+                  Own in Heritage?{" "}
+                  <a href="/sell-heritage-at-stonebridge/" class="font-semibold text-hsb-primary underline">
+                    Get a price for your home
+                  </a>{" "}
+                  built from closed Heritage sales like this Claremont.
+                </li>
+                <li>
+                  Shopping?{" "}
+                  <a
+                    href="/heritage-at-stonebridge-homes-for-sale/"
+                    class="font-semibold text-hsb-primary underline"
+                  >
+                    See Heritage homes for sale now
+                  </a>{" "}
+                  or call {business.telephoneDisplay} to hear about a new listing first.
+                </li>
+              </ul>
+            </section>
+          ) : null}
+          {listing.openHouses.length > 0 ? (
           <section class="mt-12 rounded-3xl bg-hsb-cream p-8" aria-labelledby="open-houses">
             <h2 id="open-houses" class="font-display text-3xl text-hsb-dark">
               Open houses
@@ -210,6 +258,7 @@ export default component$(() => {
               ))}
             </ul>
           </section>
+          ) : null}
 
           <section class="mt-12" aria-labelledby="about-this-home">
             <h2 id="about-this-home" class="font-display text-3xl text-hsb-dark">
@@ -294,26 +343,26 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "894 Heritage Bend Drive | $539,888 | Heritage at Stonebridge",
+  title: "Sold: 894 Heritage Bend Drive, $510,000 | Heritage at Stonebridge",
   meta: [
     {
       name: "description",
       content:
-        "Lennar Claremont at 894 Heritage Bend Drive, Heritage at Stonebridge, 89138. 2 bed, 2 bath, 1,234 sq ft, listed at $539,888. Open house Oct 24–25. MLS 2825123. Call (702) 789-6561.",
+        "Lennar Claremont at 894 Heritage Bend Drive, Heritage at Stonebridge 89138: 2 bed, 2 bath, 1,234 sq ft. Under contract in 18 days, sold November 20, 2026 for $510,000. MLS 2825123.",
     },
     {
       property: "og:title",
-      content: "894 Heritage Bend Drive | $539,888",
+      content: "Sold: 894 Heritage Bend Drive, $510,000",
     },
     {
       property: "og:description",
       content:
-        "Open house Saturday 12–2 and Sunday 10–12. Lennar Claremont in Heritage at Stonebridge, Summerlin West. MLS 2825123.",
+        "Lennar Claremont in Heritage at Stonebridge, Summerlin West. Under contract in 18 days, sold November 20, 2026. MLS 2825123.",
     },
     { property: "og:type", content: "website" },
     {
       property: "og:url",
-      content: "https://heritagestonebridge.com/new-listing-heritage-at-stonebridge",
+      content: "https://heritagestonebridge.com/new-listing-heritage-at-stonebridge/",
     },
     {
       property: "og:image",
@@ -323,7 +372,7 @@ export const head: DocumentHead = {
   links: [
     {
       rel: "canonical",
-      href: "https://heritagestonebridge.com/new-listing-heritage-at-stonebridge",
+      href: "https://heritagestonebridge.com/new-listing-heritage-at-stonebridge/",
     },
   ],
 };
