@@ -2,10 +2,11 @@ import { component$ } from "@builder.io/qwik";
 import { business } from "~/config/business";
 import { featuredListing } from "~/config/featured-listing";
 
-/** Homepage card for the current Heritage resale. */
+/** Homepage card for the current Heritage resale, or the latest sale once it closes. */
 export const FeaturedListingCard = component$(() => {
   const listing = featuredListing;
   const photo = listing.photos[0];
+  const sold = listing.status === "Sold";
 
   return (
     <section class="bg-hsb-cream py-16" aria-labelledby="featured-home">
@@ -29,7 +30,11 @@ export const FeaturedListingCard = component$(() => {
             </a>
             <div class="flex flex-col gap-4 p-8">
               <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
-                Open this weekend · {listing.status}
+                {sold
+                  ? `Just sold · ${listing.soldDateDisplay}`
+                  : listing.openHouses.length > 0
+                    ? `Open this weekend · ${listing.status}`
+                    : listing.status}
               </p>
               <h2 id="featured-home" class="font-display text-4xl text-hsb-dark">
                 <a href={listing.path} class="text-hsb-dark">
@@ -39,24 +44,34 @@ export const FeaturedListingCard = component$(() => {
               <p class="text-hsb-text">
                 {listing.city}, {listing.region} {listing.postalCode} · {listing.plan}
               </p>
-              <p class="font-display text-4xl text-hsb-dark">{listing.priceDisplay}</p>
+              <p class="font-display text-4xl text-hsb-dark">
+                {sold ? `Sold for ${listing.soldPriceDisplay}` : listing.priceDisplay}
+              </p>
               <p class="text-hsb-text">
                 {listing.beds} bedrooms · {listing.baths} baths · {listing.sqft} sq ft
               </p>
-              <ul class="rounded-2xl bg-hsb-cream p-4 text-hsb-text">
-                {listing.openHouses.map((openHouse) => (
-                  <li key={openHouse.start}>
-                    <time dateTime={openHouse.start}>{openHouse.label}</time>, {openHouse.time}
-                  </li>
-                ))}
-              </ul>
-              <p class="text-hsb-text">{listing.summary}</p>
+              {sold ? (
+                <p class="rounded-2xl bg-hsb-cream p-4 text-hsb-text">
+                  Under contract 18 days after it listed. Closed{" "}
+                  <time dateTime={listing.soldDate}>{listing.soldDateDisplay}</time>. Own a Heritage
+                  home? Get a price built from sales like this one.
+                </p>
+              ) : listing.openHouses.length > 0 ? (
+                <ul class="rounded-2xl bg-hsb-cream p-4 text-hsb-text">
+                  {listing.openHouses.map((openHouse) => (
+                    <li key={openHouse.start}>
+                      <time dateTime={openHouse.start}>{openHouse.label}</time>, {openHouse.time}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              {sold ? null : <p class="text-hsb-text">{listing.summary}</p>}
               <div class="mt-auto flex flex-col gap-3 sm:flex-row">
                 <a
-                  href={listing.path}
+                  href={sold ? "/sell-heritage-at-stonebridge/" : listing.path}
                   class="rounded-full bg-hsb-primary px-6 py-3 text-center font-semibold text-white hover:bg-hsb-primary-dark"
                 >
-                  View this home
+                  {sold ? "Price my Heritage home" : "View this home"}
                 </a>
                 <a
                   href={business.telephoneHref}

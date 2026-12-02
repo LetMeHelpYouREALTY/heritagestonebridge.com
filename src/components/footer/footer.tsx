@@ -371,7 +371,7 @@ export const Footer = component$(() => {
               </li>
               <li>
                 <a href="https://heritagestonebridge.com/new-listing-heritage-at-stonebridge/" class="hover:text-hsb-accent-light">
-                  New Listing
+                  Just Sold: 894 Heritage Bend
                 </a>
               </li>
               <li>
