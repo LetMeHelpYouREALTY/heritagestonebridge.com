@@ -67,7 +67,7 @@ export default component$(() => {
             href="http://drjanduffy.realscout.com/onboarding"
             target="_blank"
             rel="noopener"
-            class="rounded-full bg-hsb-primary px-5 py-2.5 text-sm font-medium tracking-wide text-white hover:bg-hsb-primary-dark"
+            class="bg-hsb-primary px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-white transition-colors hover:bg-hsb-primary-dark"
           >
             Schedule a tour
           </a>
@@ -75,7 +75,7 @@ export default component$(() => {
 
         <button
           type="button"
-          class="ml-auto inline-flex h-11 items-center rounded-full border border-hsb-border bg-white px-4 py-0 text-sm uppercase tracking-[0.14em] text-hsb-dark md:hidden"
+          class="ml-auto inline-flex h-11 items-center border border-hsb-border bg-white px-4 py-0 text-sm uppercase tracking-[0.14em] text-hsb-dark md:hidden"
           aria-expanded={menuOpen.value}
           aria-controls="site-menu"
           onClick$={() => {
@@ -107,7 +107,7 @@ export default component$(() => {
               href="http://drjanduffy.realscout.com/onboarding"
               target="_blank"
               rel="noopener"
-              class="inline-flex rounded-full bg-hsb-primary px-5 py-2.5 text-sm font-medium text-white"
+              class="inline-flex bg-hsb-primary px-6 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-white"
             >
               Schedule a tour
             </a>
