@@ -34,11 +34,7 @@ const listingScript = JSON.stringify({
         unitCode: "FTK",
       },
       address: placeAddress,
-      offers: {
-        "@type": "Offer",
-        price: listing.price,
-        priceCurrency: "USD",
-      },
+      // Sold: no Offer, since nothing is for sale (structured data must match the page).
     },
     ...listing.openHouses.map((openHouse) => ({
       "@type": "Event",
@@ -198,6 +194,7 @@ export default component$(() => {
             </li>
           </ul>
 
+          {listing.openHouses.length > 0 ? (
           <section class="mt-12 rounded-3xl bg-hsb-cream p-8" aria-labelledby="open-houses">
             <h2 id="open-houses" class="font-display text-3xl text-hsb-dark">
               Open houses
@@ -210,6 +207,7 @@ export default component$(() => {
               ))}
             </ul>
           </section>
+          ) : null}
 
           <section class="mt-12" aria-labelledby="about-this-home">
             <h2 id="about-this-home" class="font-display text-3xl text-hsb-dark">
@@ -294,21 +292,21 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "894 Heritage Bend Drive | $539,888 | Heritage at Stonebridge",
+  title: "894 Heritage Bend Drive Sold for $510,000 | Heritage at Stonebridge",
   meta: [
     {
       name: "description",
       content:
-        "Lennar Claremont at 894 Heritage Bend Drive, Heritage at Stonebridge, 89138. 2 bed, 2 bath, 1,234 sq ft, listed at $539,888. Open house Oct 24–25. MLS 2825123. Call (702) 789-6561.",
+        "894 Heritage Bend Drive closed Nov 20, 2026, at $510,000: Lennar Claremont, 2 bed, 2 bath, 1,234 sq ft in Heritage at Stonebridge, 89138. MLS 2825123. Selling? Call (702) 789-6561.",
     },
     {
       property: "og:title",
-      content: "894 Heritage Bend Drive | $539,888",
+      content: "894 Heritage Bend Drive | Sold for $510,000",
     },
     {
       property: "og:description",
       content:
-        "Open house Saturday 12–2 and Sunday 10–12. Lennar Claremont in Heritage at Stonebridge, Summerlin West. MLS 2825123.",
+        "Closed November 20, 2026, at $510,000. Lennar Claremont in Heritage at Stonebridge, Summerlin West. MLS 2825123.",
     },
     { property: "og:type", content: "website" },
     {

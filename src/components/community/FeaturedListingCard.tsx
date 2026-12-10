@@ -29,7 +29,7 @@ export const FeaturedListingCard = component$(() => {
             </a>
             <div class="flex flex-col gap-4 p-8">
               <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
-                Open this weekend · {listing.status}
+                {listing.openHouses.length > 0 ? `Open this weekend · ${listing.status}` : "Just sold"}
               </p>
               <h2 id="featured-home" class="font-display text-4xl text-hsb-dark">
                 <a href={listing.path} class="text-hsb-dark">
@@ -43,20 +43,22 @@ export const FeaturedListingCard = component$(() => {
               <p class="text-hsb-text">
                 {listing.beds} bedrooms · {listing.baths} baths · {listing.sqft} sq ft
               </p>
-              <ul class="rounded-2xl bg-hsb-cream p-4 text-hsb-text">
-                {listing.openHouses.map((openHouse) => (
-                  <li key={openHouse.start}>
-                    <time dateTime={openHouse.start}>{openHouse.label}</time>, {openHouse.time}
-                  </li>
-                ))}
-              </ul>
+              {listing.openHouses.length > 0 ? (
+                <ul class="rounded-2xl bg-hsb-cream p-4 text-hsb-text">
+                  {listing.openHouses.map((openHouse) => (
+                    <li key={openHouse.start}>
+                      <time dateTime={openHouse.start}>{openHouse.label}</time>, {openHouse.time}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
               <p class="text-hsb-text">{listing.summary}</p>
               <div class="mt-auto flex flex-col gap-3 sm:flex-row">
                 <a
                   href={listing.path}
                   class="rounded-full bg-hsb-primary px-6 py-3 text-center font-semibold text-white hover:bg-hsb-primary-dark"
                 >
-                  View this home
+                  {listing.openHouses.length > 0 ? "View this home" : "See what it sold for"}
                 </a>
                 <a
                   href={business.telephoneHref}
