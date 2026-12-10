@@ -51,7 +51,7 @@ export default component$(() => {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={homeFaqScript} />
-      <section class="relative isolate overflow-hidden bg-hsb-dark text-white">
+      <section class="relative isolate flex min-h-[640px] items-end overflow-hidden bg-hsb-dark text-white md:min-h-[86vh]">
         <img
           src={HERO_IMAGE.mobile}
           srcset={HERO_IMAGE.srcset}
@@ -60,49 +60,40 @@ export default component$(() => {
           width={800}
           height={450}
           fetchPriority="high"
-          class="h-[78vh] w-full object-cover"
+          class="absolute inset-0 -z-10 h-full w-full object-cover"
         />
-        <div class="absolute inset-0 bg-gradient-to-r from-hsb-dark/80 via-hsb-dark/55 to-hsb-dark/25" />
-        <a
-          href={business.telephoneHref}
-          class="absolute right-4 top-4 z-20 inline-flex min-h-11 items-center gap-2 rounded-full bg-hsb-primary px-4 py-2 text-sm font-semibold text-white shadow-md hover:bg-hsb-primary-dark"
-        >
-          <svg class="h-4 w-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
-          </svg>
-          Call {business.telephoneDisplay}
-        </a>
-        <div class="absolute inset-0 z-10 mx-auto flex max-w-7xl flex-col justify-end px-4 py-16">
-          <AgentPortrait size="lg" />
-          <p class="mt-6 text-sm font-semibold uppercase tracking-[0.18em] text-hsb-sand">
-            {business.name}
-          </p>
-          <h1 class="mt-4 max-w-4xl font-display text-5xl leading-tight md:text-7xl">
+        <div class="absolute inset-0 -z-10 bg-gradient-to-t from-hsb-dark via-hsb-dark/60 to-hsb-dark/10" />
+        <div class="absolute inset-0 -z-10 hidden bg-gradient-to-r from-hsb-dark/70 via-hsb-dark/20 to-transparent md:block" />
+        <div class="mx-auto w-full max-w-7xl px-5 pb-16 pt-32 md:px-8 md:pb-24">
+          <div class="flex items-center gap-4">
+            <span class="h-px w-10 bg-hsb-accent-light" aria-hidden="true" />
+            <p class="text-xs font-medium uppercase tracking-[0.2em] text-hsb-sand md:tracking-[0.28em]">
+              Summerlin West · Las Vegas, NV 89138
+            </p>
+          </div>
+          <h1 class="mt-6 max-w-4xl font-display text-5xl leading-[1.02] tracking-tight md:text-7xl lg:text-8xl">
             Heritage at Stonebridge
           </h1>
-          <p class="mt-5 max-w-2xl text-xl text-white md:text-2xl">
+          <p class="mt-6 max-w-xl text-lg font-normal leading-relaxed text-white/85 md:text-xl">
             Heritage at Stonebridge is in the village of Stonebridge, Summerlin West, Las Vegas, NV
             89138. It has 421 guard-gated, age-qualified 55+ homes.
           </p>
-          <p class="mt-3 text-sm uppercase tracking-[0.14em] text-hsb-sand">
-            {business.category} · Clark County, Nevada
-          </p>
-          <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div class="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
             <a
               href="/buy-heritage-at-stonebridge/"
-              class="rounded-full bg-white px-8 py-4 text-center text-lg font-semibold text-hsb-dark hover:bg-hsb-sand"
+              class="inline-flex min-h-12 items-center justify-center bg-white px-8 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-hsb-dark transition-colors hover:bg-hsb-sand"
             >
               Buy in Heritage
             </a>
             <a
               href="/sell-heritage-at-stonebridge/"
-              class="rounded-full border border-white px-8 py-4 text-center text-lg font-semibold text-white hover:bg-white hover:text-hsb-dark"
+              class="inline-flex min-h-12 items-center justify-center border border-white/70 px-8 py-4 text-sm font-semibold uppercase tracking-[0.18em] text-white transition-colors hover:border-white hover:bg-white hover:text-hsb-dark"
             >
               Sell in Heritage
             </a>
             <a
               href={business.telephoneHref}
-              class="rounded-full bg-hsb-primary px-8 py-4 text-center text-lg font-semibold text-white hover:bg-hsb-primary-dark"
+              class="inline-flex min-h-12 items-center justify-center gap-2 px-2 py-4 text-base font-medium text-white underline decoration-hsb-accent-light decoration-1 underline-offset-8 hover:decoration-white sm:ml-2"
             >
               Call {business.telephoneDisplay}
             </a>
@@ -112,16 +103,16 @@ export default component$(() => {
       <FeaturedListingCard />
       <OfficeListingsBelowHero />
 
-      <section class="bg-hsb-cream py-16">
-        <div class="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-[1.1fr_0.9fr] lg:items-start">
+      <section class="bg-hsb-cream py-20 md:py-28">
+        <div class="mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[1.1fr_0.9fr] lg:items-start lg:gap-20">
           <div>
             <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
               About the business
             </p>
-            <h2 class="mt-3 font-display text-4xl text-hsb-dark">{business.name}</h2>
-            <p class="mt-6 text-lg leading-relaxed text-hsb-text">{business.description}</p>
+            <h2 class="mt-4 font-display text-4xl leading-tight text-hsb-dark md:text-5xl">{business.name}</h2>
+            <p class="mt-8 max-w-2xl text-lg leading-8 text-hsb-text">{business.description}</p>
           </div>
-          <aside class="rounded-3xl bg-white p-8 shadow-sm">
+          <aside class="border border-hsb-border bg-white p-8 md:p-10">
             <AgentPortrait size="lg" />
             <p class="mt-6 text-sm uppercase tracking-[0.14em] text-hsb-muted">{business.category}</p>
             <p class="mt-1 text-sm text-hsb-muted">{business.additionalCategory}</p>
@@ -148,14 +139,14 @@ export default component$(() => {
         </div>
       </section>
 
-      <section class="bg-white py-16">
+      <section class="bg-white py-20 md:py-28">
         <div class="mx-auto max-w-7xl px-4">
-          <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div class="mb-12 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
             <div>
               <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
                 Inside the gate
               </p>
-              <h2 class="mt-2 font-display text-4xl text-hsb-dark">The clubhouse and grounds</h2>
+              <h2 class="mt-4 font-display text-4xl leading-tight text-hsb-dark md:text-5xl">The clubhouse and grounds</h2>
             </div>
             <div class="flex flex-wrap gap-4 text-sm font-semibold">
               <a class="text-hsb-primary underline" href="/amenities/">
@@ -171,46 +162,56 @@ export default component$(() => {
       </section>
 
       {/* Why Choose Heritage Section */}
-      <section class="py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="text-center mb-12">
-            <h2 class="font-display text-3xl text-hsb-dark mb-4">Why Choose Heritage at Stonebridge?</h2>
-            <p class="text-lg text-hsb-text mb-8">421 Lennar homes and a staffed gate.</p>
+      <section class="border-t border-hsb-border bg-hsb-cream py-20 md:py-28">
+        <div class="mx-auto max-w-7xl px-4">
+          <div class="max-w-2xl">
+            <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
+              The community
+            </p>
+            <h2 class="mt-4 font-display text-4xl leading-tight text-hsb-dark md:text-5xl">
+              Why Choose Heritage at Stonebridge?
+            </h2>
+            <p class="mt-6 text-lg text-hsb-text">421 Lennar homes and a staffed gate.</p>
           </div>
-          <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div class="text-center">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Three Home Collections</h3>
-              <p class="text-hsb-muted">Cromwell (1,232-1,422 sq ft), Stirling (1,747-2,236 sq ft), and Evander (2,515-2,873 sq ft)</p>
+          <div class="mt-14 grid gap-10 md:grid-cols-2 lg:grid-cols-4 lg:gap-12">
+            <div class="border-t border-hsb-accent-light pt-6">
+              <h3 class="font-display text-2xl leading-snug text-hsb-dark">Three Home Collections</h3>
+              <p class="mt-3 leading-7 text-hsb-muted">Cromwell (1,232-1,422 sq ft), Stirling (1,747-2,236 sq ft), and Evander (2,515-2,873 sq ft)</p>
             </div>
-            <div class="text-center">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Lennar Everything's Included</h3>
-              <p class="text-hsb-muted">Popular features and upgrades included at no extra cost</p>
+            <div class="border-t border-hsb-accent-light pt-6">
+              <h3 class="font-display text-2xl leading-snug text-hsb-dark">Lennar Everything's Included</h3>
+              <p class="mt-3 leading-7 text-hsb-muted">Popular features and upgrades included at no extra cost</p>
             </div>
-            <div class="text-center">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Canyon Views</h3>
-              <p class="text-hsb-muted">Stunning mountain backdrop with easy access to outdoor recreation</p>
+            <div class="border-t border-hsb-accent-light pt-6">
+              <h3 class="font-display text-2xl leading-snug text-hsb-dark">Red Rock Canyon Views</h3>
+              <p class="mt-3 leading-7 text-hsb-muted">Stunning mountain backdrop with easy access to outdoor recreation</p>
             </div>
-            <div class="text-center">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Today's prices</h3>
-              <p class="text-hsb-muted">List prices change with the MLS. Call (702) 789-6561 for the homes on the market now.</p>
+            <div class="border-t border-hsb-accent-light pt-6">
+              <h3 class="font-display text-2xl leading-snug text-hsb-dark">Today's prices</h3>
+              <p class="mt-3 leading-7 text-hsb-muted">List prices change with the MLS. Call (702) 789-6561 for the homes on the market now.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="bg-hsb-sand py-16">
-        <div class="max-w-5xl mx-auto px-4">
-          <h2 class="text-3xl font-display text-hsb-dark text-center mb-4">
-            Heritage at Stonebridge questions
-          </h2>
-          <p class="text-center text-hsb-text mb-10 max-w-2xl mx-auto">
-            Straight answers about buying, selling, and living in this Summerlin West 55+ community.
-          </p>
-          <div class="space-y-6">
+      <section class="bg-white py-20 md:py-28">
+        <div class="mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+          <div>
+            <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
+              Questions
+            </p>
+            <h2 class="mt-4 font-display text-4xl leading-tight text-hsb-dark md:text-5xl">
+              Heritage at Stonebridge questions
+            </h2>
+            <p class="mt-6 max-w-md text-lg text-hsb-text">
+              Straight answers about buying, selling, and living in this Summerlin West 55+ community.
+            </p>
+          </div>
+          <div class="divide-y divide-hsb-border border-y border-hsb-border">
             {homeFaqs.map((item) => (
-              <article key={item.question} class="rounded-2xl bg-white p-6 shadow-sm">
-                <h3 class="font-display text-2xl text-hsb-dark">{item.question}</h3>
-                <p class="mt-2 text-hsb-text">{item.answer}</p>
+              <article key={item.question} class="py-8">
+                <h3 class="font-display text-2xl leading-snug text-hsb-dark">{item.question}</h3>
+                <p class="mt-3 leading-7 text-hsb-text">{item.answer}</p>
               </article>
             ))}
           </div>
@@ -218,22 +219,22 @@ export default component$(() => {
       </section>
 
       {/* Call to Action */}
-      <section class="bg-hsb-dark py-16">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-          <h2 class="text-3xl font-display text-white mb-4">Tour Heritage at Stonebridge</h2>
-          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
+      <section class="bg-hsb-dark py-24 md:py-32">
+        <div class="max-w-7xl mx-auto px-5 text-center md:px-8">
+          <h2 class="font-display text-4xl text-white mb-6 md:text-6xl">Tour Heritage at Stonebridge</h2>
+          <p class="text-lg text-hsb-sand mb-10 max-w-2xl mx-auto">
             421 homes. Staffed gate. Pick a time to tour, or call (702) 789-6561.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="/buy-heritage-at-stonebridge/"
-              class="bg-hsb-primary text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-hsb-primary-dark transition-colors inline-block text-center"
+              class="bg-white text-hsb-dark px-8 py-4 text-sm font-semibold uppercase tracking-[0.18em] hover:bg-hsb-sand transition-colors inline-block text-center"
             >
               Buy a home
             </a>
             <a
               href="tel:+17027896561"
-              class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-hsb-dark transition-colors inline-block text-center"
+              class="border border-white/70 text-white px-8 py-4 text-sm font-semibold uppercase tracking-[0.18em] hover:bg-white hover:text-hsb-dark transition-colors inline-block text-center"
             >
               Call (702) 789-6561
             </a>
