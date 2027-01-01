@@ -1,291 +1,115 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
-import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
-import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
+import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
+import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
+
+const pageTitle = "Sun City and Del Webb Homes, Las Vegas";
+const description =
+  "Compare all eight Del Webb 55+ communities in the Las Vegas valley by city, home count, and years built. Call Dr. Jan Duffy: (702) 789-6561.";
 
 export const head: DocumentHead = {
-  title: "Sun City Del Webb Real Estate | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+  title: `${pageTitle} | Dr. Jan Duffy`,
   meta: [
-    {
-      name: "description",
-      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in existing 55+ communities with golf courses and mature amenities. Call (702) 789-6561.",
-    },
-    {
-      name: "robots",
-      content: "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
-    },
-    {
-      name: "canonical",
-      content: "https://heritagestonebridge.com/sun-city-del-webb-real-estate",
-    },
-    {
-      name: "content-type",
-      content: "service-page",
-    },
-    {
-      name: "audience",
-      content: "adults-55-plus, sun-city-buyers",
-    },
-    {
-      name: "location",
-      content: "Las Vegas, Nevada, USA",
-    },
-    {
-      property: "og:title",
-      content: "Sun City Del Webb Real Estate | Dr. Jan Duffy | Las Vegas Real Estate Expert",
-    },
-    {
-      property: "og:description",
-      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in existing 55+ communities with golf courses and mature amenities.",
-    },
-    {
-      property: "og:type",
-      content: "website",
-    },
-    {
-      property: "og:url",
-      content: "https://heritagestonebridge.com/sun-city-del-webb-real-estate",
-    },
-    {
-      name: "twitter:card",
-      content: "summary_large_image",
-    },
-    {
-      name: "twitter:title",
-      content: "Sun City Del Webb Real Estate | Dr. Jan Duffy | Las Vegas Real Estate Expert",
-    },
-    {
-      name: "twitter:description",
-      content: "Expert guidance on Sun City and Del Webb communities in Las Vegas. Dr. Jan Duffy specializes in existing 55+ communities with golf courses and mature amenities.",
-    },
+    { name: "description", content: description },
+    { property: "og:title", content: pageTitle },
+    { property: "og:description", content: description },
+    { property: "og:type", content: "website" },
+    { property: "og:url", content: "https://heritagestonebridge.com/sun-city-del-webb-real-estate/" },
   ],
 };
 
 export default component$(() => {
-  // Inject comprehensive schema markup for Sun City Del Webb communities
   return (
     <>
-      {/* Hero Section */}
-      <InteriorHero
-        title="Sun City Del Webb Real Estate"
-        lede="Expert guidance on existing 55+ communities with golf courses, mature amenities, and proven track records"
-      />
+      <InteriorHero title="Sun City and Del Webb Homes in Las Vegas" lede="Del Webb built eight 55+ communities in the Las Vegas valley. Compare them by city, size, and age." />
       <OfficeListingsBelowHero />
 
-      {/* Communities Advantage */}
-      <section class="py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="text-center mb-12">
-            <h2 class="font-display text-3xl text-hsb-dark mb-4">Why Choose Long-standing Sun City & Del Webb Communities?</h2>
-            <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              As Las Vegas's leading 55+ community expert, I've helped hundreds of active adults discover the benefits of communities with proven amenities and strong resale markets.
-            </p>
-          </div>
-          
-          <div class="grid md:grid-cols-3 gap-8 mb-12">
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Proven Track Record</h3>
-              <p class="text-hsb-muted">Communities with mature amenities, strong resale markets, and proven appreciation</p>
-            </div>
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Championship Golf</h3>
-              <p class="text-hsb-muted">Multiple golf courses with long-standing memberships and tournament-quality facilities</p>
-            </div>
-            <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Mature Amenities</h3>
-              <p class="text-hsb-muted">Fully developed clubhouses, fitness centers, pools, and social facilities</p>
-            </div>
-          </div>
+      <section class="bg-white py-16">
+        <div class="mx-auto max-w-5xl px-4">
+          <h2 class="font-display text-3xl text-hsb-dark">What is the difference between Sun City and Del Webb?</h2>
+          <p class="mt-4 max-w-3xl text-lg leading-relaxed text-hsb-text">Del Webb is the builder. Sun City is the name it used for its largest communities. Solera is the name it used for smaller ones. All eight below are age-qualified 55+ communities.</p>
         </div>
       </section>
 
-      {/* Featured Communities */}
-      <section class="py-16 bg-hsb-cream">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="text-center mb-12">
-            <h2 class="font-display text-3xl text-hsb-dark mb-4">Premier Sun City & Del Webb Communities</h2>
-            <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Explore Las Vegas's finest existing 55+ communities, each offering unique amenities and lifestyle options for discerning active adults.
-            </p>
+      <section class="bg-hsb-cream py-16">
+        <div class="mx-auto max-w-5xl px-4">
+          <h2 class="font-display text-3xl text-hsb-dark">Eight Del Webb communities</h2>
+          <div class="mt-8 grid gap-6 md:grid-cols-2">
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Sun City Summerlin</h3>
+              <p class="mt-1 text-sm text-hsb-muted">Las Vegas · built 1989 to 1999</p>
+              <p class="mt-3 text-hsb-text">7,779 homes, four clubhouses, and three 18-hole golf courses.</p>
+            </article>
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Sun City Anthem</h3>
+              <p class="mt-1 text-sm text-hsb-muted">Henderson · built 1998 to 2008</p>
+              <p class="mt-3 text-hsb-text">7,144 homes, with the Revere Golf Club nearby.</p>
+            </article>
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Sun City MacDonald Ranch</h3>
+              <p class="mt-1 text-sm text-hsb-muted">Henderson · built 1996 to 2001</p>
+              <p class="mt-3 text-hsb-text">2,513 homes, a 36,000-square-foot clubhouse, and an executive golf course.</p>
+            </article>
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Sun City Aliante</h3>
+              <p class="mt-1 text-sm text-hsb-muted">North Las Vegas · built 2003 to 2008</p>
+              <p class="mt-3 text-hsb-text">2,028 homes around the Aliante Golf Club.</p>
+            </article>
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Solera at Anthem</h3>
+              <p class="mt-1 text-sm text-hsb-muted">Henderson · built 2003 to 2008</p>
+              <p class="mt-3 text-hsb-text">1,822 homes with their own clubhouse in the Anthem area.</p>
+            </article>
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Solera at Stallion Mountain</h3>
+              <p class="mt-1 text-sm text-hsb-muted">Las Vegas · built 2005 to 2014</p>
+              <p class="mt-3 text-hsb-text">838 homes with a 10,000-square-foot clubhouse.</p>
+            </article>
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Del Webb at Lake Las Vegas</h3>
+              <p class="mt-1 text-sm text-hsb-muted">Henderson · started 2019</p>
+              <p class="mt-3 text-hsb-text">464 homes planned, from 1,579 to 2,736 square feet.</p>
+            </article>
+            <article class="rounded-2xl bg-white p-6 shadow-sm">
+              <h3 class="font-display text-xl text-hsb-dark">Del Webb at North Ranch</h3>
+              <p class="mt-1 text-sm text-hsb-muted">North Las Vegas · started 2020</p>
+              <p class="mt-3 text-hsb-text">394 homes planned, from 1,285 to 2,010 square feet.</p>
+            </article>
           </div>
-          
-          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Summerlin</h3>
-              <p class="text-hsb-muted mb-4">Premier long-standing 55+ community with multiple golf courses and mature amenities</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Multiple championship golf courses</li>
-                <li>• Recreation centers and pools</li>
-                <li>• Extensive social clubs</li>
-                <li>• Mature landscaping</li>
-                <li>• Resale homes</li>
-                <li>• Strong resale market</li>
-              </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
-            </div>
-            
-            <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Anthem</h3>
-              <p class="text-hsb-muted mb-4">Henderson's premier 55+ community with golf courses and vibrant social scene</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Multiple golf courses</li>
-                <li>• Recreation centers</li>
-                <li>• Active social scene</li>
-                <li>• Mature landscaping</li>
-                <li>• Resale homes</li>
-                <li>• Strong resale market</li>
-              </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/henderson-active-adult-communities/" class="text-purple-600 hover:text-purple-800 font-semibold">View Sun City Anthem →</a>
-            </div>
-            
-            <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Del Webb Communities</h3>
-              <p class="text-hsb-muted mb-4">Newer Del Webb developments with contemporary amenities and modern designs</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Modern clubhouse designs</li>
-                <li>• Updated fitness centers</li>
-                <li>• Contemporary social spaces</li>
-                <li>• Latest technology integration</li>
-                <li>• Quality construction</li>
-                <li>• Active lifestyle focus</li>
-              </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$400,000 - $1,500,000</div>
-            </div>
-            
-            <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City MacDonald Ranch</h3>
-              <p class="text-hsb-muted mb-4">Luxury golf course community with custom homes and premium amenities</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Custom luxury homes</li>
-                <li>• Golf course access</li>
-                <li>• Private amenities</li>
-                <li>• Mountain views</li>
-                <li>• Prime location</li>
-                <li>• High-end finishes</li>
-              </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$700,000 - $2,500,000+</div>
-              <a href="/henderson-real-estate/" class="text-purple-600 hover:text-purple-800 font-semibold">View MacDonald Ranch →</a>
-            </div>
-            
-            <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Seven Hills</h3>
-              <p class="text-hsb-muted mb-4">Gated luxury community with custom estates and stunning mountain views</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Gated community</li>
-                <li>• Custom estates</li>
-                <li>• Mountain views</li>
-                <li>• Private amenities</li>
-                <li>• Prime location</li>
-                <li>• Luxury finishes</li>
-              </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$800,000 - $3,000,000+</div>
-              <a href="/henderson-real-estate/" class="text-purple-600 hover:text-purple-800 font-semibold">View Seven Hills →</a>
-            </div>
-            
-            <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Del Webb Inspirada</h3>
-              <p class="text-hsb-muted mb-4">Modern master-planned community with contemporary homes and amenities</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Modern design</li>
-                <li>• Contemporary amenities</li>
-                <li>• Parks and trails</li>
-                <li>• Community events</li>
-                <li>• New construction</li>
-                <li>• Energy-efficient homes</li>
-              </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/henderson-real-estate/" class="text-purple-600 hover:text-purple-800 font-semibold">View Inspirada →</a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Community Comparison */}
-      <section class="py-16 bg-white">
-        <div class="max-w-7xl mx-auto px-4">
-          <div class="text-center mb-12">
-            <h2 class="font-display text-3xl text-hsb-dark mb-4">Sun City vs Del Webb: Which is Right for You?</h2>
-            <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Understanding the differences between Sun City and Del Webb communities helps you make the best choice for your active adult lifestyle.
-            </p>
-          </div>
-          
-          <div class="grid md:grid-cols-2 gap-8 mb-12">
-            <div class="bg-hsb-sand p-8 rounded-lg">
-              <h3 class="font-display text-2xl text-hsb-dark mb-4">Sun City Communities</h3>
-              <ul class="space-y-3 text-hsb-text mb-6">
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
-                  Long-standing, older communities with proven track records
-                </li>
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
-                  Multiple championship golf courses
-                </li>
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
-                  Mature landscaping and long-standing amenities
-                </li>
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
-                  Strong resale markets and appreciation
-                </li>
-              </ul>
-            </div>
-            
-            <div class="bg-hsb-sand p-8 rounded-lg">
-              <h3 class="font-display text-2xl text-hsb-dark mb-4">Del Webb Communities</h3>
-              <ul class="space-y-3 text-hsb-text mb-6">
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
-                  Newer construction with contemporary amenities
-                </li>
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
-                  Modern clubhouse designs and technology
-                </li>
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
-                  Energy-efficient homes and smart features
-                </li>
-                <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
-                  Active lifestyle focus and social activities
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* RealScout Widgets */}
-
-      {/* Call to Action */}
-      <section class="bg-hsb-dark py-16">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-          <h2 class="text-3xl font-bold text-white mb-4">Ready to Find Your Perfect Sun City or Del Webb Community?</h2>
-          <p class="text-lg text-purple-100 mb-8 max-w-2xl mx-auto">
-            As Las Vegas's premier 55+ community specialist, I'll help you choose between long-standing Sun City communities and newer Del Webb developments.
+          <p class="mt-6 text-sm text-hsb-muted">
+            Home counts from{" "}
+            <a class="underline" href="https://viewvegasnow.com/blog/del-webb-communities-las-vegas-2026" target="_blank" rel="noopener">ViewVegasNow, citing 55places profiles</a>, read January 1, 2027.
           </p>
-          <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-purple-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-purple-100 transition-colors shadow-lg inline-block text-center">
-              Start Your Search
-            </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-purple-800 transition-colors shadow-lg inline-block text-center">
-              Call Dr. Jan (702) 789-6561
-            </a>
-          </div>
         </div>
       </section>
 
-      {/* RealScout Sticky Widget */}
+      <section class="bg-white py-16">
+        <div class="mx-auto max-w-5xl px-4">
+          <h2 class="font-display text-3xl text-hsb-dark">How to compare them</h2>
+          <ul class="mt-6 list-disc space-y-3 pl-5 text-hsb-text">
+            <li>Resale or new: six of the eight are resale only. Ask Del Webb about new homes at the other two.</li>
+            <li>Size: a larger community usually has more clubs and recreation centers.</li>
+            <li>Dues: ask for the current amount and what it covers.</li>
+            <li>Golf: ask whether the course is public and what a round costs.</li>
+            <li>Location: drive to your doctor, grocery store, and airport before you decide.</li>
+          </ul>
+          <p class="mt-8 flex flex-col gap-3 sm:flex-row">
+            <a href="tel:702-789-6561" class="rounded-full bg-hsb-primary px-6 py-3 text-center font-medium text-white hover:bg-hsb-primary-dark">
+              Call (702) 789-6561
+            </a>
+            <a href="/heritage-at-stonebridge-homes-for-sale/" class="rounded-full border border-hsb-primary px-6 py-3 text-center font-medium text-hsb-primary hover:bg-hsb-cream">
+              See Heritage at Stonebridge homes
+            </a>
+          </p>
+        </div>
+      </section>
+
       <RealScoutStickyWidget
         agentEncodedId="QWdlbnQtMjI1MDUw"
-        title="Sun City Del Webb Real Estate"
-        subtitle="Call Dr. Jan (702) 789-6561"
-        priceMin="400000"
+        title="55+ listings"
+        subtitle="Call (702) 789-6561"
+        priceMin="300000"
         priceMax="2000000"
       />
     </>

@@ -6,11 +6,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Las Vegas Real Estate | Dr. Jan Duffy - 55+ Communities Specialist",
+  title: "Las Vegas Real Estate | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Expert Las Vegas real estate services by Dr. Jan Duffy. Specializing in 55+ communities, luxury homes, and active adult living in Summerlin, Henderson, and Northwest Las Vegas. Call 702-789-6561.",
+      content: "Expert Las Vegas real estate services by Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -34,7 +34,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Las Vegas Real Estate | Dr. Jan Duffy - 55+ Communities Specialist",
+      content: "Las Vegas Real Estate | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -54,7 +54,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Las Vegas Real Estate | Dr. Jan Duffy - 55+ Communities Specialist",
+      content: "Las Vegas Real Estate | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",
@@ -88,37 +88,37 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Summerlin</h3>
               <p class="text-hsb-muted mb-4">Premier master-planned community with luxury homes, golf courses, and resort-style amenities.</p>
-              <a href="/summerlin-homes/" class="text-blue-600 hover:text-blue-800 font-semibold">Explore Summerlin Homes →</a>
+              <a href="/summerlin-homes/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">Explore Summerlin Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Henderson</h3>
               <p class="text-hsb-muted mb-4">Parks and a wide range of housing options in Henderson.</p>
-              <a href="/henderson-real-estate/" class="text-blue-600 hover:text-blue-800 font-semibold">Explore Henderson Homes →</a>
+              <a href="/henderson-real-estate/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">Explore Henderson Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Northwest Las Vegas</h3>
               <p class="text-hsb-muted mb-4">Growing area with new construction, modern amenities, and convenient access to the Strip.</p>
-              <a href="/northwest-las-vegas/" class="text-blue-600 hover:text-blue-800 font-semibold">Explore Northwest Homes →</a>
+              <a href="/northwest-las-vegas/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">Explore Northwest Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Canyon</h3>
               <p class="text-hsb-muted mb-4">Stunning mountain views and luxury communities near Red Rock Canyon National Conservation Area.</p>
-              <a href="/red-rock-canyon-communities/" class="text-blue-600 hover:text-blue-800 font-semibold">Explore Red Rock Homes →</a>
+              <a href="/red-rock-canyon-communities/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">Explore Red Rock Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Boulder City</h3>
               <p class="text-hsb-muted mb-4">Historic community near Lake Mead with small-town charm and outdoor recreation.</p>
-              <a href="/boulder-city-homes/" class="text-blue-600 hover:text-blue-800 font-semibold">Explore Boulder City Homes →</a>
+              <a href="/boulder-city-homes/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">Explore Boulder City Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Las Vegas Strip Area</h3>
               <p class="text-hsb-muted mb-4">High-rise condos and luxury properties in the heart of Las Vegas entertainment district.</p>
-              <a href="/55-plus-condos-las-vegas/" class="text-blue-600 hover:text-blue-800 font-semibold">Explore Strip Condos →</a>
+              <a href="/55-plus-condos-las-vegas/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">Explore Strip Condos →</a>
             </div>
           </div>
         </div>
@@ -166,23 +166,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Popular 55+ Communities</h3>
               <ul class="space-y-3 text-hsb-text">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Heritage at Stonebridge - Summerlin
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Sun City Summerlin
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Siena - Summerlin
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   The Ridges - Summerlin
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Del Webb communities
                 </li>
               </ul>
@@ -192,23 +192,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Community Amenities</h3>
               <ul class="space-y-3 text-hsb-text">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Championship golf courses
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Resort-style pools and spas
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Fitness centers and tennis courts
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Clubhouses and social activities
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   24/7 security and gated access
                 </li>
               </ul>
@@ -258,10 +258,10 @@ export default component$(() => {
             Let Dr. Jan Duffy help you navigate the Las Vegas real estate market and find the perfect home in your ideal community.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-blue-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Schedule Consultation
             </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-800 transition-colors shadow-lg inline-block text-center">
+            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-primary-dark transition-colors shadow-lg inline-block text-center">
               Call (702) 789-6561
             </a>
           </div>

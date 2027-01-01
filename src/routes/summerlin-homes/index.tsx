@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Summerlin Homes for Sale | Dr. Jan Duffy - Luxury Community Specialist",
+  title: "Summerlin Homes for Sale | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover luxury Summerlin homes for sale with Dr. Jan Duffy. Premier master-planned community featuring golf courses, resort amenities, and 55+ active adult communities. Call 702-789-6561.",
+      content: "Discover luxury Summerlin homes for sale with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +33,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Summerlin Homes for Sale | Dr. Jan Duffy - Luxury Community Specialist",
+      content: "Summerlin Homes for Sale | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +53,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Summerlin Homes for Sale | Dr. Jan Duffy - Luxury Community Specialist",
+      content: "Summerlin Homes for Sale | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",
@@ -119,34 +119,34 @@ export default component$(() => {
           
           <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
-              <h3 class="font-display text-2xl text-hsb-dark mb-6">Why Choose Summerlin?</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-6">What Summerlin Offers</h3>
               <ul class="space-y-4 text-hsb-text">
                 <li class="flex items-start">
-                  <span class="text-green-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Master-Planned Community:</strong> Thoughtfully designed with parks, trails, and community centers
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-green-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Championship Golf:</strong> Multiple golf courses including TPC Las Vegas and Red Rock Country Club
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-green-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Downtown Summerlin:</strong> Shopping, dining, and services at Downtown Summerlin
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-green-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Red Rock Canyon Access:</strong> Minutes from hiking, rock climbing, and scenic drives
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-green-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Downtown Summerlin:</strong> Premier shopping, dining, and entertainment destination
                   </div>
@@ -200,13 +200,13 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
               <p class="text-hsb-muted mb-4">Luxury 55+ active adult community with resort-style amenities and stunning mountain views.</p>
-              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-green-600 hover:text-green-800 font-semibold">View Stonebridge Homes →</a>
+              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Stonebridge Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Summerlin</h3>
               <p class="text-hsb-muted mb-4">Premier 55+ community with golf courses, recreation centers, and vibrant social scene.</p>
-              <a href="/sun-city-del-webb-real-estate/" class="text-green-600 hover:text-green-800 font-semibold">View Sun City Homes →</a>
+              <a href="/sun-city-del-webb-real-estate/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Sun City Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -217,7 +217,7 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Siena</h3>
               <p class="text-hsb-muted mb-4">Gated community featuring Tuscan-inspired architecture and resort amenities.</p>
-              <a href="/community-comparison/" class="text-green-600 hover:text-green-800 font-semibold">View Siena Homes →</a>
+              <a href="/community-comparison/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Siena Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -245,59 +245,59 @@ export default component$(() => {
           
           <div class="grid md:grid-cols-2 gap-8 mb-12">
             <div class="bg-hsb-sand p-8 rounded-lg">
-              <h3 class="font-display text-2xl text-hsb-dark mb-4">Heritage at Stonebridge</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-4">Heritage at Stonebridge at a Glance</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Gated community with 24/7 security
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Resort-style pool and spa
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Fitness center and tennis courts
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Clubhouse with social activities
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Stunning Red Rock Canyon views
                 </li>
               </ul>
-              <a href="/homes-for-sale-stonebridge-summerlin/" class="bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors inline-block">
+              <a href="/homes-for-sale-stonebridge-summerlin/" class="bg-hsb-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-hsb-primary-dark transition-colors inline-block">
                 View Stonebridge Homes
               </a>
             </div>
             
             <div class="bg-hsb-sand p-8 rounded-lg">
-              <h3 class="font-display text-2xl text-hsb-dark mb-4">Sun City Summerlin</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-4">Sun City Summerlin at a Glance</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Multiple golf courses
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Recreation centers and pools
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Arts and crafts studios
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Social clubs and activities
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Healthcare facilities on-site
                 </li>
               </ul>
-              <a href="/sun-city-del-webb-real-estate/" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors inline-block">
+              <a href="/sun-city-del-webb-real-estate/" class="bg-hsb-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-hsb-primary-dark transition-colors inline-block">
                 View Sun City Homes
               </a>
             </div>
@@ -342,14 +342,14 @@ export default component$(() => {
       <section class="bg-hsb-dark py-16 text-white">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold mb-4">Ready to Find Your Summerlin Dream Home?</h2>
-          <p class="text-lg text-green-100 mb-8 max-w-2xl mx-auto">
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
             Let Dr. Jan Duffy help you discover the perfect home in Summerlin's premier master-planned community.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-green-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-green-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Schedule Summerlin Tour
             </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-green-800 transition-colors shadow-lg inline-block text-center">
+            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-primary-dark transition-colors shadow-lg inline-block text-center">
               Call (702) 789-6561
             </a>
           </div>

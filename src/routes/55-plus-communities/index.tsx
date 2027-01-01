@@ -100,9 +100,9 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "55+ Community in Summerlin West | Heritage at Stonebridge | Dr. Jan Duffy",
+  title: "55+ Community in Summerlin West, 89138 | Dr. Jan Duffy",
   meta: [
-    { name: "description", content: pageLede },
+    { name: "description", content: "Looking for a 55+ community in Summerlin West? Heritage at Stonebridge has 421 single-story homes, a staffed gate, and a clubhouse. Call (702) 789-6561." },
     { property: "og:title", content: pageTitle },
     { property: "og:description", content: pageLede },
     { property: "og:type", content: "website" },

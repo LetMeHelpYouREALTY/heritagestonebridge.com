@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Premium Living Guide Las Vegas | 55+ Communities - Dr. Jan Duffy",
+  title: "Premium Living Guide Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Guide to premium 55+ living in Las Vegas: clubhouse amenities, staffed-gate communities, and active adult options in Summerlin and Henderson. Call (702) 789-6561.",
+      content: "Guide to premium 55+ homes in Las Vegas: clubhouse amenities, staffed gates, and communities in Summerlin and Henderson. Call (702) 789-6561.",
     },
     {
       name: "robots",

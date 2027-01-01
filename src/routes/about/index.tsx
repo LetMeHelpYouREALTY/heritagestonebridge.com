@@ -5,7 +5,7 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "About Dr. Jan Duffy - Las Vegas Real Estate Expert | Heritage at Stonebridge",
+  title: "About Dr. Jan Duffy | Heritage at Stonebridge",
   meta: [
     {
       name: "description",
@@ -13,7 +13,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "About Dr. Jan Duffy - Las Vegas Real Estate Expert | Heritage at Stonebridge",
+      content: "About Dr. Jan Duffy | Heritage at Stonebridge",
     },
     {
       property: "og:description",
@@ -86,8 +86,8 @@ export default component$(() => {
               </p>
               <div class="space-y-4">
                 <div class="flex items-start">
-                  <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-4 mt-1">
-                    <span class="text-blue-600 font-bold">✓</span>
+                  <div class="w-8 h-8 bg-hsb-sand rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-hsb-primary font-bold">✓</span>
                   </div>
                   <div>
                     <h3 class="text-xl font-semibold text-hsb-dark mb-2">Research-Based Approach</h3>
@@ -95,8 +95,8 @@ export default component$(() => {
                   </div>
                 </div>
                 <div class="flex items-start">
-                  <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-4 mt-1">
-                    <span class="text-blue-600 font-bold">✓</span>
+                  <div class="w-8 h-8 bg-hsb-sand rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-hsb-primary font-bold">✓</span>
                   </div>
                   <div>
                     <h3 class="font-display text-xl text-hsb-dark mb-2">Licensed Since 2008</h3>
@@ -104,8 +104,8 @@ export default component$(() => {
                   </div>
                 </div>
                 <div class="flex items-start">
-                  <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-4 mt-1">
-                    <span class="text-blue-600 font-bold">✓</span>
+                  <div class="w-8 h-8 bg-hsb-sand rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-hsb-primary font-bold">✓</span>
                   </div>
                   <div>
                     <h3 class="text-xl font-semibold text-hsb-dark mb-2">Heritage at Stonebridge Specialist</h3>
@@ -113,8 +113,8 @@ export default component$(() => {
                   </div>
                 </div>
                 <div class="flex items-start">
-                  <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-4 mt-1">
-                    <span class="text-blue-600 font-bold">✓</span>
+                  <div class="w-8 h-8 bg-hsb-sand rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-hsb-primary font-bold">✓</span>
                   </div>
                   <div>
                     <h3 class="text-xl font-semibold text-hsb-dark mb-2">55+ Community Expert</h3>
@@ -125,8 +125,8 @@ export default component$(() => {
             </div>
             <div class="bg-hsb-sand p-8 rounded-lg">
               <div class="text-center">
-                <div class="w-48 h-48 bg-blue-200 rounded-full mx-auto mb-6 flex items-center justify-center">
-                  <span class="text-6xl text-blue-600">👩‍💼</span>
+                <div class="w-48 h-48 bg-hsb-sand rounded-full mx-auto mb-6 flex items-center justify-center">
+                  <span class="text-6xl text-hsb-primary">👩‍💼</span>
                 </div>
                 <h3 class="font-display text-2xl text-hsb-dark mb-4">Dr. Jan Duffy</h3>
                 <p class="text-lg text-hsb-text mb-4">Las Vegas REALTOR®</p>
@@ -191,7 +191,7 @@ export default component$(() => {
             {/* Red Rock Canyon */}
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <div class="text-center">
-                <h3 class="text-xl font-semibold mb-3">Red Rock Canyon</h3>
+                <h3 class="text-xl font-semibold mb-3">Homes Near Red Rock Canyon</h3>
                 <p class="text-hsb-muted">
                   Expert in properties near Red Rock Canyon with stunning mountain views 
                   and natural beauty.
@@ -238,19 +238,19 @@ export default component$(() => {
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="text-center p-6 bg-blue-50 rounded-lg">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
               <h3 class="text-xl font-semibold text-hsb-dark mb-2">Las Vegas</h3>
               <p class="text-hsb-muted">Complete Las Vegas metropolitan area coverage</p>
             </div>
-            <div class="text-center p-6 bg-green-50 rounded-lg">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
               <h3 class="text-xl font-semibold text-hsb-dark mb-2">Summerlin</h3>
               <p class="text-hsb-muted">Premier master-planned community specialist</p>
             </div>
-            <div class="text-center p-6 bg-purple-50 rounded-lg">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
               <h3 class="text-xl font-semibold text-hsb-dark mb-2">Henderson</h3>
               <p class="text-hsb-muted">Older neighborhoods and new construction</p>
             </div>
-            <div class="text-center p-6 bg-orange-50 rounded-lg">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
               <h3 class="text-xl font-semibold text-hsb-dark mb-2">Red Rock Canyon</h3>
               <p class="text-hsb-muted">Properties with stunning mountain views</p>
             </div>
@@ -278,7 +278,7 @@ export default component$(() => {
             </a>
             <a
               href="mailto:DrDuffySells@HeritageStonebridge.com"
-              class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all transform hover:scale-105 inline-block text-center"
+              class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-hsb-primary-dark transition-all transform hover:scale-105 inline-block text-center"
             >
               Email Dr. Jan Duffy
             </a>

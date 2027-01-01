@@ -6,7 +6,7 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Premium Homes Las Vegas | Heritage at Stonebridge - Dr. Jan Duffy",
+  title: "Premium Homes Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",

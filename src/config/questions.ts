@@ -1,10 +1,12 @@
 import { business } from "~/config/business";
 import { community } from "~/config/community";
+import { MASTER_DUES_ANSWER, PRICE_ANSWER } from "~/config/market";
 
 /**
  * Question map for Heritage at Stonebridge (added 2026-10-02).
- * Rule: answers use verified site, HOA, or developer facts only. Dues, guest rules,
- * pet rules, age rules, and live prices are NOT published as figures here. Those answers
+ * Rule: answers use verified site, HOA, or developer facts only. Heritage dues, guest rules,
+ * pet rules, and age rules are NOT published as figures here. Dated sold prices and the
+ * Summerlin West assessment come from src/config/market.ts. Undated answers
  * point the reader to the current HOA documents or to Dr. Jan Duffy.
  * Sources: heritageatstonebridge.org; Howard Hughes "Summerlin 101 Active Adult and
  * Senior Living" fact sheet (2024-02-07); HUD housing-for-older-persons rule (80% test).
@@ -55,7 +57,7 @@ export const ageQuestions: ReadonlyArray<QA> = [
 export const hoaQuestions: ReadonlyArray<QA> = [
   {
     question: "What are the HOA fees at Heritage at Stonebridge?",
-    answer: `Dues change with each year's budget, so this site does not print a monthly number. The current amount is on the HOA statement for the home you are buying. ${call} I will get the current figure for that address.`,
+    answer: `${MASTER_DUES_ANSWER} The Heritage amount is on the HOA statement for the home you are buying. ${call}`,
   },
   {
     question: "What do the HOA dues cover?",
@@ -65,7 +67,7 @@ export const hoaQuestions: ReadonlyArray<QA> = [
   {
     question: "Are there two HOA layers or special assessments?",
     answer:
-      "Summerlin West has a master association, the Summerlin West Community Association. Ask for a statement that lists every association and charge on the parcel. Special assessments, transfer fees, and any improvement-district balance show up in the resale package and the parcel record during escrow.",
+      "Yes, there are two layers: Heritage at Stonebridge and the Summerlin West Community Association. Ask for a statement that lists every association and charge on the parcel. Special assessments, transfer fees, and any improvement-district balance show up in the resale package and the parcel record during escrow.",
   },
 ];
 
@@ -87,7 +89,7 @@ export const homeQuestions: ReadonlyArray<QA> = [
   },
   {
     question: "What do homes in Heritage at Stonebridge cost right now?",
-    answer: `List prices change with the MLS, so this site does not print a fixed range. ${call} I will send the homes on the market today.`,
+    answer: `${PRICE_ANSWER} ${call} I will send the homes on the market today.`,
   },
 ];
 

@@ -71,11 +71,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: `${pageTitle} | Dr. Jan Duffy`,
+  title: "Heritage at Stonebridge Community | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: pageLede,
+      content:
+        "Heritage at Stonebridge in Summerlin West, 89138: 421 single-story 55+ homes, a staffed gate, and a private clubhouse. Call Dr. Jan Duffy: (702) 789-6561.",
     },
     { property: "og:title", content: pageTitle },
     { property: "og:description", content: pageLede },

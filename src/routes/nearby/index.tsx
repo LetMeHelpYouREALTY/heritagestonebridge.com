@@ -176,7 +176,7 @@ export const head: DocumentHead = {
     {
       name: "description",
       content:
-        "Restaurants, parks, parking, grocery, coffee, and pharmacies near the Heritage at Stonebridge HOA clubhouse at 930 Silverfir Court, Suite A, Las Vegas, NV 89138. Call (702) 789-6561.",
+        "Restaurants, parks, grocery stores, and pharmacies near Heritage at Stonebridge, 930 Silverfir Court, Las Vegas 89138. Call (702) 789-6561.",
     },
     {
       property: "og:title",

@@ -15,7 +15,7 @@ import {
 export const SITE_ORIGIN = "https://heritagestonebridge.com";
 
 /** Date these search files were rebuilt. Not a per-page content date. */
-const SITEMAP_INDEX_LASTMOD = "2026-10-25";
+const SITEMAP_INDEX_LASTMOD = "2027-01-01";
 
 /**
  * Footer and header portrait. Must match DR_JAN_PORTRAIT in AgentPortrait.tsx.

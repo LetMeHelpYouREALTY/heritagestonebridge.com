@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "55+ Communities in Las Vegas for Rent | Active Adult Rental Homes - Dr. Jan Duffy",
+  title: "55+ Communities in Las Vegas for Rent | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Find 55+ communities in Las Vegas for rent with active adult rental homes, amenities, and flexible lease options. Expert guidance for renters. Call (702) 789-6561.",
+      content: "Find 55+ communities in Las Vegas for rent with active adult rental homes, amenities, and flexible lease options. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -114,85 +114,73 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Summerlin</h3>
               <p class="text-hsb-muted mb-4">Occasional rental homes available from owners</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Multiple golf courses</li>
-                <li>• Recreation centers</li>
-                <li>• Active social scene</li>
-                <li>• Mature landscaping</li>
-                <li>• Resale homes</li>
-                <li>• Owner rentals available</li>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Multiple golf courses</li>
+                <li>Recreation centers</li>
+                <li>Active social scene</li>
+                <li>Mature landscaping</li>
+                <li>Resale homes</li>
+                <li>Owner rentals available</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$2,500 - $4,500/month</div>
+              <div class="text-lg font-bold text-hsb-primary mb-4">$2,500 - $4,500/month</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Del Webb Communities</h3>
               <p class="text-hsb-muted mb-4">Various Del Webb communities with rental homes from individual owners</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Quality construction</li>
-                <li>• Active lifestyle focus</li>
-                <li>• Social activities</li>
-                <li>• Maintenance-free living</li>
-                <li>• Various price points</li>
-                <li>• Owner rental policies</li>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Quality construction</li>
+                <li>Active lifestyle focus</li>
+                <li>Social activities</li>
+                <li>Maintenance-free living</li>
+                <li>Various price points</li>
+                <li>Owner rental policies</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$2,000 - $5,000/month</div>
+              <div class="text-lg font-bold text-hsb-primary mb-4">$2,000 - $5,000/month</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Siena</h3>
-              <p class="text-hsb-muted mb-4">Luxury community with occasional rental homes from owners</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Tuscan-inspired architecture</li>
-                <li>• Resort-style amenities</li>
-                <li>• Wine cellar & tasting room</li>
-                <li>• Gourmet dining</li>
-                <li>• Spa & wellness center</li>
-                <li>• Private social clubs</li>
+              <p class="text-hsb-muted mb-4">Guard-gated 55+ community in Summerlin South.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>2,001 single-family homes and villas</li>
+                <li>16,000 sq ft health and fitness center</li>
+                <li>Public 18-hole Siena Golf Club</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$3,500 - $6,000/month</div>
+              <p class="text-hsb-text">Ask which homes are for rent today.</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Gated golf course community with limited rental opportunities</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Private golf course</li>
-                <li>• Country club membership</li>
-                <li>• Luxury amenities</li>
-                <li>• Mountain views</li>
-                <li>• Member events</li>
-                <li>• Limited rental availability</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Trilogy in Summerlin</h3>
+              <p class="text-hsb-muted mb-4">55+ community of attached homes by Shea Homes, started in 2017.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>354 attached homes</li>
+                <li>Outlook Club with pool and fitness</li>
+                <li>Pickleball, bocce, and a dog park</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$4,000 - $8,000/month</div>
+              <p class="text-hsb-text">Ask which homes are for rent today.</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">MacDonald Ranch</h3>
-              <p class="text-hsb-muted mb-4">Henderson luxury community with occasional rental homes</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Custom luxury homes</li>
-                <li>• Golf course access</li>
-                <li>• Private amenities</li>
-                <li>• Mountain views</li>
-                <li>• Prime location</li>
-                <li>• High-end finishes</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City MacDonald Ranch</h3>
+              <p class="text-hsb-muted mb-4">Del Webb 55+ community in Henderson.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>2,513 homes built 1996 to 2001</li>
+                <li>36,000 sq ft clubhouse</li>
+                <li>18-hole executive golf course</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$3,000 - $7,000/month</div>
+              <p class="text-hsb-text">Ask which homes are for rent today.</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Seven Hills</h3>
-              <p class="text-hsb-muted mb-4">Gated luxury community with limited rental opportunities</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Gated community</li>
-                <li>• Custom estates</li>
-                <li>• Mountain views</li>
-                <li>• Private amenities</li>
-                <li>• Prime location</li>
-                <li>• Luxury finishes</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Solera at Anthem</h3>
+              <p class="text-hsb-muted mb-4">Single-story Del Webb 55+ community in Henderson.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>1,822 homes built 2003 to 2008</li>
+                <li>Clubhouse with an indoor pool</li>
+                <li>Revere Golf Club nearby</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$3,500 - $8,000/month</div>
+              <p class="text-hsb-text">Ask which homes are for rent today.</p>
             </div>
           </div>
         </div>
@@ -213,19 +201,19 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Rental Policies</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Age restrictions (55+ requirement)
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Lease terms and renewal options
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Amenity access and restrictions
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Pet policies and limitations
                 </li>
               </ul>
@@ -235,19 +223,19 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Cost Considerations</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Monthly rent and security deposits
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   HOA fees and community assessments
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Utilities and maintenance costs
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Application and background check fees
                 </li>
               </ul>
@@ -262,11 +250,11 @@ export default component$(() => {
       <section class="bg-hsb-dark py-16">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold text-white mb-4">Ready to Find Your Perfect Rental?</h2>
-          <p class="text-lg text-teal-100 mb-8 max-w-2xl mx-auto">
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
             Let Dr. Jan Duffy help you find the ideal 55+ community rental in Las Vegas with access to amenities and active adult lifestyle.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-teal-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Start Your Search
             </a>
             <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-dark transition-colors shadow-lg inline-block text-center">

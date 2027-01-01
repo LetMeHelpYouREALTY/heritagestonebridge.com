@@ -3,7 +3,7 @@
 }
 
 .heroSection {
-  @apply bg-gradient-to-r from-blue-900 to-blue-700 text-white py-16;
+  @apply bg-gradient-to-r from-hsb-dark to-hsb-primary-dark text-white py-16;
 }
 
 .heroContent {
@@ -15,7 +15,7 @@
 }
 
 .heroDescription {
-  @apply text-xl md:text-2xl mb-8 text-blue-100 max-w-3xl mx-auto;
+  @apply text-xl md:text-2xl mb-8 text-hsb-sand max-w-3xl mx-auto;
 }
 
 .heroStats {
@@ -31,7 +31,7 @@
 }
 
 .statLabel {
-  @apply block text-sm md:text-base text-blue-200 mt-1;
+  @apply block text-sm md:text-base text-hsb-sand mt-1;
 }
 
 .searchSection {
@@ -47,7 +47,7 @@
 }
 
 .featuresTitle {
-  @apply text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12;
+  @apply text-3xl md:text-4xl font-bold text-center text-hsb-dark mb-12;
 }
 
 .featuresGrid {
@@ -59,15 +59,15 @@
 }
 
 .featureIcon {
-  @apply w-12 h-12 mx-auto mb-4 text-blue-600;
+  @apply w-12 h-12 mx-auto mb-4 text-hsb-primary;
 }
 
 .featureTitle {
-  @apply text-lg font-semibold text-gray-900 mb-3;
+  @apply text-lg font-semibold text-hsb-dark mb-3;
 }
 
 .featureDescription {
-  @apply text-gray-600 text-sm leading-relaxed;
+  @apply text-hsb-muted text-sm leading-relaxed;
 }
 
 /* Mobile optimizations */
@@ -119,7 +119,7 @@
 /* High contrast mode support */
 @media (prefers-contrast: high) {
   .heroSection {
-    @apply bg-blue-900;
+    @apply bg-hsb-dark;
   }
 
   .feature {

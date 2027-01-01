@@ -44,7 +44,7 @@ export const RealScoutStickyWidget = component$<RealScoutStickyWidgetProps>(
           <div class="bg-hsb-dark p-4 text-white">
             <div class="flex items-center justify-between">
               <div>
-                <h3 class="font-display text-lg leading-tight">{title}</h3>
+                <p class="font-display text-lg leading-tight">{title}</p>
                 <p class="mt-1 text-sm text-hsb-sand">{subtitle}</p>
               </div>
               <button
@@ -99,7 +99,7 @@ export const RealScoutStickyWidget = component$<RealScoutStickyWidgetProps>(
               </div>
 
               <a
-                href="http://drjanduffy.realscout.com/onboarding"
+                href="https://drjanduffy.realscout.com/onboarding"
                 target="_blank"
                 rel="noopener"
                 class="inline-block w-full rounded-full bg-hsb-primary py-3 px-4 text-center text-sm font-medium text-white hover:bg-hsb-primary-dark"

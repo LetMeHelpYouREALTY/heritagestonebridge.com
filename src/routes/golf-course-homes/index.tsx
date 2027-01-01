@@ -6,7 +6,7 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Golf Course Homes Las Vegas | Fairway Views & Resort Amenities - Dr. Jan Duffy",
+  title: "Golf Course Homes Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",

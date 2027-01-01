@@ -66,9 +66,9 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Summerlin 55+ Communities | Heritage at Stonebridge | Dr. Jan Duffy",
+  title: "Summerlin 55+ Communities | Dr. Jan Duffy",
   meta: [
-    { name: "description", content: pageLede },
+    { name: "description", content: "Summerlin 55+ communities, with a focus on Heritage at Stonebridge: 421 guard-gated, single-story homes in 89138. Call (702) 789-6561." },
     { property: "og:title", content: pageTitle },
     { property: "og:description", content: pageLede },
     { property: "og:type", content: "website" },

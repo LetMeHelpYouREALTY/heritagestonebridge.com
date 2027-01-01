@@ -1,15 +1,16 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { PRICE_LINE } from "~/config/market";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Luxury Retirement Communities in Las Vegas | Premium Active Adult Living - Dr. Jan Duffy",
+  title: "Luxury Retirement Communities in Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover luxury retirement communities in Las Vegas with premium amenities, concierge services, and upscale active adult living. Expert guidance for discerning buyers. Call (702) 789-6561.",
+      content: "Compare Las Vegas 55+ communities with larger homes, clubhouses, and golf nearby. Call Dr. Jan Duffy: (702) 789-6561.",
     },
     {
       name: "robots",
@@ -37,7 +38,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:description",
-      content: "Discover luxury retirement communities in Las Vegas with premium amenities, concierge services, and upscale active adult living.",
+      content: "Compare Las Vegas 55+ communities with larger homes, clubhouses, and golf nearby. Call Dr. Jan Duffy: (702) 789-6561.",
     },
     {
       property: "og:type",
@@ -57,7 +58,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:description",
-      content: "Discover luxury retirement communities in Las Vegas with premium amenities, concierge services, and upscale active adult living.",
+      content: "Compare Las Vegas 55+ communities with larger homes, clubhouses, and golf nearby. Call Dr. Jan Duffy: (702) 789-6561.",
     },
   ],
 };
@@ -79,7 +80,7 @@ export default component$(() => {
           <div class="text-center mb-12">
             <h2 class="font-display text-3xl text-hsb-dark mb-4">What Defines Luxury Retirement Living?</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Luxury retirement communities offer the highest level of amenities, services, and lifestyle options for discerning active adults.
+              Luxury retirement communities offer the highest level of amenities, services, and lifestyle options to compare.
             </p>
           </div>
           
@@ -112,93 +113,73 @@ export default component$(() => {
           
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
-              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates, limited golf course access, and mountain views.</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Custom luxury homes</li>
-                <li>• Golf course</li>
-                <li>• Private concierge services</li>
-                <li>• Mountain views</li>
-                <li>• Elite social scene</li>
-                <li>• Highest-end finishes</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Regency at Summerlin</h3>
+              <p class="text-hsb-muted mb-4">Guard-gated 55+ community by Toll Brothers in The Cliffs village.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>About 450 single-story homes</li>
+                <li>Clubhouse of about 22,000 sq ft</li>
+                <li>Pool, spa, pickleball, tennis, and bocce</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$1,000,000 - $5,000,000+</div>
-              <a href="/summerlin-homes/" class="text-gold-600 hover:text-gold-800 font-semibold">View The Ridges Homes →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Siena</h3>
-              <p class="text-hsb-muted mb-4">Tuscan-inspired luxury community with resort amenities and sophisticated design.</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Tuscan-inspired architecture</li>
-                <li>• Resort-style amenities</li>
-                <li>• Wine cellar & tasting room</li>
-                <li>• Gourmet dining</li>
-                <li>• Spa & wellness center</li>
-                <li>• Private social clubs</li>
+              <p class="text-hsb-muted mb-4">Guard-gated 55+ community in Summerlin South.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>2,001 single-family homes and villas</li>
+                <li>16,000 sq ft health and fitness center</li>
+                <li>Public 18-hole Siena Golf Club</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$600,000 - $2,000,000+</div>
-              <a href="/community-comparison/" class="text-gold-600 hover:text-gold-800 font-semibold">View Siena Homes →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Gated golf course community with luxury homes and private country club membership.</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Private golf course</li>
-                <li>• Country club membership</li>
-                <li>• Luxury amenities</li>
-                <li>• Mountain views</li>
-                <li>• Member events</li>
-                <li>• Concierge services</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Trilogy in Summerlin</h3>
+              <p class="text-hsb-muted mb-4">55+ community of attached homes by Shea Homes, started in 2017.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>354 attached homes</li>
+                <li>Outlook Club with pool and fitness</li>
+                <li>Pickleball, bocce, and a dog park</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$800,000 - $3,000,000+</div>
-              <a href="/summerlin-homes/" class="text-gold-600 hover:text-gold-800 font-semibold">View Country Club Homes →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
-              <p class="text-hsb-muted mb-4">Luxury new construction with Everything's Included® features and modern amenities.</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• New construction luxury</li>
-                <li>• Everything's Included®</li>
-                <li>• Smart home technology</li>
-                <li>• Resort-style amenities</li>
-                <li>• Red Rock Canyon views</li>
-                <li>• Gated community</li>
+              <p class="text-hsb-muted mb-4">Single-story Lennar homes, opened in 2021, with a private clubhouse.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Single-story resale homes</li>
+                <li>Everything's Included®</li>
+                <li>Smart home technology</li>
+                <li>Resort-style amenities</li>
+                <li>Red Rock Canyon views</li>
+                <li>Gated community</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$464,990 - $1,200,000+</div>
-              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-gold-600 hover:text-gold-800 font-semibold">View Stonebridge Homes →</a>
+              <div class="text-lg font-bold text-hsb-primary mb-4">{PRICE_LINE}</div>
+              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Stonebridge Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">MacDonald Ranch</h3>
-              <p class="text-hsb-muted mb-4">Henderson's premier luxury community with custom homes and golf course access.</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Custom luxury homes</li>
-                <li>• Golf course access</li>
-                <li>• Private amenities</li>
-                <li>• Mountain views</li>
-                <li>• Prime location</li>
-                <li>• High-end finishes</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Del Webb at Lake Las Vegas</h3>
+              <p class="text-hsb-muted mb-4">Del Webb 55+ community in Henderson, started in 2019.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>464 homes planned</li>
+                <li>1,579 to 2,736 sq ft</li>
+                <li>Clubhouse, pool, tennis, and pickleball</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$700,000 - $2,500,000+</div>
-              <a href="/henderson-real-estate/" class="text-gold-600 hover:text-gold-800 font-semibold">View MacDonald Ranch Homes →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Seven Hills</h3>
-              <p class="text-hsb-muted mb-4">Gated luxury community with custom estates and stunning mountain views.</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Gated community</li>
-                <li>• Custom estates</li>
-                <li>• Mountain views</li>
-                <li>• Private amenities</li>
-                <li>• Prime location</li>
-                <li>• Luxury finishes</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Anthem</h3>
+              <p class="text-hsb-muted mb-4">Del Webb 55+ community in the south Henderson hills.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>7,144 homes built 1998 to 2008</li>
+                <li>Several recreation centers</li>
+                <li>Revere Golf Club nearby</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$800,000 - $3,000,000+</div>
-              <a href="/henderson-real-estate/" class="text-gold-600 hover:text-gold-800 font-semibold">View Seven Hills Homes →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
           </div>
         </div>
@@ -210,50 +191,50 @@ export default component$(() => {
           <div class="text-center mb-12">
             <h2 class="font-display text-3xl text-hsb-dark mb-4">Luxury Lifestyle Services</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Experience the highest level of service and convenience with personalized amenities designed for discerning residents.
+              Experience the highest level of service and convenience with personalized amenities designed for residents.
             </p>
           </div>
           
           <div class="grid md:grid-cols-2 gap-8 mb-12">
             <div class="bg-hsb-sand p-8 rounded-lg">
-              <h3 class="font-display text-2xl text-hsb-dark mb-4">Concierge Services</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-4">Services to Ask About</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-gold-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Restaurant reservations and event planning
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-gold-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Travel coordination and transportation
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-gold-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Personal shopping and delivery services
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-gold-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Home maintenance and housekeeping
                 </li>
               </ul>
             </div>
             
             <div class="bg-hsb-sand p-8 rounded-lg">
-              <h3 class="font-display text-2xl text-hsb-dark mb-4">Premium Amenities</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-4">Amenities to Compare</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Private golf courses and tennis courts
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Spa facilities and wellness centers
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Gourmet dining and wine cellars
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Private theaters and entertainment spaces
                 </li>
               </ul>
@@ -268,14 +249,14 @@ export default component$(() => {
       <section class="bg-hsb-dark py-16">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold text-white mb-4">Ready to Experience Luxury Retirement Living?</h2>
-          <p class="text-lg text-gold-100 mb-8 max-w-2xl mx-auto">
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
             Let Dr. Jan Duffy help you discover Las Vegas's most limited luxury retirement communities with premium amenities and concierge services.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-gold-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-gold-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-primary px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Start Your Search
             </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-gold-800 transition-colors shadow-lg inline-block text-center">
+            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-primary-dark transition-colors shadow-lg inline-block text-center">
               Call (702) 789-6561
             </a>
           </div>

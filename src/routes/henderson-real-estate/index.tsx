@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Henderson Real Estate | Dr. Jan Duffy - Parks, Golf, and Lake Mead",
+  title: "Henderson Real Estate | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover Henderson real estate with Dr. Jan Duffy. Parks, Lake Mead access, golf, and a wide range of housing. Call 702-789-6561.",
+      content: "Henderson homes for sale, including 55+ communities such as Sun City Anthem, with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +33,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Henderson Real Estate | Dr. Jan Duffy - Parks, Golf, and Lake Mead",
+      content: "Henderson Real Estate | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +53,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Henderson Real Estate | Dr. Jan Duffy - Parks, Golf, and Lake Mead",
+      content: "Henderson Real Estate | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",
@@ -119,34 +119,34 @@ export default component$(() => {
           
           <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
-              <h3 class="font-display text-2xl text-hsb-dark mb-6">Why Choose Henderson?</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-6">What Henderson Offers</h3>
               <ul class="space-y-4 text-hsb-text">
                 <li class="flex items-start">
-                  <span class="text-blue-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Outdoor access:</strong> Lake Mead, Sloan Canyon, and city parks and trails
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-blue-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Outdoor Recreation:</strong> Lake Mead, Sloan Canyon, and numerous parks and trails
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-blue-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Economic Growth:</strong> Strong job market with major employers and business parks
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-blue-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Cultural Attractions:</strong> Henderson Events Plaza, museums, and performing arts
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-blue-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Convenient Location:</strong> 20 minutes to Las Vegas Strip and McCarran Airport
                   </div>
@@ -225,7 +225,7 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Anthem</h3>
               <p class="text-hsb-muted mb-4">Premier 55+ community with golf courses and resort-style amenities.</p>
-              <a href="/henderson-active-adult-communities/" class="text-blue-600 hover:text-blue-800 font-semibold">View Sun City Anthem Homes →</a>
+              <a href="/henderson-active-adult-communities/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Sun City Anthem Homes →</a>
             </div>
           </div>
         </div>
@@ -243,26 +243,26 @@ export default component$(() => {
           
           <div class="grid md:grid-cols-2 gap-8 mb-12">
             <div class="bg-hsb-sand p-8 rounded-lg">
-              <h3 class="font-display text-2xl text-hsb-dark mb-4">Sun City Anthem</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-4">Sun City Anthem at a Glance</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Multiple golf courses and driving ranges
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Recreation centers with pools and spas
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Arts and crafts studios
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Social clubs and activities
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Healthcare facilities on-site
                 </li>
               </ul>
@@ -272,23 +272,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Other 55+ Communities</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Solera at Anthem - Luxury active adult living
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Regency at Seven Hills - Gated community
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Heritage at Inspirada - Modern 55+ living
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Del Webb communities
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Various age-restricted neighborhoods
                 </li>
               </ul>
@@ -338,10 +338,10 @@ export default component$(() => {
             Let Dr. Jan Duffy help you compare Henderson homes, from Green Valley to Sun City Anthem.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-blue-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Schedule Henderson Tour
             </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-800 transition-colors shadow-lg inline-block text-center">
+            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-primary-dark transition-colors shadow-lg inline-block text-center">
               Call (702) 789-6561
             </a>
           </div>

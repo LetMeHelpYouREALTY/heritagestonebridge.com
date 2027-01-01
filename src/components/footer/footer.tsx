@@ -6,11 +6,11 @@ export const Footer = component$(() => {
   return (
     <footer class="bg-hsb-dark text-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.7fr_1fr_1fr_1fr_1fr] gap-8">
           {/* Company Info */}
           <div>
             <AgentPortrait size="md" />
-            <h3 class="mt-4 text-xl font-bold mb-4">{business.name}</h3>
+            <p class="mt-4 text-xl font-bold mb-4">{business.name}</p>
             <p class="text-gray-300 mb-4">
               {business.category}. Also listed as a {business.additionalCategory.toLowerCase()}.
               Lennar's guard-gated 55+ community in Summerlin West (89138).
@@ -30,7 +30,7 @@ export const Footer = component$(() => {
               </p>
               <p class="flex items-center">
                 <span class="mr-2">✉️</span>
-                <a href={`mailto:${business.email}`} class="hover:text-hsb-accent-light">
+                <a href={`mailto:${business.email}`} class="min-w-0 break-words hover:text-hsb-accent-light">
                   {business.email}
                 </a>
               </p>
@@ -86,8 +86,8 @@ export const Footer = component$(() => {
 
           {/* Service Areas */}
           <div>
-            <h3 class="text-xl font-bold mb-4">Service Areas</h3>
-            <ul class="space-y-2 text-gray-300">
+            <p class="text-xl font-bold mb-4">Service Areas</p>
+            <ul class="list-none !pl-0 space-y-2 text-gray-300">
               <li>
                 <a
                   href="https://heritagestonebridge.com/las-vegas-real-estate/"
@@ -159,8 +159,8 @@ export const Footer = component$(() => {
 
           {/* Property Types */}
           <div>
-            <h3 class="text-xl font-bold mb-4">Property Types</h3>
-            <ul class="space-y-2 text-gray-300">
+            <p class="text-xl font-bold mb-4">Property Types</p>
+            <ul class="list-none !pl-0 space-y-2 text-gray-300">
               <li>
                 <a
                   href="https://heritagestonebridge.com/55-plus-communities/"
@@ -232,8 +232,8 @@ export const Footer = component$(() => {
 
           {/* 55+ Community Services */}
           <div>
-            <h3 class="text-xl font-bold mb-4">55+ Community Services</h3>
-            <ul class="space-y-2 text-gray-300">
+            <p class="text-xl font-bold mb-4">55+ Community Services</p>
+            <ul class="list-none !pl-0 space-y-2 text-gray-300">
               <li>
                 <a
                   href="https://heritagestonebridge.com/affordable-55-plus-communities-las-vegas/"
@@ -327,8 +327,8 @@ export const Footer = component$(() => {
 
           {/* Resources */}
           <div>
-            <h3 class="text-xl font-bold mb-4">Resources</h3>
-            <ul class="space-y-2 text-gray-300 mb-6">
+            <p class="text-xl font-bold mb-4">Resources</p>
+            <ul class="list-none !pl-0 space-y-2 text-gray-300 mb-6">
               <li>
                 <a href="https://heritagestonebridge.com/questions/" class="hover:text-hsb-accent-light">
                   Questions and Answers
@@ -433,7 +433,7 @@ export const Footer = component$(() => {
 
             {/* Social Media */}
             <div class="space-y-2">
-              <h4 class="font-semibold">Follow Dr. Jan Duffy</h4>
+              <p class="font-semibold">Follow Dr. Jan Duffy</p>
               <div class="flex space-x-4">
                 <a
                   href="https://www.facebook.com/DrJanDuffyRealEstate"

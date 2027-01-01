@@ -292,12 +292,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "894 Heritage Bend Drive Sold for $510,000 | Heritage at Stonebridge",
+  title: "894 Heritage Bend Drive Sold for $510,000 | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
       content:
-        "894 Heritage Bend Drive closed Nov 20, 2026, at $510,000: Lennar Claremont, 2 bed, 2 bath, 1,234 sq ft in Heritage at Stonebridge, 89138. MLS 2825123. Selling? Call (702) 789-6561.",
+        "894 Heritage Bend Drive closed Nov 20, 2026, at $510,000: Lennar Claremont, 2 bed, 2 bath, 1,234 sq ft in Heritage at Stonebridge, 89138. Call (702) 789-6561.",
     },
     {
       property: "og:title",

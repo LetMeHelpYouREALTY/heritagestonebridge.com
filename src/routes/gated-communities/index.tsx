@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Gated Communities Las Vegas | Staffed-Gate Premium Homes - Dr. Jan Duffy",
+  title: "Gated Communities Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Explore gated communities in Las Vegas with staffed gates, clubhouse amenities, and premium finishes. Guidance for Summerlin, Henderson, and Red Rock Canyon. Call (702) 789-6561.",
+      content: "Explore gated communities in Las Vegas with staffed gates, clubhouse amenities, and premium finishes. Call (702) 789-6561.",
     },
     {
       name: "robots",

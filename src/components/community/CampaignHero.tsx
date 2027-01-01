@@ -16,7 +16,7 @@ export const CampaignHero = component$<CampaignHeroProps>(({ eyebrow, title, led
         <AgentPortrait size="lg" />
         <div>
           <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent-light">{eyebrow}</p>
-          <h1 class="mt-4 max-w-3xl font-display text-4xl leading-tight sm:text-5xl">{title}</h1>
+          <h1 class="mt-4 max-w-3xl text-left font-display text-4xl leading-tight sm:text-5xl">{title}</h1>
           <p class="mt-6 max-w-2xl text-lg text-hsb-sand">{lede}</p>
           <div class="mt-8 flex flex-col gap-3 sm:flex-row">
             <Slot />

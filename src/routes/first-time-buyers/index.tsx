@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "First Time Buyers Guide Las Vegas | Home Buying Tips - Dr. Jan Duffy",
+  title: "First Time Buyers Guide Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Complete first-time home buyer guide for Las Vegas real estate. Expert advice on financing, down payments, inspections, and finding your perfect home with Dr. Jan Duffy.",
+      content: "Complete first-time home buyer guide for Las Vegas real estate. Call (702) 789-6561.",
     },
     {
       name: "robots",

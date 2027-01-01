@@ -34,7 +34,7 @@ export default component$(() => {
     <div class="min-h-screen bg-gray-50 py-12">
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="bg-white rounded-lg shadow-lg p-8">
-          <h1 class="text-3xl font-bold text-gray-900 mb-8">Sitemap Validation & Testing</h1>
+          <h1 class="text-3xl font-bold text-hsb-dark mb-8">Sitemap Validation & Testing</h1>
       <OfficeListingsBelowHero />
 
           <div class="space-y-6">
@@ -45,49 +45,49 @@ export default component$(() => {
                 <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
                   <a
                     href="/sitemap.xml"
-                    class="text-blue-600 hover:text-blue-800 font-medium"
+                    class="text-hsb-primary hover:text-hsb-primary-dark font-medium"
                     target="_blank"
                     rel="noopener"
                   >
                     Main Sitemap (sitemap.xml)
                   </a>
-                  <span class="text-sm text-gray-600">{sitemapStatus.value}</span>
+                  <span class="text-sm text-hsb-muted">{sitemapStatus.value}</span>
                 </div>
 
                 <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
                   <a
                     href="/robots.txt"
-                    class="text-blue-600 hover:text-blue-800 font-medium"
+                    class="text-hsb-primary hover:text-hsb-primary-dark font-medium"
                     target="_blank"
                     rel="noopener"
                   >
                     Robots.txt
                   </a>
-                  <span class="text-sm text-gray-600">{robotsStatus.value}</span>
+                  <span class="text-sm text-hsb-muted">{robotsStatus.value}</span>
                 </div>
 
                 <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
                   <a
                     href="/sitemap-pages.xml"
-                    class="text-blue-600 hover:text-blue-800 font-medium"
+                    class="text-hsb-primary hover:text-hsb-primary-dark font-medium"
                     target="_blank"
                     rel="noopener"
                   >
                     Pages Sitemap (sitemap-pages.xml)
                   </a>
-                  <span class="text-sm text-gray-600">{pagesStatus.value}</span>
+                  <span class="text-sm text-hsb-muted">{pagesStatus.value}</span>
                 </div>
 
                 <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
                   <a
                     href="/sitemap-images.xml"
-                    class="text-blue-600 hover:text-blue-800 font-medium"
+                    class="text-hsb-primary hover:text-hsb-primary-dark font-medium"
                     target="_blank"
                     rel="noopener"
                   >
                     Images Sitemap (sitemap-images.xml)
                   </a>
-                  <span class="text-sm text-gray-600">{imagesStatus.value}</span>
+                  <span class="text-sm text-hsb-muted">{imagesStatus.value}</span>
                 </div>
               </div>
             </div>
@@ -96,26 +96,26 @@ export default component$(() => {
             <div>
               <h2 class="text-xl font-semibold text-gray-800 mb-4">SEO Implementation Status</h2>
               <div class="grid md:grid-cols-2 gap-4">
-                <div class="p-4 bg-green-50 rounded-lg">
-                  <h3 class="font-semibold text-green-800 mb-2">✅ Completed</h3>
-                  <ul class="text-sm text-green-700 space-y-1">
-                    <li>• Enhanced robots.txt with AI crawler support</li>
-                    <li>• Multi-sitemap structure (index, pages, images)</li>
-                    <li>• AI-friendly meta tags on homepage</li>
-                    <li>• Enhanced JSON-LD structured data</li>
-                    <li>• AI crawler detection system</li>
-                    <li>• Breadcrumb navigation component</li>
+                <div class="p-4 bg-hsb-sand rounded-lg">
+                  <h3 class="font-semibold text-hsb-dark mb-2">✅ Completed</h3>
+                  <ul class="list-disc pl-5 text-sm text-hsb-primary space-y-1">
+                    <li>Enhanced robots.txt with AI crawler support</li>
+                    <li>Multi-sitemap structure (index, pages, images)</li>
+                    <li>AI-friendly meta tags on homepage</li>
+                    <li>Enhanced JSON-LD structured data</li>
+                    <li>AI crawler detection system</li>
+                    <li>Breadcrumb navigation component</li>
                   </ul>
                 </div>
 
-                <div class="p-4 bg-blue-50 rounded-lg">
-                  <h3 class="font-semibold text-blue-800 mb-2">📋 Next Steps</h3>
-                  <ul class="text-sm text-blue-700 space-y-1">
-                    <li>• Submit sitemap to Google Search Console</li>
-                    <li>• Submit sitemap to Bing Webmaster Tools</li>
-                    <li>• Monitor crawl errors in search console</li>
-                    <li>• Validate sitemap XML syntax monthly</li>
-                    <li>• Update lastmod dates when content changes</li>
+                <div class="p-4 bg-hsb-sand rounded-lg">
+                  <h3 class="font-semibold text-hsb-dark mb-2">📋 Next Steps</h3>
+                  <ul class="list-disc pl-5 text-sm text-hsb-primary space-y-1">
+                    <li>Submit sitemap to Google Search Console</li>
+                    <li>Submit sitemap to Bing Webmaster Tools</li>
+                    <li>Monitor crawl errors in search console</li>
+                    <li>Validate sitemap XML syntax monthly</li>
+                    <li>Update lastmod dates when content changes</li>
                   </ul>
                 </div>
               </div>
@@ -128,7 +128,7 @@ export default component$(() => {
               </h2>
               <div class="bg-gray-50 p-4 rounded-lg">
                 <h3 class="font-semibold text-gray-800 mb-2">Sitemap Structure:</h3>
-                <ul class="text-sm text-gray-700 space-y-1 ml-4">
+                <ul class="text-sm text-hsb-text space-y-1 ml-4">
                   <li>
                     • <strong>sitemap.xml:</strong> Main sitemap index referencing all sub-sitemaps
                   </li>
@@ -147,11 +147,11 @@ export default component$(() => {
                 </ul>
 
                 <h3 class="font-semibold text-gray-800 mb-2 mt-4">AI Crawler Support:</h3>
-                <ul class="text-sm text-gray-700 space-y-1 ml-4">
-                  <li>• ChatGPT-User, OpenAI-SearchBot, ClaudeBot, PerplexityBot</li>
-                  <li>• Enhanced meta tags for AI understanding</li>
-                  <li>• Structured content summary for AI crawlers</li>
-                  <li>• AI-friendly JSON-LD schema markup</li>
+                <ul class="list-disc pl-5 text-sm text-hsb-text space-y-1 ml-4">
+                  <li>ChatGPT-User, OpenAI-SearchBot, ClaudeBot, PerplexityBot</li>
+                  <li>Enhanced meta tags for AI understanding</li>
+                  <li>Structured content summary for AI crawlers</li>
+                  <li>AI-friendly JSON-LD schema markup</li>
                 </ul>
               </div>
             </div>
@@ -162,12 +162,12 @@ export default component$(() => {
               <div class="grid md:grid-cols-2 gap-4">
                 <div class="p-4 border rounded-lg">
                   <h3 class="font-semibold text-gray-800 mb-2">Google Tools</h3>
-                  <ul class="text-sm text-gray-700 space-y-1">
+                  <ul class="text-sm text-hsb-text space-y-1">
                     <li>
                       •{" "}
                       <a
                         href="https://search.google.com/search-console"
-                        class="text-blue-600 hover:text-blue-800"
+                        class="text-hsb-primary hover:text-hsb-primary-dark"
                         target="_blank"
                         rel="noopener"
                       >
@@ -178,7 +178,7 @@ export default component$(() => {
                       •{" "}
                       <a
                         href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
-                        class="text-blue-600 hover:text-blue-800"
+                        class="text-hsb-primary hover:text-hsb-primary-dark"
                         target="_blank"
                         rel="noopener"
                       >
@@ -189,7 +189,7 @@ export default component$(() => {
                       •{" "}
                       <a
                         href="https://search.google.com/test/rich-results"
-                        class="text-blue-600 hover:text-blue-800"
+                        class="text-hsb-primary hover:text-hsb-primary-dark"
                         target="_blank"
                         rel="noopener"
                       >
@@ -201,12 +201,12 @@ export default component$(() => {
 
                 <div class="p-4 border rounded-lg">
                   <h3 class="font-semibold text-gray-800 mb-2">Validation Tools</h3>
-                  <ul class="text-sm text-gray-700 space-y-1">
+                  <ul class="text-sm text-hsb-text space-y-1">
                     <li>
                       •{" "}
                       <a
                         href="https://www.xml-sitemaps.com/validate-xml-sitemap.html"
-                        class="text-blue-600 hover:text-blue-800"
+                        class="text-hsb-primary hover:text-hsb-primary-dark"
                         target="_blank"
                         rel="noopener"
                       >
@@ -217,7 +217,7 @@ export default component$(() => {
                       •{" "}
                       <a
                         href="https://validator.w3.org/"
-                        class="text-blue-600 hover:text-blue-800"
+                        class="text-hsb-primary hover:text-hsb-primary-dark"
                         target="_blank"
                         rel="noopener"
                       >
@@ -228,7 +228,7 @@ export default component$(() => {
                       •{" "}
                       <a
                         href="https://www.bing.com/webmasters"
-                        class="text-blue-600 hover:text-blue-800"
+                        class="text-hsb-primary hover:text-hsb-primary-dark"
                         target="_blank"
                         rel="noopener"
                       >

@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Mountain View Homes Las Vegas | Red Rock & Spring Mountains - Dr. Jan Duffy",
+  title: "Mountain View Homes Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Find mountain view homes in Las Vegas with Red Rock Canyon and Spring Mountains vistas. Premium listings in Summerlin, Henderson, and Northwest Las Vegas. Call (702) 789-6561.",
+      content: "Find mountain view homes in Las Vegas with Red Rock Canyon and Spring Mountains vistas. Call (702) 789-6561.",
     },
     {
       name: "robots",

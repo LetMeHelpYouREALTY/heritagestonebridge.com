@@ -98,12 +98,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Floor Plans | 9 Lennar Plans | Dr. Jan Duffy",
+  title: "Heritage at Stonebridge Floor Plans | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
       content:
-        "Heritage at Stonebridge floor plans: nine single-story Lennar plans in the Cromwell, Stirling and Evander collections, 1,232 to 2,873 sq ft. Call (702) 789-6561.",
+        "Nine single-story Lennar plans at Heritage at Stonebridge: Cromwell, Stirling, and Evander, 1,232 to 2,873 sq ft. Call (702) 789-6561.",
     },
     { property: "og:title", content: "Heritage at Stonebridge floor plans" },
     {

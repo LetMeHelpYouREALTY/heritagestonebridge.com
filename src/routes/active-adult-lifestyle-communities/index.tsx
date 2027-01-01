@@ -1,15 +1,16 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { PRICE_LINE } from "~/config/market";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Active Adult Lifestyle Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+  title: "Active Adult Lifestyle Communities | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover active adult lifestyle communities in Las Vegas. Expert guidance from Dr. Jan Duffy on 55+ communities with resort amenities, social activities, and maintenance-free living. Call (702) 789-6561.",
+      content: "Discover active adult lifestyle communities in Las Vegas. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +34,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +54,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",
@@ -79,7 +80,7 @@ export default component$(() => {
           <div class="text-center mb-12">
             <h2 class="font-display text-3xl text-hsb-dark mb-4">Why Choose Active Adult Lifestyle Communities?</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              As Las Vegas's leading 55+ community expert, I've helped hundreds of active adults discover the benefits of lifestyle-focused communities designed for healthy, engaging living.
+              These 55+ communities center on clubhouses, fitness, and planned activities.
             </p>
           </div>
           
@@ -106,99 +107,85 @@ export default component$(() => {
           <div class="text-center mb-12">
             <h2 class="font-display text-3xl text-hsb-dark mb-4">Premier Active Adult Lifestyle Communities</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
-              Explore Las Vegas's finest active adult lifestyle communities, each offering unique amenities and lifestyle options for discerning 55+ buyers.
+              Explore Las Vegas's finest active adult lifestyle communities, each offering unique amenities and lifestyle options to compare.
             </p>
           </div>
           
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
-              <p class="text-hsb-muted mb-4">Lennar's newest 55+ community with Everything's Included® features and resort amenities</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Three home collections</li>
-                <li>• 8,000 sq ft clubhouse</li>
-                <li>• Resort-style pool</li>
-                <li>• Pickleball & bocce courts</li>
-                <li>• Red Rock Canyon views</li>
-                <li>• Gated community</li>
+              <p class="text-hsb-muted mb-4">Lennar-built 55+ community with Everything's Included® features and resort amenities</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Three home collections</li>
+                <li>8,000 sq ft clubhouse</li>
+                <li>Resort-style pool</li>
+                <li>Pickleball & bocce courts</li>
+                <li>Red Rock Canyon views</li>
+                <li>Gated community</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">Starting from $464,990</div>
-              <a href="/heritage-at-stonebridge-homes-for-sale/" class="text-teal-600 hover:text-hsb-dark font-semibold">View Heritage at Stonebridge →</a>
+              <div class="text-lg font-bold text-hsb-primary mb-4">{PRICE_LINE}</div>
+              <a href="/heritage-at-stonebridge-homes-for-sale/" class="text-hsb-primary hover:text-hsb-dark font-semibold">View Heritage at Stonebridge →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Summerlin</h3>
               <p class="text-hsb-muted mb-4">Long-running 55+ community with multiple golf courses and mature amenities</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Multiple golf courses</li>
-                <li>• Recreation centers</li>
-                <li>• Extensive social clubs</li>
-                <li>• Mature landscaping</li>
-                <li>• Resale homes</li>
-                <li>• Strong resale market</li>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Multiple golf courses</li>
+                <li>Recreation centers</li>
+                <li>Extensive social clubs</li>
+                <li>Mature landscaping</li>
+                <li>Resale homes</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/sun-city-del-webb-real-estate/" class="text-teal-600 hover:text-hsb-dark font-semibold">View Sun City Summerlin →</a>
+              <div class="text-lg font-bold text-hsb-primary mb-4">Ask for current sold prices</div>
+              <a href="/sun-city-del-webb-real-estate/" class="text-hsb-primary hover:text-hsb-dark font-semibold">View Sun City Summerlin →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Sun City Anthem</h3>
               <p class="text-hsb-muted mb-4">Henderson's premier 55+ community with golf courses and vibrant social scene</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Multiple golf courses</li>
-                <li>• Recreation centers</li>
-                <li>• Active social scene</li>
-                <li>• Mature landscaping</li>
-                <li>• Resale homes</li>
-                <li>• Strong resale market</li>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Multiple golf courses</li>
+                <li>Recreation centers</li>
+                <li>Active social scene</li>
+                <li>Mature landscaping</li>
+                <li>Resale homes</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$500,000 - $1,500,000</div>
-              <a href="/henderson-active-adult-communities/" class="text-teal-600 hover:text-hsb-dark font-semibold">View Sun City Anthem →</a>
+              <div class="text-lg font-bold text-hsb-primary mb-4">Ask for current sold prices</div>
+              <a href="/henderson-active-adult-communities/" class="text-hsb-primary hover:text-hsb-dark font-semibold">View Sun City Anthem →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
-              <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and limited golf course access</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Custom luxury homes</li>
-                <li>• Golf course</li>
-                <li>• Private amenities</li>
-                <li>• Mountain views</li>
-                <li>• Elite social scene</li>
-                <li>• Highest-end finishes</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Regency at Summerlin</h3>
+              <p class="text-hsb-muted mb-4">Guard-gated 55+ community by Toll Brothers in The Cliffs village.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>About 450 single-story homes</li>
+                <li>Clubhouse of about 22,000 sq ft</li>
+                <li>Pool, spa, pickleball, tennis, and bocce</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$1,000,000 - $5,000,000+</div>
-              <a href="/summerlin-homes/" class="text-teal-600 hover:text-hsb-dark font-semibold">View The Ridges →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Siena</h3>
-              <p class="text-hsb-muted mb-4">Tuscan-inspired luxury community with resort amenities and sophisticated design</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Tuscan-inspired architecture</li>
-                <li>• Resort-style amenities</li>
-                <li>• Wine cellar & tasting room</li>
-                <li>• Gourmet dining</li>
-                <li>• Spa & wellness center</li>
-                <li>• Private social clubs</li>
+              <p class="text-hsb-muted mb-4">Guard-gated 55+ community in Summerlin South.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>2,001 single-family homes and villas</li>
+                <li>16,000 sq ft health and fitness center</li>
+                <li>Public 18-hole Siena Golf Club</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$600,000 - $2,000,000+</div>
-              <a href="/community-comparison/" class="text-teal-600 hover:text-hsb-dark font-semibold">View Siena →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
-              <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
-              <p class="text-hsb-muted mb-4">Gated golf course community with luxury homes and private membership</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Private golf course</li>
-                <li>• Country club membership</li>
-                <li>• Luxury amenities</li>
-                <li>• Mountain views</li>
-                <li>• Member events</li>
-                <li>• Concierge services</li>
+              <h3 class="font-display text-xl text-hsb-dark mb-3">Trilogy in Summerlin</h3>
+              <p class="text-hsb-muted mb-4">55+ community of attached homes by Shea Homes, started in 2017.</p>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>354 attached homes</li>
+                <li>Outlook Club with pool and fitness</li>
+                <li>Pickleball, bocce, and a dog park</li>
               </ul>
-              <div class="text-lg font-bold text-teal-600 mb-4">$800,000 - $3,000,000+</div>
-              <a href="/summerlin-homes/" class="text-teal-600 hover:text-hsb-dark font-semibold">View Country Club →</a>
+              <p class="text-lg font-bold text-hsb-primary">Ask for current sold prices</p>
             </div>
           </div>
         </div>
@@ -219,19 +206,19 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Health & Wellness</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   State-of-the-art fitness centers and wellness programs
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Pools, spas, and relaxation areas
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Walking trails and outdoor recreation
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Health and wellness classes
                 </li>
               </ul>
@@ -241,19 +228,19 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Social Engagement</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Clubs and interest groups
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Community events and activities
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Educational classes and workshops
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Travel and excursion groups
                 </li>
               </ul>
@@ -268,11 +255,11 @@ export default component$(() => {
       <section class="bg-hsb-dark py-16">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold text-white mb-4">Ready to Find Your Perfect Active Adult Lifestyle Community?</h2>
-          <p class="text-lg text-teal-100 mb-8 max-w-2xl mx-auto">
-            As Las Vegas's premier 55+ community specialist, I'll help you discover the ideal active adult lifestyle community that matches your interests, budget, and preferences.
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
+            I will help you discover the ideal active adult lifestyle community that matches your interests, budget, and preferences.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-teal-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Start Your Search
             </a>
             <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-dark transition-colors shadow-lg inline-block text-center">

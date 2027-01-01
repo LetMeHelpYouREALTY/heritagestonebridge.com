@@ -4,9 +4,22 @@ import { CampaignHero } from "~/components/community/CampaignHero";
 import { ContactStrip } from "~/components/community/ContactStrip";
 import { business } from "~/config/business";
 import { community, faqJsonLd } from "~/config/community";
+import { PRICE_ANSWER } from "~/config/market";
+import { MarketTable } from "~/components/community/MarketTable";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 
 const faqs = [
+  { question: "What is my Heritage at Stonebridge home worth?", answer: PRICE_ANSWER },
+  {
+    question: "Should I list high and cut the price later?",
+    answer:
+      "Recent sales argue against it. Two of the six smaller homes sold in late 2026 were first listed at $545,000 or more. They closed at $500,000 or less.",
+  },
+  {
+    question: "Has Dr. Jan Duffy sold a home in Heritage at Stonebridge?",
+    answer:
+      "Yes. She represented the seller of 894 Heritage Bend Drive. It closed November 20, 2026, at $510,000.",
+  },
   {
     question: "What price will my Heritage at Stonebridge home list for?",
     answer:
@@ -84,6 +97,16 @@ export default component$(() => {
               </p>
             </li>
           </ol>
+        </div>
+      </section>
+
+      <section class="bg-hsb-sand py-16">
+        <div class="mx-auto max-w-5xl px-4">
+          <h2 class="font-display text-3xl text-hsb-dark">What homes here sold for</h2>
+          <MarketTable />
+          <p class="mt-4 text-hsb-text">
+            <a class="underline" href="/market-reports/">Read the full market report</a>.
+          </p>
         </div>
       </section>
 
