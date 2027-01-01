@@ -105,7 +105,7 @@ export const SocialProof = component$(() => {
             place to call home.
           </p>
           <a
-            href="http://drjanduffy.realscout.com/onboarding"
+            href="https://drjanduffy.realscout.com/onboarding"
             target="_blank"
             rel="noopener"
             class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transform hover:scale-105 transition-all duration-200 shadow-lg inline-block text-center"

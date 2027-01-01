@@ -92,12 +92,12 @@ export default component$(() => {
 
       {/* Visible FAQ + matching FAQPage JSON-LD */}
       <section class="mx-auto max-w-4xl px-4 py-12">
-        <h2 class="mb-6 text-3xl font-bold text-gray-900">Home selling questions</h2>
+        <h2 class="mb-6 text-3xl font-bold text-hsb-dark">Home selling questions</h2>
         <div class="space-y-4">
           {sellingFaqs.map((faq) => (
             <details key={faq.question} class="rounded-lg border border-gray-200 bg-white p-4">
-              <summary class="cursor-pointer font-semibold text-gray-900">{faq.question}</summary>
-              <p class="mt-3 text-gray-700">{faq.answer}</p>
+              <summary class="cursor-pointer font-semibold text-hsb-dark">{faq.question}</summary>
+              <p class="mt-3 text-hsb-text">{faq.answer}</p>
             </details>
           ))}
         </div>

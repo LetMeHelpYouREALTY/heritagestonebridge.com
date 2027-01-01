@@ -100,34 +100,34 @@ export default component$(() => {
 
           <div class="grid grid-cols-1 gap-8 md:grid-cols-3">
             {/* Phone */}
-            <div class="text-center p-6 bg-blue-50 rounded-lg">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
               <h3 class="text-xl font-semibold text-hsb-dark mb-2">Call</h3>
               <p class="text-hsb-muted mb-4">Speak directly with Dr. Jan Duffy</p>
               <a
                 href={business.telephoneHref}
-                class="text-blue-600 hover:text-blue-800 font-semibold text-lg"
+                class="text-hsb-primary hover:text-hsb-primary-dark font-semibold text-lg"
               >
                 {business.telephoneDisplay}
               </a>
             </div>
 
             {/* Email */}
-            <div class="text-center p-6 bg-green-50 rounded-lg">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
               <h3 class="text-xl font-semibold text-hsb-dark mb-2">Email</h3>
               <p class="text-hsb-muted mb-4">Send a detailed message</p>
               <a
                 href={`mailto:${business.email}`}
-                class="text-green-600 hover:text-green-800 font-semibold text-sm break-all"
+                class="text-hsb-primary hover:text-hsb-primary-dark font-semibold text-sm break-all"
               >
                 {business.email}
               </a>
             </div>
 
             {/* Hours */}
-            <div class="text-center p-6 bg-orange-50 rounded-lg">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
               <h3 class="text-xl font-semibold text-hsb-dark mb-2">Hours</h3>
               <p class="text-hsb-muted mb-4">Business hours</p>
-              <div class="text-orange-600 font-semibold text-sm">
+              <div class="text-hsb-primary font-semibold text-sm">
                 {business.hoursLines.map((line) => (
                   <p key={line}>{line}</p>
                 ))}
@@ -138,13 +138,13 @@ export default component$(() => {
           <div class="mt-10 flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
             <a
               href={business.telephoneHref}
-              class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 text-center"
+              class="bg-hsb-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-hsb-primary-dark text-center"
             >
               Call {business.telephoneDisplay}
             </a>
             <a
               href={business.smsHref}
-              class="bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 text-center"
+              class="bg-hsb-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-hsb-primary-dark text-center"
             >
               Text {business.telephoneDisplay}
             </a>
@@ -152,7 +152,7 @@ export default component$(() => {
               href={business.reviewsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              class="bg-yellow-500 text-hsb-dark px-6 py-3 rounded-lg font-semibold hover:bg-yellow-400 text-center"
+              class="bg-hsb-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-hsb-primary-dark text-center"
             >
               View Google Reviews
             </a>
@@ -160,7 +160,7 @@ export default component$(() => {
               href={business.writeReviewUrl}
               target="_blank"
               rel="noopener noreferrer"
-              class="bg-yellow-500 text-hsb-dark px-6 py-3 rounded-lg font-semibold hover:bg-yellow-400 text-center"
+              class="bg-hsb-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-hsb-primary-dark text-center"
             >
               Write a Google review
             </a>
@@ -224,29 +224,29 @@ export default component$(() => {
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div class="text-center p-6 bg-blue-50 rounded-lg">
-              <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
+              <div class="w-12 h-12 bg-hsb-sand rounded-full flex items-center justify-center mx-auto mb-4">
                 <span class="text-xl">🏘️</span>
               </div>
               <h3 class="text-lg font-semibold text-hsb-dark mb-2">Heritage at Stonebridge</h3>
               <p class="text-hsb-muted text-sm">Community specialist</p>
             </div>
-            <div class="text-center p-6 bg-green-50 rounded-lg">
-              <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
+              <div class="w-12 h-12 bg-hsb-sand rounded-full flex items-center justify-center mx-auto mb-4">
                 <span class="text-xl">👥</span>
               </div>
               <h3 class="text-lg font-semibold text-hsb-dark mb-2">55+ Communities</h3>
               <p class="text-hsb-muted text-sm">Active adult living</p>
             </div>
-            <div class="text-center p-6 bg-purple-50 rounded-lg">
-              <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
+              <div class="w-12 h-12 bg-hsb-sand rounded-full flex items-center justify-center mx-auto mb-4">
                 <span class="text-xl">💎</span>
               </div>
               <h3 class="text-lg font-semibold text-hsb-dark mb-2">Premium Homes</h3>
               <p class="text-hsb-muted text-sm">Summerlin West and 89138</p>
             </div>
-            <div class="text-center p-6 bg-orange-50 rounded-lg">
-              <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+            <div class="text-center p-6 bg-hsb-sand rounded-lg">
+              <div class="w-12 h-12 bg-hsb-sand rounded-full flex items-center justify-center mx-auto mb-4">
                 <span class="text-xl">🏠</span>
               </div>
               <h3 class="text-lg font-semibold text-hsb-dark mb-2">First-Time Buyers</h3>
@@ -269,13 +269,13 @@ export default component$(() => {
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
             <a
               href="tel:702-789-6561"
-              class="bg-hsb-primary text-white px-8 py-4 rounded-lg font-semibold hover:from-yellow-500 hover:to-yellow-600 transition-all transform hover:scale-105 shadow-lg hover:shadow-xl inline-block text-center"
+              class="bg-hsb-primary text-white px-8 py-4 rounded-lg font-semibold transition-all transform hover:scale-105 shadow-lg hover:shadow-xl inline-block text-center"
             >
               Call (702) 789-6561
             </a>
             <a
               href="mailto:DrDuffySells@HeritageStonebridge.com"
-              class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-all transform hover:scale-105 inline-block text-center"
+              class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-hsb-primary-dark transition-all transform hover:scale-105 inline-block text-center"
             >
               Send Email
             </a>

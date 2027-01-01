@@ -115,39 +115,39 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
               <p class="text-hsb-muted mb-4">Lennar-built 55+ community in Summerlin with Everything's Included® features</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Three home collections (Cromwell, Stirling, Evander)</li>
-                <li>• 8,000 sq ft clubhouse with fitness center</li>
-                <li>• Resort-style pool & heated lap pool</li>
-                <li>• Pickleball & bocce courts</li>
-                <li>• Smart home technology included</li>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Three home collections (Cromwell, Stirling, Evander)</li>
+                <li>8,000 sq ft clubhouse with fitness center</li>
+                <li>Resort-style pool & heated lap pool</li>
+                <li>Pickleball & bocce courts</li>
+                <li>Smart home technology included</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">{PRICE_LINE}</div>
-              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-blue-600 hover:text-blue-800 font-semibold">View Stonebridge Homes →</a>
+              <div class="text-lg font-bold text-hsb-primary mb-4">{PRICE_LINE}</div>
+              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Stonebridge Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">New Del Webb Communities</h3>
               <p class="text-hsb-muted mb-4">Latest Del Webb developments with contemporary amenities and designs</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Modern clubhouse designs</li>
-                <li>• Updated fitness centers</li>
-                <li>• Contemporary social spaces</li>
-                <li>• Latest technology integration</li>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Modern clubhouse designs</li>
+                <li>Updated fitness centers</li>
+                <li>Contemporary social spaces</li>
+                <li>Latest technology integration</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">Various Price Points</div>
+              <div class="text-lg font-bold text-hsb-primary mb-4">Various Price Points</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Upcoming Developments</h3>
               <p class="text-hsb-muted mb-4">New 55+ communities planned for Henderson and Northwest Las Vegas</p>
-              <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• Pre-construction opportunities</li>
-                <li>• Customizable floor plans</li>
-                <li>• Early buyer incentives</li>
-                <li>• Preferred lot selection</li>
+              <ul class="list-disc pl-5 space-y-2 text-hsb-muted mb-4">
+                <li>Pre-construction opportunities</li>
+                <li>Customizable floor plans</li>
+                <li>Early buyer incentives</li>
+                <li>Preferred lot selection</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">Coming Soon</div>
+              <div class="text-lg font-bold text-hsb-primary mb-4">Coming Soon</div>
             </div>
           </div>
         </div>
@@ -168,19 +168,19 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Pre-Construction Phase</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Early buyer incentives and pricing
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Lot selection and customization options
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Floor plan modifications and upgrades
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Builder financing programs
                 </li>
               </ul>
@@ -190,19 +190,19 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Construction & Closing</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Regular construction updates and walkthroughs
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Final inspections and quality checks
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Warranty documentation and orientation
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Move-in coordination and support
                 </li>
               </ul>
@@ -221,10 +221,10 @@ export default component$(() => {
             Let Dr. Jan Duffy help you discover the latest 55+ community developments in Las Vegas with modern amenities and contemporary designs.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-blue-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-blue-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Start Your Search
             </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-blue-800 transition-colors shadow-lg inline-block text-center">
+            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-primary-dark transition-colors shadow-lg inline-block text-center">
               Call (702) 789-6561
             </a>
           </div>

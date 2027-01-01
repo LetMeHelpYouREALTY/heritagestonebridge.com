@@ -122,31 +122,31 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-6">Why Choose Red Rock Canyon Area?</h3>
               <ul class="space-y-4 text-hsb-text">
                 <li class="flex items-start">
-                  <span class="text-red-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Natural Beauty:</strong> Stunning red rock formations and mountain views create a unique desert landscape
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-red-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Outdoor Recreation:</strong> Hiking, rock climbing, mountain biking, and scenic drives right outside your door
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-red-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Luxury Communities:</strong> Premier neighborhoods with custom homes and resort-style amenities
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-red-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Privacy & Exclusivity:</strong> Gated communities with large lots and stunning views
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-red-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Convenient Access:</strong> Minutes to Summerlin amenities while maintaining natural serenity
                   </div>
@@ -200,37 +200,37 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
               <p class="text-hsb-muted mb-4">Luxury 55+ community with stunning Red Rock Canyon views and resort-style amenities.</p>
-              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-red-600 hover:text-red-800 font-semibold">View Stonebridge Homes →</a>
+              <a href="/homes-for-sale-stonebridge-summerlin/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Stonebridge Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">The Ridges</h3>
               <p class="text-hsb-muted mb-4">Ultra-luxury community with custom estates and limited golf course access.</p>
-              <a href="/summerlin-homes/" class="text-red-600 hover:text-red-800 font-semibold">View Ridges Homes →</a>
+              <a href="/summerlin-homes/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Ridges Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Red Rock Country Club</h3>
               <p class="text-hsb-muted mb-4">Golf course community with luxury homes and limited country club membership.</p>
-              <a href="/summerlin-homes/" class="text-red-600 hover:text-red-800 font-semibold">View Country Club Homes →</a>
+              <a href="/summerlin-homes/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Country Club Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Mountain's Edge</h3>
               <p class="text-hsb-muted mb-4">Master-planned community with mountain views, parks, and resort amenities.</p>
-              <a href="/las-vegas-real-estate/" class="text-red-600 hover:text-red-800 font-semibold">View Mountain's Edge Homes →</a>
+              <a href="/las-vegas-real-estate/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Mountain's Edge Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Inspirada</h3>
               <p class="text-hsb-muted mb-4">Modern community with contemporary homes and outdoor recreation facilities.</p>
-              <a href="/henderson-real-estate/" class="text-red-600 hover:text-red-800 font-semibold">View Inspirada Homes →</a>
+              <a href="/henderson-real-estate/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Inspirada Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Rhodes Ranch</h3>
               <p class="text-hsb-muted mb-4">Golf course community with luxury homes and resort-style amenities.</p>
-              <a href="/las-vegas-real-estate/" class="text-red-600 hover:text-red-800 font-semibold">View Rhodes Ranch Homes →</a>
+              <a href="/las-vegas-real-estate/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Rhodes Ranch Homes →</a>
             </div>
           </div>
         </div>
@@ -251,23 +251,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Red Rock Canyon National Conservation Area</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-red-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Over 30 miles of hiking trails
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-red-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   World-class rock climbing routes
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-red-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Scenic 13-mile scenic drive
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-red-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Wildlife viewing opportunities
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-red-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Photography and nature study
                 </li>
               </ul>
@@ -277,23 +277,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Community Amenities</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Championship golf courses
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Resort-style pools and spas
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Fitness centers and tennis courts
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Walking and biking trails
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Community parks and open spaces
                 </li>
               </ul>
@@ -339,14 +339,14 @@ export default component$(() => {
       <section class="bg-hsb-dark py-16 text-white">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold mb-4">Ready to Find Your Mountain View Home?</h2>
-          <p class="text-lg text-red-100 mb-8 max-w-2xl mx-auto">
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
             Let Dr. Jan Duffy help you discover the perfect home with stunning Red Rock Canyon views.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-red-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-red-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Schedule Mountain Tour
             </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-red-800 transition-colors shadow-lg inline-block text-center">
+            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-primary-dark transition-colors shadow-lg inline-block text-center">
               Call (702) 789-6561
             </a>
           </div>

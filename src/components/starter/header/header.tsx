@@ -64,7 +64,7 @@ export default component$(() => {
             ))}
           </ul>
           <a
-            href="http://drjanduffy.realscout.com/onboarding"
+            href="https://drjanduffy.realscout.com/onboarding"
             target="_blank"
             rel="noopener"
             class="rounded-full bg-hsb-primary px-5 py-2.5 text-sm font-medium tracking-wide text-white hover:bg-hsb-primary-dark"
@@ -104,7 +104,7 @@ export default component$(() => {
           ))}
           <li class="py-3">
             <a
-              href="http://drjanduffy.realscout.com/onboarding"
+              href="https://drjanduffy.realscout.com/onboarding"
               target="_blank"
               rel="noopener"
               class="inline-flex rounded-full bg-hsb-primary px-5 py-2.5 text-sm font-medium text-white"

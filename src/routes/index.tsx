@@ -118,7 +118,7 @@ export default component$(() => {
             <p class="text-sm font-semibold uppercase tracking-[0.15em] text-hsb-accent">
               About the business
             </p>
-            <h2 class="mt-3 font-display text-4xl text-hsb-dark">{business.name}</h2>
+            <h2 class="mt-3 font-display text-4xl text-hsb-dark">Work with Dr. Jan Duffy</h2>
             <p class="mt-6 text-lg leading-relaxed text-hsb-text">{business.description}</p>
           </div>
           <aside class="rounded-3xl bg-white p-8 shadow-sm">

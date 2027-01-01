@@ -88,7 +88,7 @@ export default component$(() => {
                 <span class="text-white text-4xl">🏘️</span>
               </div>
               <div class="p-6">
-                <div class="text-sm text-blue-600 font-semibold mb-2">MARKET ANALYSIS</div>
+                <div class="text-sm text-hsb-primary font-semibold mb-2">MARKET ANALYSIS</div>
                 <h3 class="font-display text-xl text-hsb-dark mb-3">
                   
                     Las Vegas 55+ Communities Market Trends 2025
@@ -108,7 +108,7 @@ export default component$(() => {
                 <span class="text-white text-4xl">🏔️</span>
               </div>
               <div class="p-6">
-                <div class="text-sm text-green-600 font-semibold mb-2">COMMUNITY SPOTLIGHT</div>
+                <div class="text-sm text-hsb-primary font-semibold mb-2">COMMUNITY SPOTLIGHT</div>
                 <h3 class="font-display text-xl text-hsb-dark mb-3">
                   
                     Red Rock Canyon Premium Living Guide
@@ -128,7 +128,7 @@ export default component$(() => {
                 <span class="text-white text-4xl">💰</span>
               </div>
               <div class="p-6">
-                <div class="text-sm text-purple-600 font-semibold mb-2">INVESTMENT GUIDE</div>
+                <div class="text-sm text-hsb-primary font-semibold mb-2">INVESTMENT GUIDE</div>
                 <h3 class="font-display text-xl text-hsb-dark mb-3">
                   
                     Summerlin Luxury Real Estate Investment Guide
@@ -148,7 +148,7 @@ export default component$(() => {
                 <span class="text-white text-4xl">🏊</span>
               </div>
               <div class="p-6">
-                <div class="text-sm text-red-600 font-semibold mb-2">LIFESTYLE</div>
+                <div class="text-sm text-hsb-primary font-semibold mb-2">LIFESTYLE</div>
                 <h3 class="font-display text-xl text-hsb-dark mb-3">
                   
                     Active Adult Community Amenities Guide
@@ -168,7 +168,7 @@ export default component$(() => {
                 <span class="text-white text-4xl">🏡</span>
               </div>
               <div class="p-6">
-                <div class="text-sm text-yellow-600 font-semibold mb-2">BUYER'S GUIDE</div>
+                <div class="text-sm text-hsb-primary font-semibold mb-2">BUYER'S GUIDE</div>
                 <h3 class="font-display text-xl text-hsb-dark mb-3">
                   
                     First-Time 55+ Home Buyer Guide
@@ -188,7 +188,7 @@ export default component$(() => {
                 <span class="text-white text-4xl">📊</span>
               </div>
               <div class="p-6">
-                <div class="text-sm text-teal-600 font-semibold mb-2">MARKET DATA</div>
+                <div class="text-sm text-hsb-primary font-semibold mb-2">MARKET DATA</div>
                 <h3 class="font-display text-xl text-hsb-dark mb-3">
                   
                     Henderson Real Estate Market Analysis
@@ -225,19 +225,19 @@ export default component$(() => {
                 </p>
                 <div class="space-y-4">
                   <div class="flex items-center">
-                    <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                    <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                     <span class="text-hsb-text">Community matching based on lifestyle preferences</span>
                   </div>
                   <div class="flex items-center">
-                    <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                    <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                     <span class="text-hsb-text">Market analysis and investment insights</span>
                   </div>
                   <div class="flex items-center">
-                    <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                    <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                     <span class="text-hsb-text">Amenity recommendations for active adults</span>
                   </div>
                   <div class="flex items-center">
-                    <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                    <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                     <span class="text-hsb-text">Price range optimization</span>
                   </div>
                 </div>
@@ -249,13 +249,13 @@ export default component$(() => {
                   Ask our AI assistant about Las Vegas real estate, 55+ communities, or specific neighborhoods.
                 </p>
                 <div class="space-y-3">
-                  <button class="w-full bg-purple-600 text-white py-3 px-4 rounded-lg hover:bg-purple-700 transition-colors">
+                  <button class="w-full bg-hsb-primary text-white py-3 px-4 rounded-lg hover:bg-hsb-primary-dark transition-colors">
                     Ask About 55+ Communities
                   </button>
-                  <button class="w-full bg-white text-purple-600 py-3 px-4 rounded-lg border border-purple-600 hover:bg-purple-50 transition-colors">
+                  <button class="w-full bg-white text-hsb-primary py-3 px-4 rounded-lg border border-hsb-primary hover:bg-hsb-sand transition-colors">
                     Get Market Analysis
                   </button>
-                  <button class="w-full bg-white text-purple-600 py-3 px-4 rounded-lg border border-purple-600 hover:bg-purple-50 transition-colors">
+                  <button class="w-full bg-white text-hsb-primary py-3 px-4 rounded-lg border border-hsb-primary hover:bg-hsb-sand transition-colors">
                     Find Luxury Homes
                   </button>
                 </div>
@@ -269,24 +269,12 @@ export default component$(() => {
       <section class="py-16 bg-hsb-dark text-white">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold mb-4">Stay Updated with Las Vegas Real Estate</h2>
-          <p class="text-lg text-purple-100 mb-8 max-w-2xl mx-auto">
-            Get the latest market insights, community spotlights, and expert advice delivered to your inbox.
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
+            Ask Dr. Jan Duffy for the latest sold prices and listings in your community.
           </p>
-          <div class="max-w-md mx-auto">
-            <div class="flex gap-4">
-              <input
-                type="email"
-                placeholder="Enter your email address"
-                class="flex-1 px-4 py-3 rounded-lg text-hsb-dark focus:outline-none focus:ring-2 focus:ring-purple-300"
-              />
-              <button class="bg-white text-purple-800 px-6 py-3 rounded-lg font-semibold hover:bg-purple-100 transition-colors">
-                Subscribe
-              </button>
-            </div>
-            <p class="text-sm text-purple-200 mt-2">
-              No spam, unsubscribe at any time. We respect your privacy.
-            </p>
-          </div>
+          <a href="/contact/" class="inline-block rounded-full bg-white px-8 py-3 font-semibold text-hsb-dark hover:bg-hsb-sand">
+            Ask for market updates
+          </a>
         </div>
       </section>
 

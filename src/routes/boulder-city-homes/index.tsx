@@ -119,7 +119,7 @@ export default component$(() => {
           
           <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
-              <h3 class="font-display text-2xl text-hsb-dark mb-6">Why Choose Boulder City?</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-6">What Boulder City Offers</h3>
               <ul class="space-y-4 text-hsb-text">
                 <li class="flex items-start">
                   <span class="text-hsb-primary mr-3 mt-1">✓</span>
@@ -245,23 +245,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Lake Mead Recreation</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Boating and water sports
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Fishing for bass, catfish, and stripers
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Swimming and beach access
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Kayaking and paddleboarding
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-teal-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Scenic lake cruises
                 </li>
               </ul>
@@ -271,23 +271,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Hiking & Outdoor Activities</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   River Mountains Loop Trail
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Historic Railroad Trail
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Gold Strike Hot Springs
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Mountain biking trails
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-green-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Rock climbing opportunities
                 </li>
               </ul>
@@ -333,11 +333,11 @@ export default component$(() => {
       <section class="bg-hsb-dark py-16 text-white">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold mb-4">Ready to Find Your Boulder City Dream Home?</h2>
-          <p class="text-lg text-teal-100 mb-8 max-w-2xl mx-auto">
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
             Let Dr. Jan Duffy help you discover the perfect home in Boulder City's historic and charming community.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-teal-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Schedule Boulder City Tour
             </a>
             <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-dark transition-colors shadow-lg inline-block text-center">

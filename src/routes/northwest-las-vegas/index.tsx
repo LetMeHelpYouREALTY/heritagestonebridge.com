@@ -119,34 +119,34 @@ export default component$(() => {
           
           <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
-              <h3 class="font-display text-2xl text-hsb-dark mb-6">Why Choose Northwest Las Vegas?</h3>
+              <h3 class="font-display text-2xl text-hsb-dark mb-6">What Northwest Las Vegas Offers</h3>
               <ul class="space-y-4 text-hsb-text">
                 <li class="flex items-start">
-                  <span class="text-purple-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>New Construction:</strong> Modern homes with latest features, energy-efficient systems, and contemporary designs
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-purple-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Square footage:</strong> More square footage for the price than many Summerlin resales
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-purple-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Growth Potential:</strong> Rapidly developing area with increasing property values and new amenities
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-purple-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Convenient Access:</strong> Easy access to Las Vegas Strip, downtown, and major highways
                   </div>
                 </li>
                 <li class="flex items-start">
-                  <span class="text-purple-500 mr-3 mt-1">✓</span>
+                  <span class="text-hsb-primary mr-3 mt-1">✓</span>
                   <div>
                     <strong>Parks and recreation:</strong> Parks and recreational facilities across Northwest Las Vegas
                   </div>
@@ -220,7 +220,7 @@ export default component$(() => {
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Desert Shores</h3>
               <p class="text-hsb-muted mb-4">Waterfront community with lakes, parks, and recreational facilities.</p>
-              <a href="/las-vegas-real-estate/" class="text-purple-600 hover:text-purple-800 font-semibold">View Desert Shores Homes →</a>
+              <a href="/las-vegas-real-estate/" class="text-hsb-primary hover:text-hsb-primary-dark font-semibold">View Desert Shores Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -246,23 +246,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">New Construction Benefits</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Latest building codes and safety features
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Energy-efficient systems and appliances
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Modern floor plans and open designs
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Warranty coverage on major systems
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-purple-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Customization options available
                 </li>
               </ul>
@@ -272,23 +272,23 @@ export default component$(() => {
               <h3 class="font-display text-2xl text-hsb-dark mb-4">Popular Builders</h3>
               <ul class="space-y-3 text-hsb-text mb-6">
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Lennar - Modern homes with smart features
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Pulte Homes - Quality construction and design
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   KB Home - Affordable new construction
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Richmond American - Customizable floor plans
                 </li>
                 <li class="flex items-center">
-                  <span class="w-2 h-2 bg-blue-600 rounded-full mr-3"></span>
+                  <span class="w-2 h-2 bg-hsb-primary rounded-full mr-3"></span>
                   Toll Brothers - Luxury new construction
                 </li>
               </ul>
@@ -334,14 +334,14 @@ export default component$(() => {
       <section class="bg-hsb-dark py-16 text-white">
         <div class="max-w-7xl mx-auto px-4 text-center">
           <h2 class="text-3xl font-bold mb-4">Ready to Find Your Northwest Las Vegas Dream Home?</h2>
-          <p class="text-lg text-purple-100 mb-8 max-w-2xl mx-auto">
+          <p class="text-lg text-hsb-sand mb-8 max-w-2xl mx-auto">
             Let Dr. Jan Duffy help you discover the perfect home in Northwest Las Vegas's growing communities.
           </p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="http://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-purple-800 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-purple-100 transition-colors shadow-lg inline-block text-center">
+            <a href="https://drjanduffy.realscout.com/onboarding" target="_blank" rel="noopener" class="bg-white text-hsb-dark px-8 py-4 rounded-lg font-semibold text-lg hover:bg-hsb-sand transition-colors shadow-lg inline-block text-center">
               Schedule Northwest Tour
             </a>
-            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-purple-800 transition-colors shadow-lg inline-block text-center">
+            <a href="tel:702-789-6561" class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-hsb-primary-dark transition-colors shadow-lg inline-block text-center">
               Call (702) 789-6561
             </a>
           </div>
