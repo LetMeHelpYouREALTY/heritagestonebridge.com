@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Summerlin Homes for Sale | Dr. Jan Duffy - Luxury Community Specialist",
+  title: "Summerlin Homes for Sale | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover luxury Summerlin homes for sale with Dr. Jan Duffy. Premier master-planned community featuring golf courses, resort amenities, and 55+ active adult communities. Call 702-789-6561.",
+      content: "Discover luxury Summerlin homes for sale with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +33,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Summerlin Homes for Sale | Dr. Jan Duffy - Luxury Community Specialist",
+      content: "Summerlin Homes for Sale | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +53,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Summerlin Homes for Sale | Dr. Jan Duffy - Luxury Community Specialist",
+      content: "Summerlin Homes for Sale | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

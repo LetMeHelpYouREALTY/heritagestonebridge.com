@@ -66,7 +66,7 @@ const description =
   "Heritage at Stonebridge home prices: ten closed sales from Oct 15 to Dec 8, 2026, median $527,500. See sold prices by floor plan size. Call (702) 789-6561.";
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Home Prices, Jan 2027 | Dr. Jan Duffy",
+  title: "Heritage at Stonebridge Home Prices, Jan 2027",
   meta: [
     { name: "description", content: description },
     { property: "og:title", content: "Heritage at Stonebridge market report" },

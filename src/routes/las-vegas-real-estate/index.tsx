@@ -6,11 +6,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Las Vegas Real Estate | Dr. Jan Duffy - 55+ Communities Specialist",
+  title: "Las Vegas Real Estate | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Expert Las Vegas real estate services by Dr. Jan Duffy. Specializing in 55+ communities, luxury homes, and active adult living in Summerlin, Henderson, and Northwest Las Vegas. Call 702-789-6561.",
+      content: "Expert Las Vegas real estate services by Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -34,7 +34,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Las Vegas Real Estate | Dr. Jan Duffy - 55+ Communities Specialist",
+      content: "Las Vegas Real Estate | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -54,7 +54,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Las Vegas Real Estate | Dr. Jan Duffy - 55+ Communities Specialist",
+      content: "Las Vegas Real Estate | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

@@ -6,11 +6,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Active Adult Lifestyle Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+  title: "Active Adult Lifestyle Communities | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover active adult lifestyle communities in Las Vegas. Expert guidance from Dr. Jan Duffy on 55+ communities with resort amenities, social activities, and maintenance-free living. Call (702) 789-6561.",
+      content: "Discover active adult lifestyle communities in Las Vegas. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -34,7 +34,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -54,7 +54,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Active Adult Lifestyle Communities | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

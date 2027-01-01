@@ -5,7 +5,7 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "About Dr. Jan Duffy - Las Vegas Real Estate Expert | Heritage at Stonebridge",
+  title: "About Dr. Jan Duffy | Heritage at Stonebridge",
   meta: [
     {
       name: "description",
@@ -13,7 +13,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "About Dr. Jan Duffy - Las Vegas Real Estate Expert | Heritage at Stonebridge",
+      content: "About Dr. Jan Duffy | Heritage at Stonebridge",
     },
     {
       property: "og:description",

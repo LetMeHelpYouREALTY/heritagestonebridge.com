@@ -6,7 +6,7 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Luxury Retirement Communities in Las Vegas | Premium Active Adult Living - Dr. Jan Duffy",
+  title: "Luxury Retirement Communities in Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",

@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Red Rock Canyon Communities | Dr. Jan Duffy - Mountain View Homes",
+  title: "Red Rock Canyon Communities | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover luxury homes near Red Rock Canyon with Dr. Jan Duffy. Stunning mountain views, outdoor recreation, and premier communities in Las Vegas's most scenic area. Call 702-789-6561.",
+      content: "Discover luxury homes near Red Rock Canyon with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +33,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Red Rock Canyon Communities | Dr. Jan Duffy - Mountain View Homes",
+      content: "Red Rock Canyon Communities | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +53,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Red Rock Canyon Communities | Dr. Jan Duffy - Mountain View Homes",
+      content: "Red Rock Canyon Communities | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

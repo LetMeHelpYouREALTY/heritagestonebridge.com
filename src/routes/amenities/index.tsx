@@ -199,7 +199,7 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Clubhouse & Amenities | Dr. Jan Duffy",
+  title: "Heritage at Stonebridge Clubhouse & Amenities",
   meta: [
     {
       name: "description",

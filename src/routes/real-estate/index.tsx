@@ -60,12 +60,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Las Vegas Real Estate Search Tools | Heritage at Stonebridge - Dr. Jan Duffy",
+  title: "Las Vegas Real Estate Search Tools | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
       content:
-        "Search Las Vegas real estate with advanced MLS tools, home valuations, and property listings. Dr. Jan Duffy's comprehensive RealScout platform for Heritage at Stonebridge and Summerlin areas.",
+        "Search Las Vegas real estate with advanced MLS tools, home valuations, and property listings. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -93,7 +93,7 @@ export const head: DocumentHead = {
     },
     {
       name: "geo.position",
-      content: "36.1699;-115.1398",
+      content: "36.1582366;-115.3783524",
     },
     {
       property: "og:title",

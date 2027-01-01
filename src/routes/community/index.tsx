@@ -71,7 +71,7 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: `${pageTitle} | Dr. Jan Duffy`,
+  title: "Heritage at Stonebridge Community | Dr. Jan Duffy",
   meta: [
     {
       name: "description",

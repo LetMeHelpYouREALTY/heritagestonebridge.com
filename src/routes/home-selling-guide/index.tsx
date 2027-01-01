@@ -11,7 +11,7 @@ export const head: DocumentHead = {
   meta: [
     {
       name: "description",
-      content: "Complete home selling guide for Las Vegas real estate. Expert tips on pricing, staging, marketing, and closing. Maximize your home's value with Dr. Jan Duffy's proven strategies.",
+      content: "Complete home selling guide for Las Vegas real estate. Expert tips on pricing, staging, marketing, and closing. Call (702) 789-6561.",
     },
     {
       name: "robots",

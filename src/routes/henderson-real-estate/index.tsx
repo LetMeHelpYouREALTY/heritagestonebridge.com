@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Henderson Real Estate | Dr. Jan Duffy - Parks, Golf, and Lake Mead",
+  title: "Henderson Real Estate | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover Henderson real estate with Dr. Jan Duffy. Parks, Lake Mead access, golf, and a wide range of housing. Call 702-789-6561.",
+      content: "Henderson homes for sale, including 55+ communities such as Sun City Anthem, with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +33,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Henderson Real Estate | Dr. Jan Duffy - Parks, Golf, and Lake Mead",
+      content: "Henderson Real Estate | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +53,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Henderson Real Estate | Dr. Jan Duffy - Parks, Golf, and Lake Mead",
+      content: "Henderson Real Estate | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

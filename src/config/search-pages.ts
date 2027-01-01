@@ -192,7 +192,7 @@ export const homesForSaleNearPage: SearchPage = {
 export const zillowPage: SearchPage = {
   slug: "/homes-for-sale-zillow/",
   metadata: {
-    title: baseTitle("Heritage Stonebridge Homes for Sale and Zillow"),
+    title: baseTitle("Heritage Stonebridge Homes on Zillow"),
     description:
       "How Heritage Stonebridge homes for sale show up on Zillow versus the MLS. Search live Summerlin 89138 listings with Dr. Jan Duffy, BHHS.",
   },
@@ -300,7 +300,7 @@ export const fsboPage: SearchPage = {
 export const homesWithPoolPage: SearchPage = {
   slug: "/homes-with-pool/",
   metadata: {
-    title: baseTitle("Heritage Stonebridge Homes for Sale with a Pool"),
+    title: baseTitle("Heritage Stonebridge Homes with a Pool"),
     description:
       "Heritage Stonebridge homes for sale with a pool: community pool, spa, and lap pool are standard. A private pool must be confirmed on the listing.",
   },
@@ -346,7 +346,7 @@ export const homesWithPoolPage: SearchPage = {
 export const stonebridgePoolPage: SearchPage = {
   slug: "/stonebridge-summerlin-homes-with-pool/",
   metadata: {
-    title: baseTitle("Stonebridge Summerlin Homes for Sale with a Pool"),
+    title: baseTitle("Stonebridge Summerlin Homes with a Pool"),
     description:
       "Stonebridge Summerlin homes for sale with a pool may be private pools outside the Heritage gate, or the Heritage community pool. Confirm the listing.",
   },
@@ -526,7 +526,7 @@ export const stonebridgePricePage: SearchPage = {
   metadata: {
     title: baseTitle("Stonebridge Summerlin Price"),
     description:
-      "Stonebridge Summerlin price depends on the neighborhood and the plan. Heritage at Stonebridge listings are a separate set from the rest of the village. Confirm on the MLS.",
+      "Stonebridge Summerlin prices vary by neighborhood and plan. See recent Heritage at Stonebridge sold prices by home size.",
   },
   breadcrumbs: crumbs({ name: "Stonebridge Summerlin Price", url: "/stonebridge-summerlin-price/" }),
   h1: "Stonebridge Summerlin Price",
@@ -569,7 +569,7 @@ export const stonebridgeParkPage: SearchPage = {
   metadata: {
     title: baseTitle("Stonebridge Park"),
     description:
-      "Stonebridge Park is the village park in Stonebridge, Summerlin West, Las Vegas 89138. It is not the Heritage clubhouse. Courts, playground, picnic areas, and trails.",
+      "Stonebridge Park is the village park in Stonebridge, Summerlin West, Las Vegas 89138. Courts, playground, picnic areas, and trails.",
   },
   breadcrumbs: crumbs({ name: "Stonebridge Park", url: "/stonebridge-park/" }),
   h1: "Stonebridge Park",

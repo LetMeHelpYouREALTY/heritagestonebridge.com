@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Henderson Active Adult Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+  title: "Henderson Active Adult Communities | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover premier active adult communities in Henderson Las Vegas. Expert guidance from Dr. Jan Duffy on Sun City Anthem, MacDonald Ranch, and luxury 55+ living. Call (702) 789-6561.",
+      content: "Discover premier active adult communities in Henderson Las Vegas. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +33,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Henderson Active Adult Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Henderson Active Adult Communities | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +53,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Henderson Active Adult Communities | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Henderson Active Adult Communities | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

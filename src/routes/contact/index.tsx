@@ -8,11 +8,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { ReviewQr } from "~/components/community/ReviewQr";
 
 export const head: DocumentHead = {
-  title: "Contact Dr. Jan Duffy - Las Vegas Real Estate Expert | Heritage at Stonebridge",
+  title: "Contact Dr. Jan Duffy | Heritage Stonebridge",
   meta: [
     {
       name: "description",
-      content: `Contact ${business.name} for Heritage at Stonebridge real estate. See the office listings or pick a time on the calendar. Call ${business.telephoneDisplay}.`,
+      content: "Contact Dr. Jan Duffy about Heritage at Stonebridge homes. Office: 930 Silverfir Court, Suite B, Las Vegas. Call (702) 789-6561.",
     },
     {
       property: "og:title",

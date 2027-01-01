@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Northwest Las Vegas Real Estate | Dr. Jan Duffy - Growing Communities",
+  title: "Northwest Las Vegas Real Estate | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover Northwest Las Vegas real estate with Dr. Jan Duffy. Growing area with new construction, modern amenities, and convenient access to the Strip. Call 702-789-6561.",
+      content: "Discover Northwest Las Vegas real estate with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,7 +33,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Northwest Las Vegas Real Estate | Dr. Jan Duffy - Growing Communities",
+      content: "Northwest Las Vegas Real Estate | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -53,7 +53,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Northwest Las Vegas Real Estate | Dr. Jan Duffy - Growing Communities",
+      content: "Northwest Las Vegas Real Estate | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

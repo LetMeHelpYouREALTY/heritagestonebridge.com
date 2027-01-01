@@ -6,11 +6,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "New 55+ Communities in Las Vegas | Latest Active Adult Developments - Dr. Jan Duffy",
+  title: "New 55+ Communities in Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover the newest 55+ communities in Las Vegas with modern amenities and contemporary designs. Expert guidance for new construction active adult living. Call (702) 789-6561.",
+      content: "Discover the newest 55+ communities in Las Vegas with modern amenities and contemporary designs. Call (702) 789-6561.",
     },
     {
       name: "robots",

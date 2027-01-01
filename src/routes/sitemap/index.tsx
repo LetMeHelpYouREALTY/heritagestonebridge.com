@@ -91,7 +91,7 @@ export default component$(() => {
         <div>
           <h2 class="text-2xl font-bold text-hsb-dark mb-4">Resources</h2>
           <ul class="space-y-2">
-            <li><a href="/blog/" class="text-hsb-primary hover:text-hsb-primary-dark">AI-Powered Blog</a></li>
+            <li><a href="/blog/" class="text-hsb-primary hover:text-hsb-primary-dark">Real Estate Blog</a></li>
             <li><a href="/market-analysis/" class="text-hsb-primary hover:text-hsb-primary-dark">Market Analysis</a></li>
             <li><a href="/neighborhood-insights/" class="text-hsb-primary hover:text-hsb-primary-dark">Neighborhood Insights</a></li>
             <li><a href="/luxury-living-guide/" class="text-hsb-primary hover:text-hsb-primary-dark">Premium Living Guide</a></li>

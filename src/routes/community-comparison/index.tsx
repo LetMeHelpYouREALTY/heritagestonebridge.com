@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Las Vegas 55+ Community Comparison | Active Adult Living Guide - Dr. Jan Duffy",
+  title: "Las Vegas 55+ Community Comparison | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Compare Las Vegas 55+ communities including Heritage at Stonebridge, Del Webb, Sun City, and Siena. Expert analysis of amenities, pricing, and lifestyle features.",
+      content: "Compare Las Vegas 55+ communities including Heritage at Stonebridge, Del Webb, Sun City, and Siena. Call (702) 789-6561.",
     },
     {
       name: "robots",

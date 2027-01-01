@@ -5,11 +5,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "55+ Communities in Las Vegas for Rent | Active Adult Rental Homes - Dr. Jan Duffy",
+  title: "55+ Communities in Las Vegas for Rent | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Find 55+ communities in Las Vegas for rent with active adult rental homes, amenities, and flexible lease options. Expert guidance for renters. Call (702) 789-6561.",
+      content: "Find 55+ communities in Las Vegas for rent with active adult rental homes, amenities, and flexible lease options. Call (702) 789-6561.",
     },
     {
       name: "robots",

@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Active Adult Communities Las Vegas | 55+ Living Guide - Dr. Jan Duffy",
+  title: "Active Adult Communities Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover premier active adult communities in Las Vegas. Expert guide to 55+ living with resort amenities, social activities, and luxury homes in Summerlin, Henderson, and Red Rock Canyon.",
+      content: "Discover premier active adult communities in Las Vegas. Call (702) 789-6561.",
     },
     {
       name: "robots",

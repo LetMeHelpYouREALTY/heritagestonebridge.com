@@ -6,11 +6,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Affordable 55+ Communities in Las Vegas | Budget-Friendly Active Adult Living - Dr. Jan Duffy",
+  title: "Affordable 55+ Communities in Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover affordable 55+ communities in Las Vegas with budget-friendly active adult living options. Expert guidance for finding quality 55+ communities under $500K. Call (702) 789-6561.",
+      content: "Discover affordable 55+ communities in Las Vegas with budget-friendly active adult living options. Call (702) 789-6561.",
     },
     {
       name: "robots",

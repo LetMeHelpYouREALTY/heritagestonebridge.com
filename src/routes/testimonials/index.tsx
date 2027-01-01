@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Reviews | Client Testimonials - Dr. Jan Duffy",
+  title: "Heritage at Stonebridge Reviews | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Read authentic Heritage at Stonebridge reviews and client testimonials for Dr. Jan Duffy. Real experiences from satisfied residents in Las Vegas 55+ communities and luxury homes.",
+      content: "Read Heritage at Stonebridge client reviews for Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",

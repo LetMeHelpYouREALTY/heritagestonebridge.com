@@ -6,11 +6,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Retirement Communities Las Vegas | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+  title: "Retirement Communities Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover premier retirement communities in Las Vegas. Expert guidance from Dr. Jan Duffy on 55+ communities, active adult living, and maintenance-free retirement. Call (702) 789-6561.",
+      content: "Discover premier retirement communities in Las Vegas. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -34,7 +34,7 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Retirement Communities Las Vegas | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Retirement Communities Las Vegas | Dr. Jan Duffy",
     },
     {
       property: "og:description",
@@ -54,7 +54,7 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Retirement Communities Las Vegas | Dr. Jan Duffy | Las Vegas Real Estate Expert",
+      content: "Retirement Communities Las Vegas | Dr. Jan Duffy",
     },
     {
       name: "twitter:description",

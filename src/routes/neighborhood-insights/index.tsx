@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Las Vegas Neighborhood Insights | AI-Powered Market Analysis - Dr. Jan Duffy",
+  title: "Las Vegas Neighborhood Insights | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Get AI-powered insights into Las Vegas neighborhoods, market trends, and community analysis. Expert real estate intelligence for Summerlin, Henderson, and Northwest Las Vegas.",
+      content: "Compare Las Vegas neighborhoods by location, home size, and amenities with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -18,11 +18,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Las Vegas Neighborhood Insights | AI-Powered Market Analysis",
+      content: "Las Vegas Neighborhood Insights",
     },
     {
       property: "og:description",
-      content: "Get AI-powered insights into Las Vegas neighborhoods, market trends, and community analysis.",
+      content: "Compare Las Vegas neighborhoods by location, home size, and amenities.",
     },
     {
       property: "og:type",
@@ -38,11 +38,11 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Las Vegas Neighborhood Insights | AI-Powered Market Analysis",
+      content: "Las Vegas Neighborhood Insights",
     },
     {
       name: "twitter:description",
-      content: "Get AI-powered insights into Las Vegas neighborhoods, market trends, and community analysis.",
+      content: "Compare Las Vegas neighborhoods by location, home size, and amenities.",
     },
   ],
 };
@@ -54,7 +54,7 @@ export default component$(() => {
     <>
       {/* Hero Section */}
       <InteriorHero
-        title="AI-Powered Neighborhood Insights"
+        title="Las Vegas Neighborhood Insights"
         lede="Discover Las Vegas communities through advanced market intelligence"
       />
       <OfficeListingsBelowHero />

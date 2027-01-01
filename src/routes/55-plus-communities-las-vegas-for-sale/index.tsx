@@ -6,11 +6,11 @@ import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBe
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "55+ Communities in Las Vegas for Sale | Active Adult Homes Available - Dr. Jan Duffy",
+  title: "55+ Communities in Las Vegas for Sale | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Browse 55+ communities in Las Vegas for sale with current listings, pricing, and availability. Expert guidance for active adult home buyers. Call (702) 789-6561.",
+      content: "Browse 55+ communities in Las Vegas for sale with current listings, pricing, and availability. Call (702) 789-6561.",
     },
     {
       name: "robots",

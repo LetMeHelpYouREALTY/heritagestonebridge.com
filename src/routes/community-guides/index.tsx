@@ -6,11 +6,11 @@ import { InteriorHero } from "~/components/community/InteriorHero";
 import { CommunityFacts } from "~/components/community/CommunityFacts";
 
 export const head: DocumentHead = {
-  title: "Community Guides Las Vegas | Neighborhood Information - Dr. Jan Duffy",
+  title: "Community Guides Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Explore comprehensive community guides for Las Vegas neighborhoods including Summerlin, Henderson, Red Rock Canyon, and Northwest Las Vegas. Expert insights on amenities, lifestyle, and local attractions.",
+      content: "Las Vegas community guides for Summerlin, Henderson, Red Rock Canyon, and Northwest Las Vegas. Call (702) 789-6561.",
     },
     {
       name: "robots",
