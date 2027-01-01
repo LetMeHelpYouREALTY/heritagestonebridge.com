@@ -5,12 +5,14 @@ import { ContactStrip } from "~/components/community/ContactStrip";
 import { QuestionList } from "~/components/community/QuestionList";
 import { business } from "~/config/business";
 import { COMMUNITY_SOURCE, community, faqJsonLd } from "~/config/community";
+import { MASTER_BUDGET_URL, MASTER_DUES_ANSWER } from "~/config/market";
 import { hoaQuestions } from "~/config/questions";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 
 /**
- * No dues figure is published here on purpose (2026-10-02): no public source gives the
- * current assessment. Add a dated figure only from a current HOA statement.
+ * The Heritage dues figure is not published here: no official public source gives it.
+ * Add it only from a current HOA statement. The Summerlin West amount is from its ratified
+ * 2027 budget, read 2027-01-01.
  */
 const faqScript = faqJsonLd(hoaQuestions);
 
@@ -21,7 +23,7 @@ export default component$(() => {
       <CampaignHero
         eyebrow="HOA fees · Summerlin West 89138"
         title="Heritage at Stonebridge HOA fees"
-        lede="Dues change with each year's budget, so the right number is the one on the current HOA statement for the home you want. I will get it for you before you offer."
+        lede="Owners pay two associations. Summerlin West is $78 a month in 2027. Heritage at Stonebridge dues are separate, so confirm them on the current HOA statement."
       >
         <a
           href={business.telephoneHref}
@@ -40,7 +42,15 @@ export default component$(() => {
 
       <section class="bg-hsb-cream py-16">
         <div class="mx-auto max-w-5xl px-4">
-          <h2 class="font-display text-3xl text-hsb-dark">What the HOA runs</h2>
+          <h2 class="font-display text-3xl text-hsb-dark">Two associations, two fees</h2>
+          <p class="mt-3 mb-10 max-w-3xl text-hsb-text">
+            {MASTER_DUES_ANSWER} Source:{" "}
+            <a class="underline" href={MASTER_BUDGET_URL}>
+              Summerlin West 2027 ratified budget
+            </a>
+            .
+          </p>
+          <h2 class="font-display text-3xl text-hsb-dark">What the Heritage HOA runs</h2>
           <p class="mt-3 max-w-3xl text-hsb-text">
             The community site describes a staffed gatehouse, the clubhouse, a fitness center,
             pools and a spa, and pickleball and bocce courts. The line-by-line list of what dues
@@ -96,12 +106,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge HOA Fees | What to Confirm | Dr. Jan Duffy",
+  title: "Heritage at Stonebridge HOA Fees 2027 | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
       content:
-        "Heritage at Stonebridge HOA fees: what dues cover, the Summerlin West master association, and five costs to confirm before you offer. Call (702) 789-6561.",
+        "Heritage at Stonebridge owners pay two associations. Summerlin West is $78 a month in 2027. See five costs to confirm before you offer. Call (702) 789-6561.",
     },
     { property: "og:title", content: "Heritage at Stonebridge HOA fees" },
     {

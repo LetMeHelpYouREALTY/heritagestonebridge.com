@@ -73,9 +73,9 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: `${pageTitle} | Summerlin West 89138 | Dr. Jan Duffy`,
+  title: `${pageTitle} | Dr. Jan Duffy`,
   meta: [
-    { name: "description", content: pageLede },
+    { name: "description", content: "Heritage at Stonebridge is a guard-gated 55+ community of 421 single-story Lennar homes in Summerlin West, Las Vegas, NV 89138. Call (702) 789-6561." },
     { property: "og:title", content: pageTitle },
     { property: "og:description", content: pageLede },
     { property: "og:type", content: "website" },

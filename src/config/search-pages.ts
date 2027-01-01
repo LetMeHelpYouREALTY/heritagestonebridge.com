@@ -1,9 +1,10 @@
 import { business } from "~/config/business";
 import { community } from "~/config/community";
+import { PRICE_ANSWER } from "~/config/market";
 
 /**
  * Heritage search pages ported from the retired Next.js branch (2026-11-17).
- * Facts match ~/config/questions.ts. No community price range is published on purpose.
+ * Facts match ~/config/questions.ts. Dated sold prices come from ~/config/market.ts.
  */
 
 export type SearchSection =
@@ -52,7 +53,7 @@ const HERITAGE_COMMUNITY = {
  */
 
 const baseTitle = (page: string) =>
-  `${page} | Heritage at Stonebridge Summerlin | Dr. Jan Duffy`;
+  `${page} | Dr. Jan Duffy`;
 
 function crumbs(...items: { name: string; url: string }[]) {
   return [{ name: "Home", url: "/" }, ...items];
@@ -217,7 +218,7 @@ export const zillowPage: SearchPage = {
       links: [
         { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Heritage Stonebridge homes for sale" },
         { href: "/for-sale-by-owner/", label: "For sale by owner" },
-        { href: "/market-analysis/", label: "Heritage market analysis" },
+        { href: "/market-reports/", label: "Heritage market report" },
         { href: "/floor-plans/", label: "Floor plans" },
       ],
     },
@@ -531,14 +532,15 @@ export const stonebridgePricePage: SearchPage = {
   h1: "Stonebridge Summerlin Price",
   subtitle:
     "There is no single Stonebridge price. Heritage and the other village neighborhoods do not sell as one product.",
-  lastUpdated: "October 2026",
+  lastUpdated: "January 1, 2027",
   sections: [
     {
       type: "prose",
       heading: "How to read a Stonebridge price",
       paragraphs: [
         "A Stonebridge Summerlin price from a portal often blends guard-gated Heritage resales with other builders and other associations. Compare plan, lot, and subdivision before you treat two listings as comps.",
-        "This page does not publish a village median or an average. Ask for a current MLS snapshot for the street you are considering.",
+        PRICE_ANSWER,
+        "Those figures cover Heritage only, not the rest of the village.",
         agentLine,
       ],
     },
@@ -547,7 +549,7 @@ export const stonebridgePricePage: SearchPage = {
       heading: "Related searches",
       links: [
         { href: "/heritage-at-stonebridge-homes-for-sale/", label: "Heritage Stonebridge homes for sale" },
-        { href: "/market-analysis/", label: "Heritage market analysis" },
+        { href: "/market-reports/", label: "Heritage market report" },
         { href: "/homes-for-sale-stonebridge-summerlin/", label: "Stonebridge Summerlin homes for sale" },
         { href: "/hoa-fees/", label: "Heritage Stonebridge HOA fees" },
       ],
@@ -557,7 +559,7 @@ export const stonebridgePricePage: SearchPage = {
     {
       question: "What is the Stonebridge Summerlin price?",
       answer:
-        "It depends on which neighborhood and which plan. Heritage listings commonly need their own comps. Use the live MLS rather than a blended village average.",
+        `It depends on the neighborhood and plan. ${PRICE_ANSWER}`,
     },
   ],
 };

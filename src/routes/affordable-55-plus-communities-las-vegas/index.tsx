@@ -1,5 +1,6 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { PRICE_LINE } from "~/config/market";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
@@ -113,7 +114,7 @@ export default component$(() => {
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
-              <p class="text-hsb-muted mb-4">Starting at $464,990 - New construction with Lennar Everything's Included® features</p>
+              <p class="text-hsb-muted mb-4">Lennar-built single-story resale homes. {PRICE_LINE}.</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• 8,000 sq ft clubhouse</li>
                 <li>• Resort-style pool & spa</li>

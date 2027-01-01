@@ -1,15 +1,16 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { PRICE_LINE } from "~/config/market";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
 
 export const head: DocumentHead = {
-  title: "Best 55+ Communities in Las Vegas | Top-Rated Active Adult Living - Dr. Jan Duffy",
+  title: "Best 55+ Communities in Las Vegas, Compared | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
-      content: "Discover the best 55+ communities in Las Vegas with top-rated amenities, locations, and lifestyle options. Expert rankings and reviews of premier active adult communities. Call (702) 789-6561.",
+      content: "Compare 55+ communities in Las Vegas by location, home size, and amenities with Dr. Jan Duffy. Call (702) 789-6561.",
     },
     {
       name: "robots",
@@ -33,11 +34,11 @@ export const head: DocumentHead = {
     },
     {
       property: "og:title",
-      content: "Best 55+ Communities in Las Vegas | Top-Rated Active Adult Living",
+      content: "Best 55+ Communities in Las Vegas, Compared",
     },
     {
       property: "og:description",
-      content: "Discover the best 55+ communities in Las Vegas with top-rated amenities, locations, and lifestyle options.",
+      content: "Compare 55+ communities in Las Vegas by location, home size, and amenities.",
     },
     {
       property: "og:type",
@@ -53,11 +54,11 @@ export const head: DocumentHead = {
     },
     {
       name: "twitter:title",
-      content: "Best 55+ Communities in Las Vegas | Top-Rated Active Adult Living",
+      content: "Best 55+ Communities in Las Vegas, Compared",
     },
     {
       name: "twitter:description",
-      content: "Discover the best 55+ communities in Las Vegas with top-rated amenities, locations, and lifestyle options.",
+      content: "Compare 55+ communities in Las Vegas by location, home size, and amenities.",
     },
   ],
 };
@@ -69,7 +70,7 @@ export default component$(() => {
       {/* Hero Section */}
       <InteriorHero
         title="Best 55+ Communities in Las Vegas"
-        lede="Discover the top-rated active adult communities with premier amenities, prime locations, and exceptional lifestyle options"
+        lede="Compare Las Vegas 55+ communities by location, home size, and amenities"
       />
       <OfficeListingsBelowHero />
 
@@ -100,11 +101,11 @@ export default component$(() => {
         </div>
       </section>
 
-      {/* Top-Rated Communities */}
+      {/* Communities */}
       <section class="py-16 bg-hsb-cream">
         <div class="max-w-7xl mx-auto px-4">
           <div class="text-center mb-12">
-            <h2 class="font-display text-3xl text-hsb-dark mb-4">Top-Rated 55+ Communities in Las Vegas</h2>
+            <h2 class="font-display text-3xl text-hsb-dark mb-4">55+ Communities in Las Vegas</h2>
             <p class="text-lg text-hsb-text max-w-3xl mx-auto">
               Based on comprehensive analysis of amenities, location, value, and resident satisfaction.
             </p>
@@ -121,7 +122,7 @@ export default component$(() => {
               </div>
               <div class="grid md:grid-cols-2 gap-8">
                 <div>
-                  <p class="text-hsb-muted mb-4">Lennar's premier 55+ community in Summerlin with Everything's Included® features and stunning Red Rock Canyon views.</p>
+                  <p class="text-hsb-muted mb-4">Lennar-built 55+ community in Summerlin with Everything's Included® features and stunning Red Rock Canyon views.</p>
                   <ul class="space-y-2 text-hsb-muted mb-4">
                     <li>• Three home collections (Cromwell, Stirling, Evander)</li>
                     <li>• 8,000 sq ft clubhouse with fitness center</li>
@@ -130,17 +131,15 @@ export default component$(() => {
                     <li>• Gated community with RV parking</li>
                     <li>• Smart home technology included</li>
                   </ul>
-                  <div class="text-lg font-bold text-purple-600 mb-4">Starting from $464,990</div>
+                  <div class="text-lg font-bold text-purple-600 mb-4">{PRICE_LINE}</div>
                 </div>
                 <div class="bg-hsb-sand p-6 rounded-lg">
-                  <h4 class="text-lg font-bold text-hsb-dark mb-3">Why It's #1</h4>
+                  <h4 class="text-lg font-bold text-hsb-dark mb-3">Why buyers look here</h4>
                   <ul class="space-y-2 text-hsb-text">
-                    <li>✓ New construction with modern amenities</li>
+                    <li>✓ Homes built from 2022 to 2025</li>
                     <li>✓ Prime Summerlin location</li>
                     <li>✓ Red Rock Canyon views</li>
                     <li>✓ Lennar Everything's Included®</li>
-                    <li>✓ Excellent value proposition</li>
-                    <li>✓ Strong resale potential</li>
                   </ul>
                 </div>
               </div>
@@ -166,7 +165,7 @@ export default component$(() => {
                     <li>• Resale homes</li>
                     <li>• Strong resale market</li>
                   </ul>
-                  <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
+                  <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
                 </div>
                 <div class="bg-hsb-sand p-6 rounded-lg">
                   <h4 class="text-lg font-bold text-hsb-dark mb-3">Why It's #2</h4>
@@ -202,7 +201,7 @@ export default component$(() => {
                     <li>• Elite social scene</li>
                     <li>• Highest-end finishes</li>
                   </ul>
-                  <div class="text-lg font-bold text-purple-600 mb-4">$1,000,000 - $5,000,000+</div>
+                  <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
                 </div>
                 <div class="bg-hsb-sand p-6 rounded-lg">
                   <h4 class="text-lg font-bold text-hsb-dark mb-3">Why It's #3</h4>
@@ -246,28 +245,28 @@ export default component$(() => {
               <tbody class="divide-y divide-gray-200">
                 <tr>
                   <td class="px-6 py-4 font-semibold text-hsb-dark">Heritage at Stonebridge</td>
-                  <td class="px-6 py-4 text-hsb-muted">$464,990+</td>
+                  <td class="px-6 py-4 text-hsb-muted">{PRICE_LINE}</td>
                   <td class="px-6 py-4 text-hsb-muted">Resort-style pool, clubhouse, courts</td>
                   <td class="px-6 py-4 text-hsb-muted">Summerlin West</td>
-                  <td class="px-6 py-4 text-hsb-muted">New construction buyers</td>
+                  <td class="px-6 py-4 text-hsb-muted">Buyers who want a newer single-story home</td>
                 </tr>
                 <tr>
                   <td class="px-6 py-4 font-semibold text-hsb-dark">Sun City Summerlin</td>
-                  <td class="px-6 py-4 text-hsb-muted">$500,000+</td>
+                  <td class="px-6 py-4 text-hsb-muted">Ask for current sold prices</td>
                   <td class="px-6 py-4 text-hsb-muted">Golf courses, recreation centers</td>
                   <td class="px-6 py-4 text-hsb-muted">Summerlin</td>
                   <td class="px-6 py-4 text-hsb-muted">Golf enthusiasts</td>
                 </tr>
                 <tr>
                   <td class="px-6 py-4 font-semibold text-hsb-dark">The Ridges</td>
-                  <td class="px-6 py-4 text-hsb-muted">$1,000,000+</td>
+                  <td class="px-6 py-4 text-hsb-muted">Ask for current sold prices</td>
                   <td class="px-6 py-4 text-hsb-muted">Limited golf, luxury amenities</td>
                   <td class="px-6 py-4 text-hsb-muted">Summerlin</td>
                   <td class="px-6 py-4 text-hsb-muted">Luxury buyers</td>
                 </tr>
                 <tr>
                   <td class="px-6 py-4 font-semibold text-hsb-dark">Siena</td>
-                  <td class="px-6 py-4 text-hsb-muted">$600,000+</td>
+                  <td class="px-6 py-4 text-hsb-muted">Ask for current sold prices</td>
                   <td class="px-6 py-4 text-hsb-muted">Tuscan-inspired, resort amenities</td>
                   <td class="px-6 py-4 text-hsb-muted">Summerlin</td>
                   <td class="px-6 py-4 text-hsb-muted">Style-conscious buyers</td>

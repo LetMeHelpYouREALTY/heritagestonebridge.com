@@ -6,6 +6,7 @@ import {
   schemaOpeningHours,
 } from "~/config/business";
 import { community } from "~/config/community";
+import { MARKET_UPDATED_ISO } from "~/config/market";
 
 /**
  * Schema templates for every page.
@@ -247,6 +248,10 @@ export function pageSchemaGraph(href: string, pageTitle?: string): string {
     primaryImageOfPage: pathname === "/about/" ? PORTRAIT : CLUBHOUSE,
     publisher: { "@id": AGENT_ID },
   };
+  if (pathname === "/market-reports/") {
+    webpage.dateModified = MARKET_UPDATED_ISO;
+    webpage.about = { "@id": COMMUNITY_ID };
+  }
   if (kind === "ProfilePage") {
     webpage.mainEntity = { "@id": PERSON_ID };
   }

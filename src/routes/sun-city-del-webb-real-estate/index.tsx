@@ -122,7 +122,7 @@ export default component$(() => {
                 <li>• Resale homes</li>
                 <li>• Strong resale market</li>
               </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -136,7 +136,7 @@ export default component$(() => {
                 <li>• Resale homes</li>
                 <li>• Strong resale market</li>
               </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-active-adult-communities/" class="text-purple-600 hover:text-purple-800 font-semibold">View Sun City Anthem →</a>
             </div>
             
@@ -151,7 +151,7 @@ export default component$(() => {
                 <li>• Quality construction</li>
                 <li>• Active lifestyle focus</li>
               </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$400,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -165,7 +165,7 @@ export default component$(() => {
                 <li>• Prime location</li>
                 <li>• High-end finishes</li>
               </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$700,000 - $2,500,000+</div>
+              <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-purple-600 hover:text-purple-800 font-semibold">View MacDonald Ranch →</a>
             </div>
             
@@ -180,7 +180,7 @@ export default component$(() => {
                 <li>• Prime location</li>
                 <li>• Luxury finishes</li>
               </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$800,000 - $3,000,000+</div>
+              <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-purple-600 hover:text-purple-800 font-semibold">View Seven Hills →</a>
             </div>
             
@@ -195,7 +195,7 @@ export default component$(() => {
                 <li>• New construction</li>
                 <li>• Energy-efficient homes</li>
               </ul>
-              <div class="text-lg font-bold text-purple-600 mb-4">$500,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-purple-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-purple-600 hover:text-purple-800 font-semibold">View Inspirada →</a>
             </div>
           </div>

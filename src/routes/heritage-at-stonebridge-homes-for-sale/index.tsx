@@ -77,9 +77,9 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge Homes for Sale | Summerlin West 89138 | Dr. Jan Duffy",
+  title: "Heritage at Stonebridge Homes for Sale | Dr. Jan Duffy",
   meta: [
-    { name: "description", content: pageLede },
+    { name: "description", content: "Heritage at Stonebridge homes for sale in Summerlin West, 89138. Guard-gated 55+, single-story, 1,232 to 2,873 sq ft. Tour with Dr. Jan Duffy: (702) 789-6561." },
     { property: "og:title", content: pageTitle },
     { property: "og:description", content: pageLede },
     { property: "og:type", content: "website" },

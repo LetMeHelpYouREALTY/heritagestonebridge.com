@@ -1,5 +1,6 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { PRICE_LINE } from "~/config/market";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
@@ -113,7 +114,7 @@ export default component$(() => {
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
-              <p class="text-hsb-muted mb-4">Lennar's newest 55+ community in Summerlin with Everything's Included® features</p>
+              <p class="text-hsb-muted mb-4">Lennar-built 55+ community in Summerlin with Everything's Included® features</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Three home collections (Cromwell, Stirling, Evander)</li>
                 <li>• 8,000 sq ft clubhouse with fitness center</li>
@@ -121,7 +122,7 @@ export default component$(() => {
                 <li>• Pickleball & bocce courts</li>
                 <li>• Smart home technology included</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">Starting from $464,990</div>
+              <div class="text-lg font-bold text-blue-600 mb-4">{PRICE_LINE}</div>
               <a href="/homes-for-sale-stonebridge-summerlin/" class="text-blue-600 hover:text-blue-800 font-semibold">View Stonebridge Homes →</a>
             </div>
             

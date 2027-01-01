@@ -122,7 +122,7 @@ export default component$(() => {
                 <li>• Rooftop pool and deck</li>
                 <li>• Prime Strip location</li>
               </ul>
-              <div class="text-lg font-bold text-indigo-600 mb-4">$500,000 - $2,000,000+</div>
+              <div class="text-lg font-bold text-indigo-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -136,7 +136,7 @@ export default component$(() => {
                 <li>• Concierge services</li>
                 <li>• Prime Summerlin location</li>
               </ul>
-              <div class="text-lg font-bold text-indigo-600 mb-4">$400,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-indigo-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -150,7 +150,7 @@ export default component$(() => {
                 <li>• Concierge services</li>
                 <li>• Prime Strip location</li>
               </ul>
-              <div class="text-lg font-bold text-indigo-600 mb-4">$600,000 - $2,500,000+</div>
+              <div class="text-lg font-bold text-indigo-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -164,7 +164,7 @@ export default component$(() => {
                 <li>• Pool and spa</li>
                 <li>• Prime Strip location</li>
               </ul>
-              <div class="text-lg font-bold text-indigo-600 mb-4">$800,000 - $5,000,000+</div>
+              <div class="text-lg font-bold text-indigo-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -178,7 +178,7 @@ export default component$(() => {
                 <li>• Pool and spa</li>
                 <li>• Prime Strip location</li>
               </ul>
-              <div class="text-lg font-bold text-indigo-600 mb-4">$700,000 - $3,000,000+</div>
+              <div class="text-lg font-bold text-indigo-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -192,7 +192,7 @@ export default component$(() => {
                 <li>• Pool and spa</li>
                 <li>• Prime Strip location</li>
               </ul>
-              <div class="text-lg font-bold text-indigo-600 mb-4">$600,000 - $2,500,000+</div>
+              <div class="text-lg font-bold text-indigo-600 mb-4">Ask for current sold prices</div>
             </div>
           </div>
         </div>

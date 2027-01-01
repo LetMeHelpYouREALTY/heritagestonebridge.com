@@ -122,7 +122,7 @@ export default component$(() => {
                 <li>• Resale homes</li>
                 <li>• Strong resale market</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">$500,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-blue-600 mb-4">Ask for current sold prices</div>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
@@ -136,7 +136,7 @@ export default component$(() => {
                 <li>• Prime location</li>
                 <li>• High-end finishes</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">$700,000 - $2,500,000+</div>
+              <div class="text-lg font-bold text-blue-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-blue-600 hover:text-blue-800 font-semibold">View MacDonald Ranch →</a>
             </div>
             
@@ -151,7 +151,7 @@ export default component$(() => {
                 <li>• Prime location</li>
                 <li>• Luxury finishes</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">$800,000 - $3,000,000+</div>
+              <div class="text-lg font-bold text-blue-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-blue-600 hover:text-blue-800 font-semibold">View Seven Hills →</a>
             </div>
             
@@ -166,7 +166,7 @@ export default component$(() => {
                 <li>• Convenient location</li>
                 <li>• Strong resale market</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">$400,000 - $1,200,000</div>
+              <div class="text-lg font-bold text-blue-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-blue-600 hover:text-blue-800 font-semibold">View Green Valley →</a>
             </div>
             
@@ -181,7 +181,7 @@ export default component$(() => {
                 <li>• New construction</li>
                 <li>• Energy-efficient homes</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">$500,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-blue-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-blue-600 hover:text-blue-800 font-semibold">View Inspirada →</a>
             </div>
             
@@ -196,7 +196,7 @@ export default component$(() => {
                 <li>• Clubhouse access</li>
                 <li>• Resale homes</li>
               </ul>
-              <div class="text-lg font-bold text-blue-600 mb-4">$600,000 - $2,000,000</div>
+              <div class="text-lg font-bold text-blue-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-blue-600 hover:text-blue-800 font-semibold">View Anthem →</a>
             </div>
           </div>

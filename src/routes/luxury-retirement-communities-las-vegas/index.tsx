@@ -1,5 +1,6 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { PRICE_LINE } from "~/config/market";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
@@ -122,7 +123,7 @@ export default component$(() => {
                 <li>• Elite social scene</li>
                 <li>• Highest-end finishes</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$1,000,000 - $5,000,000+</div>
+              <div class="text-lg font-bold text-gold-600 mb-4">Ask for current sold prices</div>
               <a href="/summerlin-homes/" class="text-gold-600 hover:text-gold-800 font-semibold">View The Ridges Homes →</a>
             </div>
             
@@ -137,7 +138,7 @@ export default component$(() => {
                 <li>• Spa & wellness center</li>
                 <li>• Private social clubs</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$600,000 - $2,000,000+</div>
+              <div class="text-lg font-bold text-gold-600 mb-4">Ask for current sold prices</div>
               <a href="/community-comparison/" class="text-gold-600 hover:text-gold-800 font-semibold">View Siena Homes →</a>
             </div>
             
@@ -152,22 +153,22 @@ export default component$(() => {
                 <li>• Member events</li>
                 <li>• Concierge services</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$800,000 - $3,000,000+</div>
+              <div class="text-lg font-bold text-gold-600 mb-4">Ask for current sold prices</div>
               <a href="/summerlin-homes/" class="text-gold-600 hover:text-gold-800 font-semibold">View Country Club Homes →</a>
             </div>
             
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
-              <p class="text-hsb-muted mb-4">Luxury new construction with Everything's Included® features and modern amenities.</p>
+              <p class="text-hsb-muted mb-4">Single-story Lennar homes, opened in 2021, with a private clubhouse.</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
-                <li>• New construction luxury</li>
+                <li>• Single-story resale homes</li>
                 <li>• Everything's Included®</li>
                 <li>• Smart home technology</li>
                 <li>• Resort-style amenities</li>
                 <li>• Red Rock Canyon views</li>
                 <li>• Gated community</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$464,990 - $1,200,000+</div>
+              <div class="text-lg font-bold text-gold-600 mb-4">{PRICE_LINE}</div>
               <a href="/homes-for-sale-stonebridge-summerlin/" class="text-gold-600 hover:text-gold-800 font-semibold">View Stonebridge Homes →</a>
             </div>
             
@@ -182,7 +183,7 @@ export default component$(() => {
                 <li>• Prime location</li>
                 <li>• High-end finishes</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$700,000 - $2,500,000+</div>
+              <div class="text-lg font-bold text-gold-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-gold-600 hover:text-gold-800 font-semibold">View MacDonald Ranch Homes →</a>
             </div>
             
@@ -197,7 +198,7 @@ export default component$(() => {
                 <li>• Prime location</li>
                 <li>• Luxury finishes</li>
               </ul>
-              <div class="text-lg font-bold text-gold-600 mb-4">$800,000 - $3,000,000+</div>
+              <div class="text-lg font-bold text-gold-600 mb-4">Ask for current sold prices</div>
               <a href="/henderson-real-estate/" class="text-gold-600 hover:text-gold-800 font-semibold">View Seven Hills Homes →</a>
             </div>
           </div>

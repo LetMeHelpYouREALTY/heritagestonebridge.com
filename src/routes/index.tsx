@@ -254,12 +254,12 @@ export default component$(() => {
 });
 
 export const head: DocumentHead = {
-  title: "Heritage at Stonebridge | Village of Stonebridge, Summerlin West",
+  title: "Heritage at Stonebridge Homes, Las Vegas | Dr. Jan Duffy",
   meta: [
     {
       name: "description",
       content:
-        "Heritage at Stonebridge is in the village of Stonebridge, Summerlin West, Las Vegas, NV 89138. 421 guard-gated, age-qualified 55+ Lennar homes. Call (702) 789-6561.",
+        "Heritage at Stonebridge: 421 guard-gated, single-story 55+ Lennar homes in Summerlin West, 89138. Sold prices, fees, and listings. Call (702) 789-6561.",
     },
     // Enhanced Meta Tags for AI & Search Engine Understanding
     {

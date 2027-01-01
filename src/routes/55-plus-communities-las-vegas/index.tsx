@@ -1,5 +1,6 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
+import { PRICE_LINE } from "~/config/market";
 import { RealScoutStickyWidget } from "~/components/real-estate/RealScoutStickyWidget";
 import { OfficeListingsBelowHero } from "~/components/community/OfficeListingsBelowHero";
 import { InteriorHero } from "~/components/community/InteriorHero";
@@ -113,16 +114,16 @@ export default component$(() => {
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <div class="bg-white p-6 rounded-lg shadow-lg">
               <h3 class="font-display text-xl text-hsb-dark mb-3">Heritage at Stonebridge</h3>
-              <p class="text-hsb-muted mb-4">Lennar's newest 55+ community in Summerlin with Everything's Included® features</p>
+              <p class="text-hsb-muted mb-4">Lennar-built 55+ community in Summerlin with Everything's Included® features</p>
               <ul class="space-y-2 text-hsb-muted mb-4">
                 <li>• Three home collections</li>
                 <li>• Resort-style amenities</li>
                 <li>• Red Rock Canyon views</li>
                 <li>• Gated community</li>
                 <li>• Smart home technology</li>
-                <li>• New construction</li>
+                <li>• Resale homes</li>
               </ul>
-              <div class="text-lg font-bold text-emerald-600 mb-4">Starting from $464,990</div>
+              <div class="text-lg font-bold text-emerald-600 mb-4">{PRICE_LINE}</div>
               <a href="/homes-for-sale-stonebridge-summerlin/" class="text-emerald-600 hover:text-emerald-800 font-semibold">View Stonebridge Homes →</a>
             </div>
             
@@ -137,7 +138,7 @@ export default component$(() => {
                 <li>• Resale homes</li>
                 <li>• Strong resale market</li>
               </ul>
-              <div class="text-lg font-bold text-emerald-600 mb-4">$500,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-emerald-600 mb-4">Ask for current sold prices</div>
               <a href="/sun-city-del-webb-real-estate/" class="text-emerald-600 hover:text-emerald-800 font-semibold">View Sun City Homes →</a>
             </div>
             
@@ -152,7 +153,7 @@ export default component$(() => {
                 <li>• Elite social scene</li>
                 <li>• Highest-end finishes</li>
               </ul>
-              <div class="text-lg font-bold text-emerald-600 mb-4">$1,000,000 - $5,000,000+</div>
+              <div class="text-lg font-bold text-emerald-600 mb-4">Ask for current sold prices</div>
               <a href="/summerlin-homes/" class="text-emerald-600 hover:text-emerald-800 font-semibold">View Ridges Homes →</a>
             </div>
             
@@ -167,7 +168,7 @@ export default component$(() => {
                 <li>• Spa & wellness center</li>
                 <li>• Private social clubs</li>
               </ul>
-              <div class="text-lg font-bold text-emerald-600 mb-4">$600,000 - $2,000,000+</div>
+              <div class="text-lg font-bold text-emerald-600 mb-4">Ask for current sold prices</div>
               <a href="/community-comparison/" class="text-emerald-600 hover:text-emerald-800 font-semibold">View Siena Homes →</a>
             </div>
             
@@ -182,7 +183,7 @@ export default component$(() => {
                 <li>• Maintenance-free living</li>
                 <li>• Various price points</li>
               </ul>
-              <div class="text-lg font-bold text-emerald-600 mb-4">$400,000 - $1,500,000</div>
+              <div class="text-lg font-bold text-emerald-600 mb-4">Ask for current sold prices</div>
               <a href="/sun-city-del-webb-real-estate/" class="text-emerald-600 hover:text-emerald-800 font-semibold">View Del Webb Homes →</a>
             </div>
             
@@ -197,7 +198,7 @@ export default component$(() => {
                 <li>• Member events</li>
                 <li>• Concierge services</li>
               </ul>
-              <div class="text-lg font-bold text-emerald-600 mb-4">$800,000 - $3,000,000+</div>
+              <div class="text-lg font-bold text-emerald-600 mb-4">Ask for current sold prices</div>
               <a href="/summerlin-homes/" class="text-emerald-600 hover:text-emerald-800 font-semibold">View Country Club Homes →</a>
             </div>
           </div>
